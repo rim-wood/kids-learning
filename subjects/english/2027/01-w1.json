@@ -54,21 +54,47 @@
         }
       ],
       "vocab": [
-        { "word": "cat", "zh": "猫", "example": "It's a cat." },
-        { "word": "dog", "zh": "狗", "example": "It's a dog." },
-        { "word": "bird", "zh": "鸟", "example": "It's a bird." }
+        {
+          "word": "cat",
+          "zh": "猫",
+          "example": "It's a cat.",
+          "img": "cat.jpg"
+        },
+        {
+          "word": "dog",
+          "zh": "狗",
+          "example": "It's a dog.",
+          "img": "dog.jpg"
+        },
+        {
+          "word": "bird",
+          "zh": "鸟",
+          "example": "It's a bird.",
+          "img": "bird.jpg"
+        }
       ],
       "sentences": [
-        { "en": "It's a cat.", "zh": "它是一只猫。" },
-        { "en": "It's a dog.", "zh": "它是一只狗。" },
-        { "en": "It's a bird.", "zh": "它是一只鸟。" }
+        {
+          "en": "It's a cat.",
+          "zh": "它是一只猫。"
+        },
+        {
+          "en": "It's a dog.",
+          "zh": "它是一只狗。"
+        },
+        {
+          "en": "It's a bird.",
+          "zh": "它是一只鸟。"
+        }
       ],
       "activity": {
         "name": "动物图卡快闪",
         "how": "家长说 It's a dog.，孩子指对应的图卡；每张停 1 秒，越闪越快",
         "tip": "只指不纠，指错就再说一遍正确版本"
       },
-      "parentTip": "不重新教 cat / dog —— 孩子已经会了。今天的重点是把已知名词装进 It's a ... 的整句框架里。孩子说「Cat!」就接成「Yes, it's a cat.」，不要求重说。"
+      "parentTip": "不重新教 cat / dog —— 孩子已经会了。今天的重点是把已知名词装进 It's a ... 的整句框架里。孩子说「Cat!」就接成「Yes, it's a cat.」，不要求重说。",
+      "scene": "scene_l1.jpg",
+      "song": "hello"
     },
     {
       "id": "2027-01-w1-l2",
@@ -114,20 +140,43 @@
         }
       ],
       "vocab": [
-        { "word": "cat", "zh": "猫", "example": "Show me the cat." },
-        { "word": "dog", "zh": "狗", "example": "Point to the dog." },
-        { "word": "bird", "zh": "鸟", "example": "Show me the bird." }
+        {
+          "word": "cat",
+          "zh": "猫",
+          "example": "Show me the cat.",
+          "img": "cat.jpg"
+        },
+        {
+          "word": "dog",
+          "zh": "狗",
+          "example": "Point to the dog.",
+          "img": "dog.jpg"
+        },
+        {
+          "word": "bird",
+          "zh": "鸟",
+          "example": "Show me the bird.",
+          "img": "bird.jpg"
+        }
       ],
       "sentences": [
-        { "en": "Show me the dog.", "zh": "把狗指给我看。" },
-        { "en": "Point to the bird.", "zh": "指一指小鸟。" }
+        {
+          "en": "Show me the dog.",
+          "zh": "把狗指给我看。"
+        },
+        {
+          "en": "Point to the bird.",
+          "zh": "指一指小鸟。"
+        }
       ],
       "activity": {
         "name": "动物图卡配对 Match the Animals",
         "how": "图卡一式两份扣在桌上，翻两张找一样的；翻对一张家长说一句 It's a dog.",
         "tip": "只练听辨，不要求孩子说"
       },
-      "parentTip": "周二固定「只听不说」，给沉默期留空间。孩子愿意指、愿意找，就说明输入在起作用，不要用「你说一遍」去验证。"
+      "parentTip": "周二固定「只听不说」，给沉默期留空间。孩子愿意指、愿意找，就说明输入在起作用，不要用「你说一遍」去验证。",
+      "scene": "scene_l2.jpg",
+      "song": "old-macdonald"
     },
     {
       "id": "2027-01-w1-l3",
@@ -173,21 +222,47 @@
         }
       ],
       "vocab": [
-        { "word": "brown", "zh": "棕色", "example": "It's a brown dog." },
-        { "word": "white", "zh": "白色", "example": "It's a white cat." },
-        { "word": "bear", "zh": "熊", "example": "Brown Bear, Brown Bear!" }
+        {
+          "word": "brown",
+          "zh": "棕色",
+          "example": "It's a brown dog.",
+          "img": "bear.jpg"
+        },
+        {
+          "word": "white",
+          "zh": "白色",
+          "example": "It's a white cat.",
+          "img": "cat_white.jpg"
+        },
+        {
+          "word": "bear",
+          "zh": "熊",
+          "example": "Brown Bear, Brown Bear!",
+          "img": "bear.jpg"
+        }
       ],
       "sentences": [
-        { "en": "It's a brown dog.", "zh": "它是一只棕色的狗。" },
-        { "en": "It's a white cat.", "zh": "它是一只白色的猫。" },
-        { "en": "What do you see?", "zh": "你看见了什么？" }
+        {
+          "en": "It's a brown dog.",
+          "zh": "它是一只棕色的狗。"
+        },
+        {
+          "en": "It's a white cat.",
+          "zh": "它是一只白色的猫。"
+        },
+        {
+          "en": "What do you see?",
+          "zh": "你看见了什么？"
+        }
       ],
       "activity": {
         "name": "预测式共读",
         "how": "每页翻之前停一拍，让孩子猜下一页是什么动物；读到动物词就指图",
         "tip": "孩子会期待下一页，注意力最集中"
       },
-      "parentTip": "绘本不必逐句翻译。读到动物词停一拍让孩子指图，这就是「预测式共读」——孩子会期待下一页，注意力最集中。"
+      "parentTip": "绘本不必逐句翻译。读到动物词停一拍让孩子指图，这就是「预测式共读」——孩子会期待下一页，注意力最集中。",
+      "scene": "scene_l3.jpg",
+      "song": "old-macdonald"
     },
     {
       "id": "2027-01-w1-l4",
@@ -233,15 +308,46 @@
         }
       ],
       "vocab": [
-        { "word": "cat", "zh": "猫", "example": "It's a cat." },
-        { "word": "dog", "zh": "狗", "example": "It's a dog." },
-        { "word": "bird", "zh": "鸟", "example": "It's a bird." },
-        { "word": "brown", "zh": "棕色", "example": "It's a brown dog." },
-        { "word": "white", "zh": "白色", "example": "It's a white cat." }
+        {
+          "word": "cat",
+          "zh": "猫",
+          "example": "It's a cat.",
+          "img": "cat.jpg"
+        },
+        {
+          "word": "dog",
+          "zh": "狗",
+          "example": "It's a dog.",
+          "img": "dog.jpg"
+        },
+        {
+          "word": "bird",
+          "zh": "鸟",
+          "example": "It's a bird.",
+          "img": "bird.jpg"
+        },
+        {
+          "word": "brown",
+          "zh": "棕色",
+          "example": "It's a brown dog.",
+          "img": "bear.jpg"
+        },
+        {
+          "word": "white",
+          "zh": "白色",
+          "example": "It's a white cat.",
+          "img": "cat_white.jpg"
+        }
       ],
       "sentences": [
-        { "en": "What is it? — It's a cat.", "zh": "这是什么？——它是一只猫。" },
-        { "en": "Yes! It's a brown dog.", "zh": "对！它是一只棕色的狗。" }
+        {
+          "en": "What is it? — It's a cat.",
+          "zh": "这是什么？——它是一只猫。"
+        },
+        {
+          "en": "Yes! It's a brown dog.",
+          "zh": "对！它是一只棕色的狗。"
+        }
       ],
       "activity": {
         "name": "手偶问与答",
@@ -249,13 +355,59 @@
         "tip": "第三方（手偶）提问，比家长直接问压力小"
       },
       "quiz": [
-        { "q": "猫", "answer": "cat", "options": ["cat", "dog", "bird", "bag"] },
-        { "q": "狗", "answer": "dog", "options": ["dog", "cat", "bird", "box"] },
-        { "q": "鸟", "answer": "bird", "options": ["bird", "dog", "cat", "bed"] },
-        { "q": "棕色", "answer": "brown", "options": ["brown", "white", "red", "pink"] },
-        { "q": "白色", "answer": "white", "options": ["white", "brown", "black", "green"] }
+        {
+          "q": "猫",
+          "answer": "cat",
+          "options": [
+            "cat",
+            "dog",
+            "bird",
+            "bag"
+          ]
+        },
+        {
+          "q": "狗",
+          "answer": "dog",
+          "options": [
+            "dog",
+            "cat",
+            "bird",
+            "box"
+          ]
+        },
+        {
+          "q": "鸟",
+          "answer": "bird",
+          "options": [
+            "bird",
+            "dog",
+            "cat",
+            "bed"
+          ]
+        },
+        {
+          "q": "棕色",
+          "answer": "brown",
+          "options": [
+            "brown",
+            "white",
+            "red",
+            "pink"
+          ]
+        },
+        {
+          "q": "白色",
+          "answer": "white",
+          "options": [
+            "white",
+            "brown",
+            "black",
+            "green"
+          ]
+        }
       ],
-      "parentTip": "孩子说单词就接成短句：「Cat!」→「Yes, it's a cat.」。纠错会让孩子紧张，重复正确版本就够了。"
+      "parentTip": "孩子说单词就接成短句：「Cat!」→「Yes, it's a cat.」。纠错会让孩子紧张，重复正确版本就够了。",
+      "scene": "scene_l4.jpg"
     }
   ]
 }

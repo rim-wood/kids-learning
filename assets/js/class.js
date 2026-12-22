@@ -44,10 +44,12 @@
   }
 
   function vocabMarkup(v) {
-    var pic = F ? F.emojiFor(v.word) : '✨';
+    var pic = v.img
+      ? '<img class="class-vocab-img" src="assets/images/' + esc(v.img) + '" alt="' + esc(v.word) + '">'
+      : '<span class="class-vocab-emoji">' + (F ? F.emojiFor(v.word) : '✨') + '</span>';
     return '<div class="class-vocab-card">' +
       '<button class="class-vocab-speak" data-speak="' + esc(v.word) + '" aria-label="朗读 ' + esc(v.word) + '">' +
-      '<span class="class-vocab-emoji">' + pic + '</span></button>' +
+      pic + '</button>' +
       '<div class="class-vocab-word">' + esc(v.word) + '</div>' +
       '<div class="class-vocab-zh">' + esc(v.zh) + '</div>' +
       (v.example ? '<button class="class-example" data-speak="' + esc(v.example) + '">' + esc(v.example) + ' 🔊</button>' : '') +
@@ -93,9 +95,14 @@
     var outputTag = lesson.outputLevel === 'zero' ? '零输出 · 只听只指'
       : lesson.outputLevel === 'low' ? '低输出 · 可跟读' : '输出展示 · 说词也算';
 
+    var heroPic = lesson.scene
+      ? '<img class="class-hero-scene" src="assets/images/' + esc(lesson.scene) + '" alt="">'
+      : (F ? F.mascot('happy') : '');
+    var songBox = lesson.song && window.Songs ? window.Songs.render(lesson.song) : '';
+
     var html =
       '<div class="class-hero" style="--class-color:' + esc(color) + '">' +
-      '<div class="class-mascot">' + (F ? F.mascot('happy') : '') + '</div>' +
+      '<div class="class-mascot">' + heroPic + '</div>' +
       '<div class="class-hero-main">' +
       '<div class="class-kicker">第 ' + lesson.no + ' / ' + classes.length + ' 节 · ' + esc(week.title) + '</div>' +
       '<h1>' + esc(lesson.typeIcon) + ' ' + esc(lesson.title) + '</h1>' +
@@ -127,6 +134,9 @@
         '<div class="class-activity"><h3>' + esc(lesson.activity.name) + '</h3>' +
         '<p>' + esc(lesson.activity.how) + '</p><div class="class-step-tip">💡 ' + esc(lesson.activity.tip) + '</div></div></section>' : '') +
 
+      (songBox ? '<section class="class-section"><div class="class-section-head"><h2>🎵 本周儿歌</h2>' +
+        '<span class="class-section-sub">点播放听旋律，带孩子一起唱</span></div>' + songBox + '</section>' : '') +
+
       (lesson.quiz && lesson.quiz.length ? '<section class="class-section"><div class="class-section-head"><h2>📝 5 题小测验</h2>' +
         '<span class="class-section-sub">看中文选英文，不计分，答错只重做</span></div>' +
         '<div id="class-quiz">' + quizMarkup(lesson.quiz) + '</div>' +
@@ -139,6 +149,7 @@
       '<div class="class-pager"><span></span>' + nextBtn + '</div>';
 
     document.getElementById('class-content').innerHTML = html;
+    if (window.Songs) window.Songs.bind(document.getElementById('class-content'));
     bindEvents(lesson);
   }
 

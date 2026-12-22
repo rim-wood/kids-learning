@@ -3,7 +3,7 @@
 
   var EMOJI = {
     'and': '➕', 'angry': '😠', 'animal station': '🐾', 'apple': '🍎', 'apples': '🍎',
-    'arms': '💪', 'baby': '👶', 'bag': '🎒', 'ball': '⚽', 'banana': '🍌',
+    'arms': '💪', 'baby': '👶', 'bag': '🎒', 'ball': '⚽', 'banana': '🍌', 'bear': '🐻',
     'bathroom': '🛁', 'bed': '🛏️', 'bedroom': '🛌', 'behind': '↩️', 'big': '🐘',
     'bike': '🚲', 'bird': '🐦', 'blocks': '🧱', 'boots': '🥾', 'box': '📦',
     'boy': '👦', 'bread': '🍞', 'breakfast': '🥞', 'bridge': '🌉', 'brother': '👦',
