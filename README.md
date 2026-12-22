@@ -21,7 +21,7 @@ A personal learning hub for my son, organized by subject. Currently includes the
 
 ## 功能
 
-- 学科总览与按主题月分类、关键词搜索
+- 学科总览与按年份、主题月分类、关键词搜索
 - 单词卡片翻转记忆、英文点读发音（浏览器 Web Speech API）
 - 目标句型跟读、家长提示与每周教学要点
 - 每节课自动生成 5 题小测验
@@ -30,65 +30,73 @@ A personal learning hub for my son, organized by subject. Currently includes the
 
 ## 目录结构
 
+数据与代码分离，课程数据按年份存放为独立 JSON，避免单个文件过大：
+
 ```
 .
-├── index.html                  # 首页：学科总览、统计、推荐课程、家长指南
-├── subject.html                # 学科课程列表（支持搜索与分类筛选）
-├── lesson.html                 # 课程详情页（单词卡、点读、测验）
-├── config/site.js              # 学科模块配置
-├── subjects/english/data.js    # 英语课程素材
-└── assets/                     # 样式与脚本
+├── index.html                       # 首页：学科总览、统计、推荐课程、家长指南
+├── subject.html                     # 学科课程列表（支持年份、分类筛选与搜索）
+├── lesson.html                      # 课程详情页（单词卡、点读、测验）
+├── config/site.js                   # 学科模块配置（含各年份 JSON 路径）
+├── subjects/english/2027/data.json  # 英语 2027 年课程数据（纯 JSON）
+└── assets/                          # 样式与脚本（core.js 负责按年份加载 JSON）
 ```
 
-## 本地打开
+## 本地预览
 
-无需 Python、Node 或任何构建工具，直接用浏览器打开 `index.html` 即可使用全部功能（课程、单词卡、小测验、进度保存）。
-
-如果在 `file://` 协议下个别浏览器的语音朗读受限，可选地用任意静态服务器预览，例如 VS Code 的 Live Server 插件，或：
+页面通过 `fetch` 加载按年份存放的 JSON 数据，浏览器对 `file://` 协议的本地文件请求有安全限制，因此需要用任意静态服务器预览（无需 Python，也不用构建工具）。例如 VS Code 的 Live Server 插件，或在项目根目录运行：
 
 ```bash
 npx serve .
 ```
 
-也可以直接推送到 GitHub Pages 后用线上地址访问，语音朗读功能完整可用。
+然后打开终端显示的本地地址。推送到 GitHub Pages 后直接访问线上地址即可，功能完整可用。
 
 ## 修改或新增一节课
 
-编辑 `subjects/english/data.js`，在 `lessons` 数组中按 `id` 命名规则（`2027-月-w周`，如 `2027-07-w3`）修改或追加对象：
+编辑对应年份的 `subjects/english/2027/data.json`（纯 JSON，注意键名和字符串都要用双引号、不能有注释），在 `lessons` 数组中按 `id` 命名规则（`年份-月-w周`，如 `2027-07-w3`）修改或追加对象：
 
-```js
+```json
 {
-  id: '2027-07-w5',           // 唯一标识，2027-月-w周
-  title: '7月 W5 · 主题',
-  enTitle: 'English Title',
-  category: 'm7',             // 对应 categories 中的月份 id（m1–m12）
-  level: 'Q3 问答→连句',
-  age: '5-5.3岁',
-  minutes: 20,
-  featured: false,            // 设为 true 会显示在首页推荐
-  summary: '本周目标句型与一句话简介',
-  tip: '给家长的教学建议',
-  vocab: [                    // 建议 4–6 个，页面会自动生成 5 题小测验
-    { word: 'under', zh: '在……下面', example: "It's under the table." }
+  "id": "2027-07-w5",
+  "title": "7月 W5 · 主题",
+  "enTitle": "English Title",
+  "category": "m7",
+  "level": "Q3 问答→连句",
+  "age": "5-5.3岁",
+  "minutes": 20,
+  "featured": false,
+  "summary": "本周目标句型与一句话简介",
+  "tip": "给家长的教学建议",
+  "vocab": [
+    { "word": "under", "zh": "在……下面", "example": "It's under the table." }
   ],
-  sentences: [
-    { en: "Where's the ball?", zh: '球在哪儿？' }
+  "sentences": [
+    { "en": "Where's the ball?", "zh": "球在哪儿？" }
   ],
-  notes: [                    // 「标题：内容」格式会自动加粗标题
-    '主教材：绘本 / 儿歌 / 动画',
-    '课后练习：玩法与做法（练「听懂」/「会说」/「综合」）',
-    '复现：穿插的旧句型',
-    '周末生活：真实场景任务'
+  "notes": [
+    "主教材：绘本 / 儿歌 / 动画",
+    "课后练习：玩法与做法（练「听懂」/「会说」/「综合」）",
+    "复现：穿插的旧句型",
+    "周末生活：真实场景任务"
   ]
 }
 ```
 
-保存后刷新页面即可看到更新；提交推送到 GitHub 后，Pages 会自动更新。
+`year` 字段由加载器根据文件所在年份自动附加，`category` 对应同文件 `categories` 中的月份 id（`m1`–`m12`）；`vocab` 建议 4–6 个，页面会自动生成 5 题小测验；`notes` 中「标题：内容」格式会自动加粗标题。保存后刷新页面即可看到更新；提交推送到 GitHub 后，Pages 会自动更新。
+
+## 新增一个年份
+
+按年份隔离数据，避免单个 JSON 过大：
+
+1. 新建 `subjects/english/2028/data.json`，结构与 `2027/data.json` 一致（包含 `name`、`en`、`description`、`categories`、`lessons`），课程 `id` 以 `2028-` 开头。
+2. 在 `config/site.js` 的英语 `data` 数组中追加一项 `{ year: 2028, path: 'subjects/english/2028/data.json' }`。
+3. 页面会自动加载所有年份并合并课程，课程列表页顶部会出现年份筛选按钮。
 
 ## 新增一个学科
 
-1. 在 `config/site.js` 的 `subjects` 中增加一项，去掉 `planned: true`，并指定 `data` 路径，如 `subjects/math/data.js`。
-2. 新建 `subjects/math/data.js`，调用 `window.registerSubject('math', { ... })`，结构与 `subjects/english/data.js` 一致（包含 `categories` 和 `lessons`）。
+1. 在 `config/site.js` 的 `subjects` 中增加一项，去掉 `planned: true`，并指定 `data` 为年份 JSON 数组，如 `[{ year: 2027, path: 'subjects/math/2027/data.json' }]`（也可兼容单个 JS 文件路径）。
+2. 新建对应的 JSON 文件，包含 `name`、`en`、`description`、`categories` 和 `lessons`，结构与 `subjects/english/2027/data.json` 一致。
 3. 在 `assets/js/ui.js` 的导航中按需加入入口。
 
 ## 发布说明

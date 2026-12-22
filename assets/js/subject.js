@@ -24,7 +24,21 @@
     document.getElementById('subject-desc').textContent = data.description || meta.desc;
 
     var activeCat = 'all';
+    var activeYear = null;
+    var years = L.getYears(sid);
     var keyword = '';
+
+    function renderYears() {
+      var box = document.getElementById('year-chips');
+      if (!years.length) { box.innerHTML = ''; return; }
+      var list = [{ year: null, name: '全部年份' }].concat(years.map(function (y) {
+        return { year: y, name: y + ' 年' };
+      }));
+      box.innerHTML = list.map(function (y) {
+        return '<button class="chip' + (activeYear === y.year ? ' active' : '') + '" data-year="' +
+          (y.year == null ? '' : y.year) + '">' + esc(y.name) + '</button>';
+      }).join('');
+    }
 
     function renderChips() {
       var cats = [{ id: 'all', name: '全部' }].concat(data.categories || []);
@@ -35,6 +49,7 @@
 
     function renderLessons() {
       var list = (data.lessons || []).filter(function (lesson) {
+        if (activeYear != null && lesson.year !== activeYear) return false;
         if (activeCat !== 'all' && lesson.category !== activeCat) return false;
         if (!keyword) return true;
         var hay = [lesson.title, lesson.enTitle, lesson.summary].concat(
@@ -49,6 +64,15 @@
         : '<div class="empty" style="grid-column:1/-1">没有找到匹配的课程，换个关键词试试。</div>';
     }
 
+    document.getElementById('year-chips').addEventListener('click', function (e) {
+      var btn = e.target.closest('.chip');
+      if (!btn) return;
+      var y = btn.getAttribute('data-year');
+      activeYear = y ? Number(y) : null;
+      renderYears();
+      renderLessons();
+    });
+
     document.getElementById('category-chips').addEventListener('click', function (e) {
       var btn = e.target.closest('.chip');
       if (!btn) return;
@@ -62,6 +86,7 @@
       renderLessons();
     });
 
+    renderYears();
     renderChips();
     renderLessons();
   }).catch(function (err) {

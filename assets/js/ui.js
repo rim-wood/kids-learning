@@ -52,6 +52,7 @@
       '<span>' + ICONS.book + ' ' + count + ' 个词句</span>' +
       (lesson.minutes ? '<span>' + ICONS.clock + ' ' + lesson.minutes + ' 分钟</span>' : '') +
       (lesson.age ? '<span>' + esc(lesson.age) + '</span>' : '') +
+      (lesson.year ? '<span>' + esc(lesson.year) + ' 年</span>' : '') +
       '</div></a>';
   }
 

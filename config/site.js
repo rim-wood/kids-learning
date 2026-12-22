@@ -10,7 +10,9 @@ window.SITE_CONFIG = {
       icon: 'Aa',
       desc: '12 个主题月、48 周：从词块短句到看图讲故事，含绘本儿歌与课后练习',
       accent: '#f2724c',
-      data: 'subjects/english/data.js'
+      data: [
+        { year: 2027, path: 'subjects/english/2027/data.json' }
+      ]
     },
     {
       id: 'math',
