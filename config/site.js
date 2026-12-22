@@ -1,14 +1,14 @@
 window.SITE_CONFIG = {
   title: '小小学习营',
   subtitle: '儿子的专属教学资料库',
-  description: '按学科整理的学习素材，支持点读发音、单词卡片和小测验。',
+  description: '2027 全年英语启蒙 · 12 个主题月、48 个教学周，支持点读发音、单词卡、小测验与进度记录。',
   subjects: [
     {
       id: 'english',
       name: '英语',
       en: 'English',
       icon: 'Aa',
-      desc: '自然拼读、主题词汇、日常口语、句型语法、儿歌与绘本',
+      desc: '12 个主题月、48 周：从词块短句到看图讲故事，含绘本儿歌与课后练习',
       accent: '#f2724c',
       data: 'subjects/english/data.js'
     },
