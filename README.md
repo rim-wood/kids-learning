@@ -4,7 +4,7 @@ A personal learning hub for my son, organized by subject. Currently includes the
 
 面向儿子的个人教学资料库。项目以「教学」为主体，按学科模块组织内容，目前已完成 **英语（English）** 2027 全年课程，后续可按需新增数学、语文等学科。
 
-发布地址：https://rim-wood.github.io/kids-learning/
+发布地址：https://teach.orangeaipro.com/
 
 ## 课程内容
 
@@ -61,6 +61,6 @@ npx serve .
 
 1. 将本目录内容推送到 GitHub 仓库的 `main` 分支根目录。
 2. 在仓库 **Settings → Pages → Build and deployment** 中选择 **Deploy from a branch**，分支选 `main`、目录选 `/ (root)`，保存。
-3. 等待约 1 分钟，访问 `https://<用户名>.github.io/<仓库名>/`（当前为 https://rim-wood.github.io/kids-learning/ ）。
+3. 等待约 1 分钟，访问 `https://<用户名>.github.io/<仓库名>/`；已通过 `CNAME` 绑定自定义域名，当前正式地址为 https://teach.orangeaipro.com/ 。
 
-所有页面与资源均使用相对路径，因此支持在 GitHub Pages 的仓库子路径下直接访问；`.nojekyll` 用于确保静态文件不被 Jekyll 处理。之后每次推送修改，Pages 会自动更新。
+所有页面与资源均使用相对路径，因此支持在 GitHub Pages 的仓库子路径下直接访问；`.nojekyll` 用于确保静态文件不被 Jekyll 处理；`CNAME` 记录自定义域名。之后每次推送修改，Pages 会自动更新。
