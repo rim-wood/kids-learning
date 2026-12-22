@@ -7,6 +7,8 @@
   document.getElementById('header').innerHTML = U.renderHeader('home');
   document.getElementById('footer').innerHTML = U.renderFooter();
   document.getElementById('hero-desc').textContent = L.config.description;
+  document.getElementById('hero-mascot').innerHTML = window.Fun ? window.Fun.mascot('happy') : '';
+  if (window.Fun) window.Fun.init();
 
   L.loadAllSubjects().then(function () {
     var cfg = L.config;

@@ -9,6 +9,7 @@
   document.getElementById('header').innerHTML = U.renderHeader(sid);
   document.getElementById('footer').innerHTML = U.renderFooter();
   document.getElementById('search-icon').innerHTML = U.icons.search;
+  if (window.Fun) window.Fun.init();
 
   var meta = L.getSubjectMeta(sid);
   if (!meta || meta.planned) {

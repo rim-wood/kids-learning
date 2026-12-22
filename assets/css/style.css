@@ -1,15 +1,15 @@
 :root {
-  --bg: #faf7f2;
+  --bg: #fff9f0;
   --surface: #ffffff;
-  --ink: #2d2a27;
-  --muted: #7c756e;
-  --line: #ece5dc;
+  --ink: #332c26;
+  --muted: #857a70;
+  --line: #f0e2d0;
   --primary: #f2724c;
   --primary-dark: #dc5b35;
   --teal: #2aa89b;
-  --shadow: 0 8px 28px rgba(61, 44, 30, 0.06);
-  --shadow-lg: 0 16px 40px rgba(61, 44, 30, 0.1);
-  --radius: 18px;
+  --shadow: 0 8px 24px rgba(214, 150, 96, 0.12);
+  --shadow-lg: 0 16px 38px rgba(214, 150, 96, 0.2);
+  --radius: 22px;
 }
 
 * { box-sizing: border-box; }
@@ -529,4 +529,284 @@ button { cursor: pointer; }
   .container { padding: 0 16px; }
   .quiz-options { grid-template-columns: 1fr; }
   .vocab-grid { grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); }
+}
+
+/* ================= 卡通趣味增强 ================= */
+
+@keyframes fun-float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+@keyframes fun-pop {
+  0% { opacity: 0; transform: scale(.82) translateY(10px); }
+  60% { transform: scale(1.04) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes fun-fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fun-wiggle {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-8deg); }
+  75% { transform: rotate(8deg); }
+}
+@keyframes fun-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.14); }
+}
+@keyframes fun-confetti-fall {
+  0% { opacity: 1; transform: translateY(-10px) rotate(0deg); }
+  100% { opacity: 0; transform: translateY(105vh) rotate(620deg); }
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 210, 150, .28) 0 90px, transparent 92px),
+    radial-gradient(circle at 88% 30%, rgba(140, 224, 210, .22) 0 70px, transparent 72px),
+    radial-gradient(circle at 78% 82%, rgba(255, 180, 190, .2) 0 110px, transparent 112px);
+  background-attachment: fixed;
+}
+
+.hero h1 { animation: fun-fade-up .6s ease both; }
+.hero h1 span {
+  display: inline-block;
+  animation: fun-wiggle 3.5s ease-in-out infinite;
+}
+.hero-actions .btn, .page-head .btn { animation: fun-fade-up .6s ease .1s both; }
+
+.btn {
+  border-radius: 16px;
+  border-bottom-width: 3px;
+  transition: transform .14s ease, background .15s, box-shadow .15s;
+}
+.btn:hover { transform: translateY(-2px) scale(1.02); }
+.btn:active { transform: translateY(2px) scale(.98); }
+
+.btn-primary { border-bottom-color: var(--primary-dark); }
+.btn-ghost { border-bottom-color: #e6d8c6; }
+
+.subject-card, .lesson-card, .panel, .stats-card, .guide-card {
+  border-radius: 24px;
+  border-width: 2px;
+  animation: fun-fade-up .45s ease both;
+}
+.lesson-card, .subject-card { border-bottom-width: 4px; }
+.lesson-card:hover, .subject-card:not(.planned):hover { transform: translateY(-5px) rotate(-.4deg); }
+
+.subject-icon {
+  border-radius: 16px;
+  font-size: 22px;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, .08);
+}
+.brand-mark { border-radius: 12px; font-size: 20px; }
+
+/* 课程卡片主题徽章 */
+.lesson-emoji {
+  position: absolute;
+  right: 16px;
+  bottom: 44px;
+  font-size: 40px;
+  line-height: 1;
+  opacity: .22;
+  pointer-events: none;
+  transform: rotate(-12deg);
+  transition: transform .2s, opacity .2s;
+}
+.lesson-card:hover .lesson-emoji { transform: rotate(0) scale(1.18); opacity: .45; }
+.lesson-card { position: relative; overflow: hidden; }
+.lesson-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: #fff4e8;
+  font-size: 18px;
+  flex: none;
+  margin-right: 6px;
+}
+
+/* 首页吉祥物 */
+.hero-mascot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.fun-mascot {
+  width: 92px;
+  height: 92px;
+  animation: fun-float 3.2s ease-in-out infinite;
+  filter: drop-shadow(0 8px 12px rgba(214, 150, 96, .25));
+}
+.page-mascot .fun-mascot {
+  width: 66px;
+  height: 66px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.hero h1 { display: inline-block; }
+.hero-emojis { font-size: 26px; letter-spacing: 4px; display: inline-block; margin-left: 6px; }
+
+/* 单词卡：大图 + 3D 翻卡 */
+.vocab-card {
+  min-height: 168px;
+  border-radius: 20px;
+  border: 2px solid var(--line);
+  border-bottom-width: 4px;
+  padding: 14px 16px;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(180deg, #fffdf8, #fff6eb);
+  transform-style: preserve-3d;
+  perspective: 600px;
+  animation: fun-pop .4s ease both;
+}
+.vocab-card:nth-child(2n) { animation-delay: .05s; }
+.vocab-card:nth-child(3n) { animation-delay: .1s; }
+.vocab-card:hover { transform: translateY(-4px) rotate(-1deg); }
+.vocab-card:active { transform: scale(.96); }
+.vocab-emoji {
+  font-size: 46px;
+  line-height: 1.15;
+  margin-bottom: 2px;
+  transition: transform .3s cubic-bezier(.34, 1.56, .64, 1);
+}
+.vocab-card:hover .vocab-emoji { transform: scale(1.16) rotate(-6deg); }
+.vocab-card.flipped {
+  background: linear-gradient(180deg, #f0fbf8, #e3f6f1);
+  border-color: #a6ded6;
+  animation: fun-pop .32s ease;
+}
+.vocab-card.flipped .vocab-emoji { transform: scale(1.2) rotate(8deg); }
+.vocab-word { font-size: 22px; }
+.vocab-card.speaking { animation: fun-pulse .5s ease; border-color: var(--primary); }
+
+.vocab-speak {
+  border-radius: 11px;
+  border-bottom-width: 2px;
+  border-bottom-color: #e8d8c6;
+  transition: transform .15s, background .15s;
+}
+.vocab-speak:hover { transform: scale(1.12); }
+.vocab-speak.speaking { animation: fun-pulse .6s ease infinite; }
+
+/* 句型卡 */
+.sentence-row {
+  border-radius: 18px;
+  border: 2px solid var(--line);
+  animation: fun-fade-up .4s ease both;
+}
+.sentence-emoji {
+  font-size: 30px;
+  margin-right: 12px;
+  align-self: center;
+  transition: transform .2s;
+}
+.sentence-row:hover .sentence-emoji { transform: scale(1.2) rotate(-8deg); }
+.sentence-row > div:first-child { display: flex; align-items: flex-start; }
+.icon-btn:hover { transform: scale(1.1); }
+.icon-btn.speaking { animation: fun-pulse .6s ease infinite; }
+
+/* 提示与拓展 */
+.tip-box {
+  border-radius: 18px;
+  border-width: 2px;
+  position: relative;
+  padding-left: 54px;
+}
+.tip-box::before {
+  content: '💡';
+  position: absolute;
+  left: 16px;
+  top: 14px;
+  font-size: 22px;
+}
+.panel-head h2::before { content: '✨ '; }
+
+/* 测验 */
+.quiz-option {
+  border-radius: 16px;
+  border: 2px solid var(--line);
+  border-bottom-width: 4px;
+  animation: fun-pop .3s ease both;
+}
+.quiz-option:hover { transform: translateY(-2px) scale(1.02); }
+.quiz-option:active { transform: scale(.97); }
+.quiz-option.correct { animation: fun-pop .35s ease; }
+.quiz-option.wrong { animation: fun-wiggle .4s ease; }
+.quiz-emoji { font-size: 22px; margin-right: 8px; }
+.quiz-result {
+  background: linear-gradient(180deg, #fff9ee, #fff2df);
+  border-radius: 18px;
+  border: 2px dashed #f3c98b;
+  animation: fun-pop .45s ease both;
+}
+.quiz-result h3::before { content: '🎉 '; }
+.quiz-progress::before { content: '🎈 '; }
+
+/* 筛选标签 */
+.chip {
+  border-radius: 99px;
+  border-width: 2px;
+  transition: transform .12s, background .15s, color .15s;
+}
+.chip:hover { transform: translateY(-2px); }
+.chip.active { transform: scale(1.04); }
+.search-box input { border-radius: 16px; border-width: 2px; }
+
+/* 统计与进度 */
+.stats-value { color: var(--primary); }
+.progress-fill {
+  background: linear-gradient(90deg, #f2724c, #f9b84a, #2aa89b, #6b7cf6);
+  background-size: 200% 100%;
+  animation: fun-rainbow 3s linear infinite;
+}
+@keyframes fun-rainbow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* 指南卡片 */
+.guide-card { border-bottom-width: 4px; }
+.guide-num {
+  border-radius: 12px;
+  font-size: 18px;
+  box-shadow: 0 3px 0 rgba(242, 114, 76, .25);
+}
+
+/* 声音开关 */
+.fun-sound-btn {
+  margin-left: auto;
+  padding: 6px 12px;
+  border-radius: 99px;
+  border: 2px solid var(--line);
+  background: #fff;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  transition: transform .12s, background .15s;
+}
+.fun-sound-btn:hover { transform: scale(1.05); background: #fff4e8; }
+.page-head { position: relative; }
+
+/* 撒花彩带 */
+.fun-confetti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999;
+  overflow: hidden;
+}
+.fun-confetti-bit {
+  position: absolute;
+  top: -20px;
+  animation: fun-confetti-fall linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }

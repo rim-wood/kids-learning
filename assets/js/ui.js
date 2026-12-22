@@ -23,9 +23,9 @@
       return '<a href="' + n.href + '"' + (active === n.key ? ' class="active"' : '') + '>' + n.label + '</a>';
     }).join('');
     return '<header class="site-header"><div class="container header-inner">' +
-      '<a class="brand" href="index.html"><span class="brand-mark">' + esc(cfg.title.slice(0, 1)) + '</span>' +
+      '<a class="brand" href="index.html"><span class="brand-mark">🐻</span>' +
       '<span>' + esc(cfg.title) + '</span></a>' +
-      '<nav class="nav">' + nav + '</nav></div></header>';
+      '<nav class="nav">' + nav + (window.Fun ? window.Fun.soundToggle() : '') + '</nav></div></header>';
   }
 
   function renderFooter() {
@@ -40,9 +40,11 @@
     var done = L.isDone(subjectId, lesson.id);
     var count = (lesson.vocab || []).length;
     var href = 'lesson.html?subject=' + encodeURIComponent(subjectId) + '&lesson=' + encodeURIComponent(lesson.id);
+    var emoji = window.Fun ? window.Fun.monthEmoji(lesson.category) : '⭐';
     return '<a class="lesson-card" href="' + href + '">' +
+      '<span class="lesson-emoji" aria-hidden="true">' + emoji + '</span>' +
       '<div class="lesson-top">' +
-      '<span class="tag" style="background:' + esc(cat.color) + '1f;color:' + esc(cat.color) + '">' + esc(cat.name) + '</span>' +
+      '<span class="tag" style="background:' + esc(cat.color) + '1f;color:' + esc(cat.color) + '"><span class="lesson-badge">' + emoji + '</span>' + esc(cat.name) + '</span>' +
       (done ? '<span class="tag tag-done">' + ICONS.check + ' 已学完</span>' : '<span class="tag">' + esc(lesson.level || '入门') + '</span>') +
       '</div>' +
       '<h3 class="lesson-title">' + esc(lesson.title) + '</h3>' +

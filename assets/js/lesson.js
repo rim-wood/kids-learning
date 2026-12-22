@@ -2,12 +2,15 @@
   'use strict';
   var L = window.Learn;
   var U = window.UI;
+  var F = window.Fun;
   var esc = L.escapeHtml;
   var q = L.getQuery();
   var sid = q.subject || 'english';
 
   document.getElementById('header').innerHTML = U.renderHeader(sid);
   document.getElementById('footer').innerHTML = U.renderFooter();
+  document.getElementById('page-mascot').innerHTML = F ? F.mascot('happy') : '';
+  if (F) F.init();
 
   var meta = L.getSubjectMeta(sid);
   L.loadSubject(sid).then(function (data) {
@@ -26,21 +29,23 @@
     document.getElementById('crumb-subject').href = 'subject.html?subject=' + encodeURIComponent(sid);
     document.getElementById('crumb-lesson').textContent = lesson.title;
     document.getElementById('lesson-title').textContent = lesson.title + (lesson.enTitle ? ' · ' + lesson.enTitle : '');
+    var monthIcon = F ? F.monthEmoji(lesson.category) : '⭐';
     document.getElementById('lesson-meta').innerHTML =
-      '<span class="tag" style="background:' + esc(cat.color) + '1f;color:' + esc(cat.color) + '">' + esc(cat.name) + '</span> ' +
+      '<span class="tag" style="background:' + esc(cat.color) + '1f;color:' + esc(cat.color) + '">' + monthIcon + ' ' + esc(cat.name) + '</span> ' +
       esc(lesson.level || '入门') + (lesson.age ? ' · ' + esc(lesson.age) : '') +
       (lesson.minutes ? ' · 约 ' + lesson.minutes + ' 分钟' : '');
 
     var btnDone = document.getElementById('btn-done');
     function refreshDone() {
       var done = L.isDone(sid, lesson.id);
-      btnDone.textContent = done ? '已学完（点击取消）' : '标记学完';
+      btnDone.textContent = done ? '✅ 已学完（点击取消）' : '🌟 标记学完';
       btnDone.className = done ? 'btn btn-ghost' : 'btn btn-primary';
     }
     refreshDone();
     btnDone.addEventListener('click', function () {
-      L.toggleDone(sid, lesson.id);
+      var wasDone = L.toggleDone(sid, lesson.id);
       refreshDone();
+      if (wasDone && F) { F.play('done'); F.confetti(); }
     });
 
     var body = document.getElementById('lesson-body');
@@ -55,8 +60,10 @@
       '<h2>单词卡片</h2><span class="hint">点击卡片翻转中英文，点击喇叭听发音</span></div>' +
       '<button class="btn btn-ghost btn-sm" id="btn-reset-cards">重置卡片</button></div>' +
       '<div class="vocab-grid" id="vocab-grid">' + vocab.map(function (v, i) {
+        var pic = F ? F.emojiFor(v.word) : '✨';
         return '<div class="vocab-card" data-i="' + i + '">' +
           '<button class="vocab-speak" data-speak="' + esc(v.word) + '" aria-label="朗读 ' + esc(v.word) + '">' + U.icons.speaker + '</button>' +
+          '<div class="vocab-emoji" aria-hidden="true">' + pic + '</div>' +
           '<div class="vocab-word">' + esc(v.word) + '</div>' +
           (v.ipa ? '<div class="vocab-ipa">' + esc(v.ipa) + '</div>' : '') +
           '<div class="vocab-zh" hidden>' + esc(v.zh) + '</div>' +
@@ -68,10 +75,14 @@
     if (sentences.length) {
       html += '<section class="panel"><div class="panel-head"><div>' +
         '<h2>句型跟读</h2><span class="hint">先听一遍，再带孩子一起大声读</span></div></div>' +
-        '<div class="sentence-list">' + sentences.map(function (s) {
-          return '<div class="sentence-row"><div><div class="sentence-en">' + esc(s.en) + '</div>' +
+        '<div class="sentence-list">' + sentences.map(function (s, i) {
+          var pic = F ? F.emojiFor(s.en) : '💬';
+          if (pic === '🔤') pic = ['💬', '🗣️', '🎈', '⭐'][i % 4];
+          return '<div class="sentence-row"><div>' +
+            '<span class="sentence-emoji" aria-hidden="true">' + pic + '</span>' +
+            '<div><div class="sentence-en">' + esc(s.en) + '</div>' +
             (s.zh ? '<div class="sentence-zh">' + esc(s.zh) + '</div>' : '') +
-            '</div><button class="icon-btn" data-speak="' + esc(s.en) + '" aria-label="朗读句子">' + U.icons.speaker + '</button></div>';
+            '</div></div><button class="icon-btn" data-speak="' + esc(s.en) + '" aria-label="朗读句子">' + U.icons.speaker + '</button></div>';
         }).join('') + '</div></section>';
     }
 
@@ -100,18 +111,24 @@
       var speakBtn = e.target.closest('[data-speak]');
       if (speakBtn) {
         e.stopPropagation();
+        if (F) F.play('tap');
         if (activeBtn) markSpeaking(activeBtn, false);
         activeBtn = speakBtn;
         L.speak(speakBtn.getAttribute('data-speak'), 0.82, function () {
           markSpeaking(speakBtn, true);
+          var card = speakBtn.closest('.vocab-card');
+          if (card) card.classList.add('speaking');
         }, function () {
           markSpeaking(speakBtn, false);
+          var card = speakBtn.closest('.vocab-card');
+          if (card) card.classList.remove('speaking');
           if (activeBtn === speakBtn) activeBtn = null;
         });
         return;
       }
       var card = e.target.closest('.vocab-card');
       if (card) {
+        if (F) F.play('flip');
         card.classList.toggle('flipped');
         var showZh = card.classList.contains('flipped');
         card.querySelectorAll('.vocab-zh, .vocab-example').forEach(function (el) {
@@ -173,13 +190,15 @@
       return '<div class="quiz-progress">第 ' + (step + 1) + ' / ' + pool.length + ' 题</div>' +
         '<div class="quiz-question">' + esc(item.zh) + '</div>' +
         '<div class="quiz-options">' + options.map(function (o) {
+          var pic = F ? F.emojiFor(o.word) : '✨';
           return '<button class="quiz-option" data-answer="' + (o.word === item.word ? '1' : '0') + '">' +
-            esc(o.word) + '</button>';
+            '<span class="quiz-emoji" aria-hidden="true">' + pic + '</span>' + esc(o.word) + '</button>';
         }).join('') + '</div>';
     }
 
     function renderResult() {
       L.speak('Well done!', 0.9);
+      if (F) { F.play('cheer'); F.confetti(score === pool.length ? 42 : 24); }
       box.innerHTML = '<div class="quiz-result"><h3>答对 ' + score + ' / ' + pool.length + ' 题</h3>' +
         '<p style="color:var(--muted)">' + (score === pool.length ? '太棒了，全部答对！' : '继续练习，会越来越熟练！') + '</p>' +
         '<button class="btn btn-primary btn-sm" id="quiz-retry">再测一次</button></div>';
@@ -201,9 +220,13 @@
       if (!btn || locked) return;
       locked = true;
       var correct = btn.getAttribute('data-answer') === '1';
-      if (correct) { score++; btn.classList.add('correct'); }
-      else {
+      if (correct) {
+        score++;
+        btn.classList.add('correct');
+        if (F) { F.play('correct'); F.confetti(14); }
+      } else {
         btn.classList.add('wrong');
+        if (F) F.play('wrong');
         box.querySelectorAll('.quiz-option[data-answer="1"]').forEach(function (b) { b.classList.add('correct'); });
       }
       var item = pool[step];

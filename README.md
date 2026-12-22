@@ -23,6 +23,7 @@ A personal learning hub for my son, organized by subject. Currently includes the
 
 - 学科总览与按年份、主题月分类、关键词搜索
 - 单词卡片翻转记忆、英文点读发音（浏览器 Web Speech API）
+- 卡通插画与趣味互动：单词/句型/测验自动配 emoji 插图、合成提示音效、翻卡与朗读动画、答对撒花庆祝（可一键静音）
 - 目标句型跟读、家长提示与每周教学要点
 - 每节课自动生成 5 题小测验
 - 学习进度保存在本机浏览器（localStorage）
