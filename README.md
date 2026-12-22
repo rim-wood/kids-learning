@@ -57,7 +57,7 @@ npx serve .
 
 ## 发布说明
 
-本项目无需打包或构建，通过 GitHub Actions 自动部署到 GitHub Pages（`.github/workflows/deploy.yml`）：
+本项目无需打包或构建，通过 GitHub Actions 自动部署到 GitHub Pages（`.github/workflows/static.yml`）：
 
 1. 将本目录内容推送到 GitHub 仓库的 `main` 分支，Actions 会自动触发部署（也可在 **Actions** 页手动点 **Run workflow**）。
 2. 首次使用需在仓库 **Settings → Pages → Build and deployment** 中把 **Source** 设为 **GitHub Actions**；并在 **Settings → Pages → Custom domain** 中填写 `teach.orangeaipro.com`（`CNAME` 文件随产物一起发布）。
