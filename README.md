@@ -57,10 +57,10 @@ npx serve .
 
 ## 发布说明
 
-本项目无需打包或构建，可直接由 GitHub Pages 托管：
+本项目无需打包或构建，通过 GitHub Actions 自动部署到 GitHub Pages（`.github/workflows/deploy.yml`）：
 
-1. 将本目录内容推送到 GitHub 仓库的 `main` 分支根目录。
-2. 在仓库 **Settings → Pages → Build and deployment** 中选择 **Deploy from a branch**，分支选 `main`、目录选 `/ (root)`，保存。
-3. 等待约 1 分钟，访问 `https://<用户名>.github.io/<仓库名>/`；已通过 `CNAME` 绑定自定义域名，当前正式地址为 https://teach.orangeaipro.com/ 。
+1. 将本目录内容推送到 GitHub 仓库的 `main` 分支，Actions 会自动触发部署（也可在 **Actions** 页手动点 **Run workflow**）。
+2. 首次使用需在仓库 **Settings → Pages → Build and deployment** 中把 **Source** 设为 **GitHub Actions**；并在 **Settings → Pages → Custom domain** 中填写 `teach.orangeaipro.com`（`CNAME` 文件随产物一起发布）。
+3. 部署完成后访问 https://teach.orangeaipro.com/ （或 `https://<用户名>.github.io/<仓库名>/`）。
 
-所有页面与资源均使用相对路径，因此支持在 GitHub Pages 的仓库子路径下直接访问；`.nojekyll` 用于确保静态文件不被 Jekyll 处理；`CNAME` 记录自定义域名。之后每次推送修改，Pages 会自动更新。
+所有页面与资源均使用相对路径，因此支持在仓库子路径下直接访问；`.nojekyll` 用于确保静态文件不被 Jekyll 处理；`CNAME` 记录自定义域名。之后每次推送修改，Actions 会自动构建并发布。
