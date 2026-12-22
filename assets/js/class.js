@@ -77,6 +77,8 @@
     var color = week.category.color || '#f2724c';
     document.title = lesson.title + ' · 小小学习营';
     document.getElementById('crumb-week').textContent = week.title;
+    var kidLink = document.getElementById('kid-link');
+    if (kidLink) kidLink.href = 'kid.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(lesson.id);
 
     var tabs = classes.map(function (c, i) {
       var href = 'class.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(c.id);
@@ -135,7 +137,7 @@
         '<p>' + esc(lesson.activity.how) + '</p><div class="class-step-tip">💡 ' + esc(lesson.activity.tip) + '</div></div></section>' : '') +
 
       (songBox ? '<section class="class-section"><div class="class-section-head"><h2>🎵 本周儿歌</h2>' +
-        '<span class="class-section-sub">点播放听旋律，带孩子一起唱</span></div>' + songBox + '</section>' : '') +
+        '<span class="class-section-sub">点「听原版儿歌」跳转官方渠道，附官方歌词</span></div>' + songBox + '</section>' : '') +
 
       (lesson.quiz && lesson.quiz.length ? '<section class="class-section"><div class="class-section-head"><h2>📝 5 题小测验</h2>' +
         '<span class="class-section-sub">看中文选英文，不计分，答错只重做</span></div>' +

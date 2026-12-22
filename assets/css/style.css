@@ -965,13 +965,124 @@ body {
 .class-song-head strong { display: block; font-size: 16px; }
 .class-song-head span { font-size: 12px; color: var(--muted); }
 .class-song-play {
-  padding: 10px 18px; border-radius: 14px; border: 2px solid #3898ef; border-bottom-width: 4px;
-  background: #3898ef; color: #fff; font-size: 14px; font-weight: 700; cursor: pointer;
+  display: inline-block; padding: 10px 18px; border-radius: 14px;
+  border: 2px solid #3898ef; border-bottom-width: 4px;
+  background: #3898ef; color: #fff; font-size: 14px; font-weight: 700; text-decoration: none;
 }
 .class-song-play:hover { background: #2482dc; }
 .class-song-lyrics {
   margin-top: 12px; padding-top: 10px; border-top: 1px dashed #cde7ff;
   font-family: Georgia, serif; font-size: 14px; color: #556; line-height: 1.8;
+}
+.class-song-foot { margin-top: 10px; font-size: 11.5px; color: var(--muted); }
+.class-song-foot a { color: #2b84d8; text-decoration: underline; }
+
+.class-role-switch {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  background: linear-gradient(135deg, #fff2e8, #fff); border: 2px solid #f6d8c2;
+  border-radius: 16px; padding: 10px 16px; margin: 8px 0 18px;
+}
+.role-now { font-size: 14px; font-weight: 700; color: #a9602f; }
+
+/* ================= 孩子学习页 ================= */
+.kid-body {
+  background: linear-gradient(180deg, #fff6e8, #fef0f6 60%, #eef8ff);
+  min-height: 100vh;
+}
+.kid-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 20px; max-width: 900px; margin: 0 auto;
+}
+.kid-back {
+  padding: 8px 14px; border-radius: 99px; background: #fff; border: 2px solid var(--line);
+  font-size: 13px; font-weight: 700; color: var(--muted);
+}
+.kid-dots { display: flex; gap: 8px; }
+.kid-dot {
+  width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center;
+  background: #fff; border: 2px solid var(--line); font-size: 18px;
+}
+.kid-dot.active { border-color: var(--primary); background: #fff0e6; transform: scale(1.12); }
+.kid-sound-btn {
+  width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--line);
+  background: #fff; font-size: 18px; cursor: pointer;
+}
+
+.kid-main { max-width: 900px; margin: 0 auto; padding: 8px 20px 60px; }
+.kid-hero {
+  display: flex; align-items: center; gap: 16px; background: #fff;
+  border: 3px solid #ffdfc4; border-radius: 28px; padding: 16px 24px; margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(242, 114, 76, .12);
+}
+.kid-mascot .fun-mascot { width: 76px; height: 76px; }
+.kid-kicker { font-size: 14px; color: var(--primary); font-weight: 700; }
+.kid-hero h1 { margin: 2px 0 0; font-size: clamp(22px, 4vw, 30px); }
+
+.kid-block { margin-bottom: 24px; }
+.kid-block h2 { margin: 0 0 14px; font-size: 20px; }
+
+.kid-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.kid-card {
+  background: #fff; border: 3px solid #f0e2d0; border-bottom-width: 6px; border-radius: 24px;
+  padding: 14px 10px; text-align: center; animation: fun-pop .4s ease both;
+}
+.kid-card.speaking { border-color: var(--primary); animation: fun-pulse .5s ease; }
+.kid-card-btn {
+  width: 100%; border: 0; background: transparent; cursor: pointer; padding: 0;
+  display: flex; flex-direction: column; align-items: center;
+}
+.kid-card-img { width: 100%; max-width: 130px; aspect-ratio: 1; object-fit: contain; }
+.kid-card-emoji { font-size: 68px; line-height: 1.2; }
+.kid-card-btn:hover .kid-card-img, .kid-card-btn:hover .kid-card-emoji { transform: scale(1.08) rotate(-3deg); }
+.kid-card-img, .kid-card-emoji { transition: transform .2s; }
+.kid-card-word { font-size: 20px; font-weight: 800; margin-top: 4px; }
+.kid-card-zh { font-size: 14px; color: var(--teal); font-weight: 600; }
+
+.kid-says { display: grid; gap: 10px; }
+.kid-say {
+  display: flex; align-items: center; gap: 14px; width: 100%; text-align: left;
+  padding: 16px 20px; border-radius: 20px; border: 3px solid #cde7ff; border-bottom-width: 6px;
+  background: #fff; font-family: Georgia, serif; font-size: 19px; font-weight: 700; cursor: pointer;
+}
+.kid-say-ico { font-size: 26px; }
+.kid-say.speaking { border-color: #3898ef; animation: fun-pulse .5s ease; }
+
+.kid-game {
+  background: #fff; border: 3px solid #d8f0dd; border-radius: 26px; padding: 20px;
+  text-align: center; min-height: 180px;
+}
+.kid-game-ask { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+.kid-game-play {
+  padding: 14px 24px; border-radius: 18px; border: 3px solid #2aa89b; border-bottom-width: 6px;
+  background: #2aa89b; color: #fff; font-size: 18px; font-weight: 800; cursor: pointer;
+}
+.kid-game-play:hover { background: #229184; }
+.kid-game-opts { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.kid-game-opt {
+  width: 130px; padding: 12px; border-radius: 20px; border: 3px solid #f0e2d0; border-bottom-width: 6px;
+  background: #fffdf8; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px;
+}
+.kid-game-opt img, .kid-game-opt span { width: 96px; height: 96px; object-fit: contain; font-size: 60px; }
+.kid-game-opt small { font-size: 13px; color: var(--muted); }
+.kid-game-opt.correct { border-color: #5fc48a; background: #e8f7ee; }
+.kid-game-opt.wrong { border-color: #ef9a92; animation: fun-wiggle .4s; }
+.kid-game-done { font-size: 26px; font-weight: 800; color: #1c7d4b; padding: 20px; }
+.kid-again {
+  display: block; margin: 16px auto 0; padding: 12px 24px; border-radius: 16px;
+  border: 3px solid var(--primary); background: var(--primary); color: #fff; font-size: 16px; font-weight: 700; cursor: pointer;
+}
+.kid-finish { text-align: center; padding: 10px 0 20px; }
+.kid-next {
+  display: inline-block; padding: 16px 34px; border-radius: 20px;
+  border: 3px solid var(--primary-dark); border-bottom-width: 6px;
+  background: var(--primary); color: #fff; font-size: 20px; font-weight: 800; text-decoration: none;
+}
+.kid-next:hover { transform: translateY(-2px); }
+
+@media (max-width: 520px) {
+  .kid-cards { grid-template-columns: repeat(2, 1fr); }
+  .kid-game-opt { width: 100px; }
+  .kid-game-opt img, .kid-game-opt span { width: 72px; height: 72px; font-size: 46px; }
 }
 
 .class-materials, .class-parent-tip {
