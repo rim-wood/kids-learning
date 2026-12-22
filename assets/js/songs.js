@@ -1,14 +1,23 @@
 (function () {
   'use strict';
 
-  /* 官方原版儿歌：歌词来自 Super Simple Songs 官方歌曲页，音频跳转官方渠道播放，不内嵌版权音频 */
+  /* 官方原版儿歌：歌词来自 Super Simple Songs 官方歌曲页；音频跳转国内平台收听，不内嵌版权音频 */
+  function searchLinks(keyword) {
+    var kw = encodeURIComponent(keyword);
+    return [
+      { label: '📺 B 站听原版', url: 'https://search.bilibili.com/all?keyword=' + kw },
+      { label: '🎵 QQ 音乐', url: 'https://y.qq.com/n/ryqq/search?w=' + kw },
+      { label: '🎧 网易云音乐', url: 'https://music.163.com/#/search/m/?s=' + kw }
+    ];
+  }
+
   var SONGS = {
     'hello': {
       title: 'Hello!',
       zh: '你好歌 · Super Simple Songs',
       icon: '👋',
-      video: 'https://www.youtube.com/watch?v=tVlcKp3bWH8',
-      page: 'https://supersimple.com/song/hello/',
+      keyword: 'Super Simple Songs Hello 儿歌',
+      collection: null,
       lyrics: [
         'Hello, hello, hello, how are you?',
         'Hello, hello, hello, how are you?',
@@ -20,8 +29,8 @@
       title: 'Old MacDonald Had a Farm',
       zh: '老麦克唐纳有个农场 · Super Simple Songs',
       icon: '🚜',
-      video: 'https://www.youtube.com/watch?v=_6HzoUcx3eo',
-      page: 'https://supersimple.com/song/old-macdonald-had-a-farm-2018',
+      keyword: 'Super Simple Songs Old MacDonald Had a Farm',
+      collection: 'https://y.qq.com/n/ryqq/playlist/9776057641',
       lyrics: [
         'Old MacDonald had a farm. E-I-E-I-O.',
         'And on that farm he had a pig. E-I-E-I-O.',
@@ -39,16 +48,22 @@
   function render(id) {
     var song = SONGS[id];
     if (!song) return '';
+    var links = searchLinks(song.keyword).map(function (l) {
+      return '<a class="class-song-link" href="' + esc(l.url) + '" target="_blank" rel="noopener">' + l.label + '</a>';
+    }).join('');
+    var collection = song.collection
+      ? '<div class="class-song-collection">🎁 已整理好的 QQ 音乐歌单（含本首）：<a href="' +
+        esc(song.collection) + '" target="_blank" rel="noopener">点此打开</a></div>'
+      : '';
     return '<div class="class-song" data-song="' + esc(id) + '">' +
       '<div class="class-song-head"><div><strong>' + song.icon + ' ' + esc(song.title) + '</strong>' +
-      '<span>' + esc(song.zh) + '</span></div>' +
-      '<a class="class-song-play" href="' + esc(song.video) + '" target="_blank" rel="noopener">▶ 听原版儿歌</a></div>' +
+      '<span>' + esc(song.zh) + '</span></div></div>' +
+      '<div class="class-song-links">' + links + '</div>' +
+      collection +
       '<div class="class-song-lyrics">' + song.lyrics.map(function (l) {
         return '<div>' + esc(l) + '</div>';
       }).join('') + '</div>' +
-      '<div class="class-song-foot">歌词来源：<a href="' + esc(song.page) + '" target="_blank" rel="noopener">Super Simple Songs 官方</a>' +
-      ' · 也可在 Apple Music / Spotify / YouTube Kids 搜索「' + esc(song.title) + '」' +
-      ' · <a href="https://www.bilibili.com/" target="_blank" rel="noopener">B 站</a>搜歌名听原版</div>' +
+      '<div class="class-song-foot">歌词来源：Super Simple Songs 官方 · 音频在上方国内平台点开即听（搜索词已填好）</div>' +
       '</div>';
   }
 
