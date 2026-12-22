@@ -1,0 +1,258 @@
+{
+  "year": 2027,
+  "month": 6,
+  "category": {
+    "id": "m6",
+    "name": "6月 · 衣物与天气",
+    "en": "Clothes & Weather",
+    "color": "#3d9ad6"
+  },
+  "lessons": [
+    {
+      "id": "2027-06-w1",
+      "title": "6月 W1 · 衣物词",
+      "enTitle": "Clothes",
+      "category": "m6",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "My shirt. My shoes. 拿真衣服边说边穿，把语言接到每天出门前的真实动作上。",
+      "tip": "每天出门前 1 分钟，是全年最省力的复现场景。复现颜色时说 red socks、a red hat。",
+      "vocab": [
+        {
+          "word": "shirt",
+          "zh": "衬衫",
+          "example": "My shirt."
+        },
+        {
+          "word": "shoes",
+          "zh": "鞋子",
+          "example": "Put on your shoes."
+        },
+        {
+          "word": "hat",
+          "zh": "帽子",
+          "example": "Put on the hat."
+        },
+        {
+          "word": "socks",
+          "zh": "袜子",
+          "example": "Two red socks!"
+        },
+        {
+          "word": "coat",
+          "zh": "外套",
+          "example": "Where's your coat?"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "My shirt. My shoes.",
+          "zh": "我的衬衫。我的鞋子。"
+        },
+        {
+          "en": "Put on your shoes.",
+          "zh": "穿上你的鞋子。"
+        },
+        {
+          "en": "Put on the hat.",
+          "zh": "给玩偶戴上帽子。"
+        },
+        {
+          "en": "Two red socks!",
+          "zh": "两只红袜子！"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《Pete the Cat: I Love My White Shoes》／儿歌 \"Put On Your Shoes\"／动画 Peppa Pig《Rainy Day Game》／衣物卡 5 张",
+        "课后练习 W1：找袜子配对 Sock Match — 不同颜色袜子图剪开找同款，配对时说 Two red socks!（练「听懂」）",
+        "主游戏：给玩偶穿衣；周四问 Where's your coat? 孩子指或说，家长接整句",
+        "复现：1 月颜色 red socks、red hat",
+        "周末生活：穿衣时说 Put on your shoes.",
+        "记录三档：衣物配对 + 指认"
+      ]
+    },
+    {
+      "id": "2027-06-w2",
+      "title": "6月 W2 · 天气词",
+      "enTitle": "How's the Weather?",
+      "category": "m6",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "窗边「小小天气预报员」：It's sunny. / It's rainy. 复现 5 月情绪联想。",
+      "tip": "每天出门看天说一句就好。下雨→sad 只做情绪联想，不做情绪教学。",
+      "vocab": [
+        {
+          "word": "sunny",
+          "zh": "晴天",
+          "example": "It's sunny today."
+        },
+        {
+          "word": "rainy",
+          "zh": "雨天",
+          "example": "It's rainy."
+        },
+        {
+          "word": "windy",
+          "zh": "刮风",
+          "example": "It's windy."
+        },
+        {
+          "word": "cloudy",
+          "zh": "多云",
+          "example": "It's cloudy."
+        },
+        {
+          "word": "weather",
+          "zh": "天气",
+          "example": "How's the weather?"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Look! It's sunny today.",
+          "zh": "看！今天是晴天。"
+        },
+        {
+          "en": "How's the weather? — It's rainy.",
+          "zh": "天气怎么样？——下雨了。"
+        },
+        {
+          "en": "It's sunny, it's sunny!",
+          "zh": "晴天啦，晴天啦！"
+        }
+      ],
+      "notes": [
+        "主教材：儿歌 \"How's the Weather?\"／天气卡 4 张 + 天气转盘 + 天气涂色页",
+        "课后练习 W2：天气涂色 Colour the Weather — 4 格天气线稿，家长说 It's sunny.，孩子给太阳涂色（练「听懂」）",
+        "主游戏：窗边看天播报；家长说天气孩子举卡或做动作",
+        "复现：5 月情绪（下雨→sad 联想）、1 月颜色",
+        "周末生活：每天出门看天说一句",
+        "记录三档：天气播报 3 天 + 涂色"
+      ]
+    },
+    {
+      "id": "2027-06-w3",
+      "title": "6月 W3 · 穿衣指令与理由",
+      "enTitle": "Put On Your Coat",
+      "category": "m6",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "指令 + 理由连成两句：It's cold. Put on your coat! 家长故意穿错让孩子纠正。",
+      "tip": "「大晴天穿外套」的故意犯错最有效：孩子喊出 No! 时，正是主动开口的契机。",
+      "vocab": [
+        {
+          "word": "put on",
+          "zh": "穿上",
+          "example": "Put on your coat!"
+        },
+        {
+          "word": "take off",
+          "zh": "脱下",
+          "example": "Take off your hat."
+        },
+        {
+          "word": "cold",
+          "zh": "冷",
+          "example": "It's cold."
+        },
+        {
+          "word": "hot",
+          "zh": "热",
+          "example": "It's hot."
+        },
+        {
+          "word": "coat",
+          "zh": "外套",
+          "example": "Put on your coat."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "It's cold. Put on your coat!",
+          "zh": "天冷了，穿上你的外套！"
+        },
+        {
+          "en": "It's hot. Take off your coat.",
+          "zh": "天热了，脱下外套。"
+        },
+        {
+          "en": "No! It is sunny!",
+          "zh": "不对！是晴天！"
+        }
+      ],
+      "notes": [
+        "主教材：动画 Peppa Pig《Rainy Day Game》／天气转盘 + 衣物卡",
+        "课后练习 W3：天气转盘 + 穿衣 Dress for Weather — 转盘抽天气，说出该穿什么，抽到 rainy 就说 Put on your coat.（练「综合」）",
+        "主游戏：家长故意穿错（大晴天穿 coat）让孩子纠正；周四转盘抽天气孩子说穿衣指令",
+        "复现：3 月 TPR 指令、6 月衣物与天气",
+        "周末生活：出门前完整走一遍穿衣流程",
+        "记录三档：天气穿衣 3 轮"
+      ]
+    },
+    {
+      "id": "2027-06-w4",
+      "title": "6月 W4 · 按天气给玩偶穿衣",
+      "enTitle": "Dress the Doll",
+      "category": "m6",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "It's rainy — put on your boots! 玩偶衣柜搭配，天气 + 衣物完整输出。",
+      "tip": "周四让孩子抽卡并自己说 It's sunny, put on your hat!，说不全家长补，不纠正。",
+      "vocab": [
+        {
+          "word": "boots",
+          "zh": "雨靴",
+          "example": "It's rainy — put on your boots!"
+        },
+        {
+          "word": "rainy",
+          "zh": "雨天",
+          "example": "It's rainy."
+        },
+        {
+          "word": "sunny",
+          "zh": "晴天",
+          "example": "It's sunny."
+        },
+        {
+          "word": "hat",
+          "zh": "帽子",
+          "example": "Put on your hat!"
+        },
+        {
+          "word": "dress",
+          "zh": "给……穿衣",
+          "example": "Dress the doll."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "It's rainy — put on your boots!",
+          "zh": "下雨了——穿上雨靴！"
+        },
+        {
+          "en": "It's sunny, put on your hat!",
+          "zh": "晴天啦，戴上帽子！"
+        },
+        {
+          "en": "Dress the doll, please.",
+          "zh": "给玩偶穿衣服吧。"
+        }
+      ],
+      "notes": [
+        "主教材：玩偶 + 几件小衣服 + 天气卡 + 衣物卡",
+        "课后练习 W4：给玩偶穿衣 Dress the Doll — 按天气给玩偶配一套衣服，家长故意配错让孩子纠正（练「会说」）",
+        "主游戏：天气转盘 + 衣柜搭配；颜色 + 衣物混合复习",
+        "复现：1 月颜色、5 月情绪、2 月数量、6 月天气与衣物",
+        "周末生活：雨天真的一起说 It's rainy.",
+        "月底小展示：抽一张天气卡，给玩偶配一套衣服并说 1–2 句",
+        "月底练习：天气穿衣闯关 Weather Quest — 抽 3 张天气卡，连续配 3 套衣服",
+        "Q2 里程碑：主动表达喜好与心情，完成 3 轮一问一答"
+      ]
+    }
+  ]
+}

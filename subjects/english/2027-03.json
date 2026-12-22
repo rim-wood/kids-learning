@@ -1,0 +1,254 @@
+{
+  "year": 2027,
+  "month": 3,
+  "category": {
+    "id": "m3",
+    "name": "3月 · 身体与动作",
+    "en": "Body & Actions",
+    "color": "#d96b9b"
+  },
+  "lessons": [
+    {
+      "id": "2027-03-w1",
+      "title": "3月 W1 · 五官与 Touch 指令",
+      "enTitle": "Face & Touch",
+      "category": "m3",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "TPR 指令月开启：五官词补缺 + Touch your nose. 只补不会的，听懂比说出更重要。",
+      "tip": "本月以「听懂后指对、做对」为主，不要求开口说身体部位。家长说指令配手势，不立刻翻中文。",
+      "vocab": [
+        {
+          "word": "head",
+          "zh": "头",
+          "example": "Touch your head."
+        },
+        {
+          "word": "eyes",
+          "zh": "眼睛",
+          "example": "Touch your eyes."
+        },
+        {
+          "word": "nose",
+          "zh": "鼻子",
+          "example": "Touch your nose!"
+        },
+        {
+          "word": "mouth",
+          "zh": "嘴巴",
+          "example": "Touch your mouth."
+        },
+        {
+          "word": "hands",
+          "zh": "手",
+          "example": "Clap your hands."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Touch your eyes.",
+          "zh": "摸摸你的眼睛。"
+        },
+        {
+          "en": "Show me your nose.",
+          "zh": "给我看你的鼻子。"
+        },
+        {
+          "en": "Wash your face.",
+          "zh": "洗洗脸。"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《From Head to Toe》／儿歌 \"Head, Shoulders, Knees and Toes\"／五官贴纸",
+        "课后练习 W1：五官贴纸 Face Builder — 空白脸上贴五官，家长说 Put on the nose.，孩子贴（练「听懂」）",
+        "主游戏：家长说孩子指，再交换角色；周四孩子发令 Touch your ears!，家长故意指错让孩子纠正",
+        "复现：颜色 touch the red block",
+        "周末生活：洗脸时说 Wash your face. 边说边做",
+        "记录三档：连做 5 个指令不出错即可，只记「听懂」"
+      ]
+    },
+    {
+      "id": "2027-03-w2",
+      "title": "3月 W2 · 四肢与颜色复现",
+      "enTitle": "Arms, Legs & Feet",
+      "category": "m3",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "四肢词 + 律动：Where are your feet? 越唱越快，边唱边指。",
+      "tip": "用身体律动记单词，比坐着我读你跟有效得多；穿袜子时顺口带出 Two feet, two socks!",
+      "vocab": [
+        {
+          "word": "arms",
+          "zh": "手臂",
+          "example": "Show me your arms."
+        },
+        {
+          "word": "legs",
+          "zh": "腿",
+          "example": "Move your legs."
+        },
+        {
+          "word": "feet",
+          "zh": "脚",
+          "example": "Where are your feet?"
+        },
+        {
+          "word": "ears",
+          "zh": "耳朵",
+          "example": "Touch your ears."
+        },
+        {
+          "word": "shoulders",
+          "zh": "肩膀",
+          "example": "Head, shoulders, knees and toes."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Where are your feet? — Here!",
+          "zh": "你的脚在哪里？——在这里！"
+        },
+        {
+          "en": "Show me your feet.",
+          "zh": "把脚给我看看。"
+        },
+        {
+          "en": "Two feet, two socks!",
+          "zh": "两只脚，两只袜子！"
+        }
+      ],
+      "notes": [
+        "主教材：儿歌 \"Head, Shoulders, Knees and Toes\"／身体拼图（打印人像剪 6 块）",
+        "课后练习 W2：身体拼图 Body Puzzle — 剪成头/手臂/腿/脚拼起来，拼一块说一个部位，贴到色纸上复现颜色（练「听懂」）",
+        "主游戏：唱律动边唱边指；Show me your feet. 孩子抬脚",
+        "复现：全部颜色词",
+        "周末生活：穿袜子时说 Two feet, two socks!",
+        "记录三档：律动 + 指认部位"
+      ]
+    },
+    {
+      "id": "2027-03-w3",
+      "title": "3月 W3 · 动作指令 4 个",
+      "enTitle": "Action Commands",
+      "category": "m3",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "Clap! Jump! Turn around! 动作接龙越做越快，复现 1 月 run / swim / fly。",
+      "tip": "动作卡抽一张做一个，全家一起动起来。这个年龄段「先动后说」最自然。",
+      "vocab": [
+        {
+          "word": "touch",
+          "zh": "摸",
+          "example": "Touch your nose."
+        },
+        {
+          "word": "clap",
+          "zh": "拍手",
+          "example": "Clap your hands!"
+        },
+        {
+          "word": "jump",
+          "zh": "跳",
+          "example": "Jump! Jump!"
+        },
+        {
+          "word": "turn around",
+          "zh": "转一圈",
+          "example": "Turn around!"
+        },
+        {
+          "word": "fly",
+          "zh": "飞",
+          "example": "A bird can fly."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Clap your hands!",
+          "zh": "拍拍手！"
+        },
+        {
+          "en": "Jump! Clap! Turn around!",
+          "zh": "跳！拍手！转一圈！"
+        },
+        {
+          "en": "Your turn! You say it, I do it.",
+          "zh": "轮到你！你说，我来做。"
+        }
+      ],
+      "notes": [
+        "主教材：动作儿歌 + 自制动作指令卡（画动作小人）",
+        "课后练习 W3：指令卡转转转 Action Cards — 4 张动作卡，抽到 jump 就跳，速度越来越快（练「综合」）",
+        "主游戏：动作接龙；周四孩子抽卡发令、家长做动作，孩子检查对错",
+        "复现：1 月 run / swim / fly、3 月身体部位",
+        "周末生活：公园里玩「我说你做」，全家一起做动作",
+        "记录三档：听指令做动作 5 个，只记「听懂」"
+      ]
+    },
+    {
+      "id": "2027-03-w4",
+      "title": "3月 W4 · Simon Says 闯关",
+      "enTitle": "Simon Says",
+      "category": "m3",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "听到 Simon Says 才做动作，家长故意做错让孩子当裁判，复现 1–2 月全部词。",
+      "tip": "「纠错」是 4–6 岁最强的输出动机：家长故意听错、做错，把裁判权交给孩子。",
+      "vocab": [
+        {
+          "word": "Simon Says",
+          "zh": "西蒙说（游戏口令）",
+          "example": "Simon Says, touch your nose!"
+        },
+        {
+          "word": "red",
+          "zh": "红色",
+          "example": "Touch the red car."
+        },
+        {
+          "word": "car",
+          "zh": "小汽车",
+          "example": "Touch the red car."
+        },
+        {
+          "word": "nose",
+          "zh": "鼻子",
+          "example": "Simon says, touch your nose!"
+        },
+        {
+          "word": "jump",
+          "zh": "跳",
+          "example": "Simon says, jump!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Simon Says, touch your nose!",
+          "zh": "西蒙说，摸摸你的鼻子！"
+        },
+        {
+          "en": "Simon says, touch the red car.",
+          "zh": "西蒙说，摸摸红色的小汽车。"
+        },
+        {
+          "en": "No! You did it wrong!",
+          "zh": "不对！你做错啦！"
+        }
+      ],
+      "notes": [
+        "主教材：Simon Says 游戏 + 1–2 月图卡混合",
+        "课后练习 W4：Simon Says 闯关 — 家长发令故意做错让孩子纠正，把 1–2 月词混进指令 Touch the red car（练「听懂」）",
+        "主游戏：完整玩 3 轮 Simon Says；孩子交换发令",
+        "复现：1–2 月玩具、动物、颜色与 3 月动作指令",
+        "周末生活：洗澡时玩一轮，把本周指令全过一遍",
+        "月底小展示：连做 5 个不同指令不出错即可；不要求说出身体部位英文",
+        "月底练习：身体部位小测 Point to... — 连做 5 个指令，为 Q1 小结留底",
+        "机动周（3 月第 5 周）：身体与动作补漏 + Q1 小结；重玩 Simon Says，记录 Q1 三档表现"
+      ]
+    }
+  ]
+}

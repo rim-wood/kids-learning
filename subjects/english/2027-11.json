@@ -1,0 +1,255 @@
+{
+  "year": 2027,
+  "month": 11,
+  "category": {
+    "id": "m11",
+    "name": "11月 · 故事与描述",
+    "en": "Stories",
+    "color": "#9b6bd6"
+  },
+  "lessons": [
+    {
+      "id": "2027-11-w1",
+      "title": "11月 W1 · 动物故事复现",
+      "enTitle": "Animal Stories Revisit",
+      "category": "m11",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "The rabbit can run! 重读 1 月动物绘本找旧词，不加新词，复现 can。",
+      "tip": "用旧绘本做「找词」游戏，孩子会发现自己一年前学的东西都还在，成就感很强。",
+      "vocab": [
+        {
+          "word": "rabbit",
+          "zh": "兔子",
+          "example": "The rabbit can run!"
+        },
+        {
+          "word": "bird",
+          "zh": "鸟",
+          "example": "A bird can fly."
+        },
+        {
+          "word": "run",
+          "zh": "跑",
+          "example": "The rabbit can run!"
+        },
+        {
+          "word": "fly",
+          "zh": "飞",
+          "example": "A bird can fly."
+        },
+        {
+          "word": "story",
+          "zh": "故事",
+          "example": "An animal story."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The rabbit can run!",
+          "zh": "兔子会跑！"
+        },
+        {
+          "en": "A bird can fly.",
+          "zh": "小鸟会飞。"
+        },
+        {
+          "en": "Find the rabbit!",
+          "zh": "找到兔子！"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《Rosie's Walk》或无字书（如《Tuesday》）／儿歌 \"The Bear Went Over the Mountain\"／动画 Maisy 故事集／故事排序卡 4 幅 + 角色地点卡",
+        "课后练习 W1：旧绘本找词 Word Hunt — 重读 1 月动物绘本，家长说 Find the rabbit! 孩子指图，复现 can（练「听懂」）",
+        "主游戏：重读旧绘本找词；给动物排故事线边排边复述",
+        "复现：1 月 A bird can fly.、全年动物词",
+        "周末生活：挑一本最爱的旧绘本再读一次",
+        "记录三档：旧绘本找词 5 个"
+      ]
+    },
+    {
+      "id": "2027-11-w2",
+      "title": "11月 W2 · 角色与地点",
+      "enTitle": "Who Lives Where?",
+      "category": "m11",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "A boy. A girl. A house. A forest. 给人物找家，说出 The boy is in the house.",
+      "tip": "角色卡 + 地点卡配对，把 7 月房间家具和方位自然带进故事里。",
+      "vocab": [
+        {
+          "word": "boy",
+          "zh": "男孩",
+          "example": "The boy is in the house."
+        },
+        {
+          "word": "girl",
+          "zh": "女孩",
+          "example": "The girl is in the forest."
+        },
+        {
+          "word": "house",
+          "zh": "房子",
+          "example": "A boy. A house."
+        },
+        {
+          "word": "forest",
+          "zh": "森林",
+          "example": "In the forest."
+        },
+        {
+          "word": "lives",
+          "zh": "住在",
+          "example": "Where does the boy live?"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A boy. A girl. A house. A forest.",
+          "zh": "一个男孩。一个女孩。一座房子。一片森林。"
+        },
+        {
+          "en": "Where does the boy live?",
+          "zh": "男孩住在哪里？"
+        },
+        {
+          "en": "The boy is in the house.",
+          "zh": "男孩在房子里。"
+        }
+      ],
+      "notes": [
+        "主教材：故事排序卡 + 角色卡 + 地点卡",
+        "课后练习 W2：角色地点配对 Who Lives Where? — 给人物/动物找家，配一个说一句 The boy is in the house.（练「综合」）",
+        "主游戏：故事拼图；用玩偶编一个「谁住在哪」",
+        "复现：7 月房间与家具、in / on / under",
+        "周末生活：用玩偶编一个「谁住在哪」的小故事",
+        "记录三档：角色地点配对"
+      ]
+    },
+    {
+      "id": "2027-11-w3",
+      "title": "11月 W3 · fast / slow 描述词",
+      "enTitle": "Fast & Slow",
+      "category": "m11",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "A fast rabbit. A slow turtle. 快慢赛跑 + 给动物贴形容词卡，复现 big / small。",
+      "tip": "快慢赛跑边说边变速，把形容词和真实动作绑定；1 月动作词也会顺势回来。",
+      "vocab": [
+        {
+          "word": "fast",
+          "zh": "快的",
+          "example": "A fast rabbit."
+        },
+        {
+          "word": "slow",
+          "zh": "慢的",
+          "example": "A slow turtle."
+        },
+        {
+          "word": "rabbit",
+          "zh": "兔子",
+          "example": "Rabbit is fast."
+        },
+        {
+          "word": "turtle",
+          "zh": "乌龟",
+          "example": "Turtle is slow."
+        },
+        {
+          "word": "small",
+          "zh": "小的",
+          "example": "A small turtle."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A fast rabbit. A slow turtle.",
+          "zh": "一只快的兔子。一只慢的乌龟。"
+        },
+        {
+          "en": "Rabbit is fast. Turtle is slow.",
+          "zh": "兔子快，乌龟慢。"
+        },
+        {
+          "en": "Fast! Slow!",
+          "zh": "快！慢！"
+        }
+      ],
+      "notes": [
+        "主教材：动物卡 + fast / slow 标签卡",
+        "课后练习 W3：快慢配对 Fast or Slow — 给动物贴 fast/slow 标签，兔子→fast、乌龟→slow，复现 big/small（练「综合」）",
+        "主游戏：快慢赛跑演示；周四孩子说 A fast rabbit!，说不全说 fast 也对",
+        "复现：10 月 big / small、1 月动作词",
+        "周末生活：看动画聊一句谁快谁慢",
+        "记录三档：快慢配对"
+      ]
+    },
+    {
+      "id": "2027-11-w4",
+      "title": "11月 W4 · 看图排序讲故事",
+      "enTitle": "Tell a Story",
+      "category": "m11",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "featured": true,
+      "summary": "First... then... The end. 4 幅图讲 3–4 句，全年最重要的一次输出观察。",
+      "tip": "允许中英混说、允许看图提示，只夸不纠。这是「从句子到小段落」的收口，愿意讲就是成功。",
+      "vocab": [
+        {
+          "word": "first",
+          "zh": "首先",
+          "example": "First, the rabbit can run."
+        },
+        {
+          "word": "then",
+          "zh": "然后",
+          "example": "Then, the bird can fly."
+        },
+        {
+          "word": "the end",
+          "zh": "讲完啦",
+          "example": "The end!"
+        },
+        {
+          "word": "picture",
+          "zh": "图画",
+          "example": "Look at the picture."
+        },
+        {
+          "word": "story",
+          "zh": "故事",
+          "example": "My little story."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "First... then... The end.",
+          "zh": "首先……然后……故事讲完啦。"
+        },
+        {
+          "en": "First, a fast rabbit. Then, a big tree.",
+          "zh": "先是一只快兔子，然后是一棵大树。"
+        },
+        {
+          "en": "The end! Well done!",
+          "zh": "讲完啦！真棒！"
+        }
+      ],
+      "notes": [
+        "主教材：4 张故事图（起承转合）+ 手机录制",
+        "课后练习 W4：看图排序讲故事 Story Order — 4 幅图排顺序，家长起头孩子接 First... then... The end.，允许中英混说（练「会说」）",
+        "主游戏：打乱 4 图家长念孩子排；周四孩子独立讲 4 图",
+        "复现：8 月顺序词、全年动物 + 形容词 + 方位",
+        "周末生活：录一段 1 分钟「讲故事」视频留档",
+        "月底小展示：4 幅图讲 3–4 句，这是全年最重要的一次输出观察，只夸不纠",
+        "月底练习：我的小故事 My Little Story — 用 4 幅图讲完整小故事并录 1 分钟",
+        "机动周（11 月第 5 周）：为 12 月小展示挑主题、选 4 张图、排顺序，留一点即兴"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "year": 2027,
+  "month": 12,
+  "category": {
+    "id": "m12",
+    "name": "12月 · 全年复习",
+    "en": "Review & Show",
+    "color": "#d9534f"
+  },
+  "lessons": [
+    {
+      "id": "2027-12-w1",
+      "title": "12月 W1 · 回捞动物 / 颜色 / 数字",
+      "enTitle": "Recall: Animals, Colours, Numbers",
+      "category": "m12",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "不新增任何词与句型：动物 / 颜色 / 数字三类卡打乱快闪，回捞 1–2 月。",
+      "tip": "12 月不赶进度，只把散落的词连成孩子自己的表达。孩子点卡、指、数都算参与。",
+      "vocab": [
+        {
+          "word": "dog",
+          "zh": "狗",
+          "example": "It's a dog."
+        },
+        {
+          "word": "red",
+          "zh": "红色",
+          "example": "Red cars!"
+        },
+        {
+          "word": "three",
+          "zh": "三",
+          "example": "Three cars!"
+        },
+        {
+          "word": "cat",
+          "zh": "猫",
+          "example": "It's a cat."
+        },
+        {
+          "word": "how many",
+          "zh": "多少",
+          "example": "How many red cars?"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "It's a dog. Three cars!",
+          "zh": "它是一只狗。三辆车！"
+        },
+        {
+          "en": "How many red cars?",
+          "zh": "有几辆红色的车？"
+        },
+        {
+          "en": "It's a brown dog.",
+          "zh": "它是一只棕色的狗。"
+        }
+      ],
+      "notes": [
+        "主教材：全年自制图卡全混合（不新增任何教材）／孩子自己点歌，重放全年最爱",
+        "课后练习 W1：三主题混卡大挑战 Mix & Recall — 动物/颜色/数字卡混在一起，指一张问一句，回捞 1–2 月（练「综合」）",
+        "主游戏：三类卡打乱逐张快闪，快问快答；周四孩子点卡自己说",
+        "复现：1–2 月 It's a... / How many...?",
+        "周末生活：数一数家里的红色东西",
+        "记录三档：大挑战 10 张"
+      ]
+    },
+    {
+      "id": "2027-12-w2",
+      "title": "12月 W2 · 回捞食物 / 玩具 / 身体",
+      "enTitle": "Recall: Food, Toys, Body",
+      "category": "m12",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "购物袋分类 + Simon Says，回捞 2–4 月，复现 I like... / I have...。",
+      "tip": "「购物袋分类」把 3 个主题混在一起，孩子边投袋边说句子，是自然的综合输出。",
+      "vocab": [
+        {
+          "word": "apples",
+          "zh": "苹果",
+          "example": "I like apples."
+        },
+        {
+          "word": "cars",
+          "zh": "小汽车",
+          "example": "I have two cars."
+        },
+        {
+          "word": "nose",
+          "zh": "鼻子",
+          "example": "Touch your nose!"
+        },
+        {
+          "word": "like",
+          "zh": "喜欢",
+          "example": "I like apples."
+        },
+        {
+          "word": "have",
+          "zh": "有",
+          "example": "I have two cars."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I like apples. I have two cars.",
+          "zh": "我喜欢苹果。我有两辆小汽车。"
+        },
+        {
+          "en": "Simon Says, touch your nose!",
+          "zh": "西蒙说，摸摸你的鼻子！"
+        },
+        {
+          "en": "Put the food in the bag.",
+          "zh": "把食物放进袋子里。"
+        }
+      ],
+      "notes": [
+        "主教材：三个纸袋 + 混合图卡 + Simon Says 指令卡",
+        "课后练习 W2：购物袋分类 Shopping Sort — 把食物/玩具/身体卡分装进三个袋子，分类时复现 I like... / I have...（练「综合」）",
+        "主游戏：购物袋分类；周三 Simon Says 复现身体指令",
+        "复现：2–4 月 I like... / I have... / Touch your...",
+        "周末生活：一起做水果拼盘，边做边说",
+        "记录三档：分类 + 表达"
+      ]
+    },
+    {
+      "id": "2027-12-w3",
+      "title": "12月 W3 · 三站闯关",
+      "enTitle": "Review Stations",
+      "category": "m12",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "指令接龙 → 藏物 → 天气穿衣，三站连续过，复现 Where's...? / I'm... / I see...",
+      "tip": "过一站贴一颗星，把全年贴墙的句子读一遍。对照 1 月与 11 月的录音，比打分更直观。",
+      "vocab": [
+        {
+          "word": "where's",
+          "zh": "在哪里",
+          "example": "Where's the ball?"
+        },
+        {
+          "word": "under",
+          "zh": "在……下面",
+          "example": "It's under the table."
+        },
+        {
+          "word": "eating",
+          "zh": "正在吃",
+          "example": "I'm eating."
+        },
+        {
+          "word": "see",
+          "zh": "看见",
+          "example": "I see a big tree."
+        },
+        {
+          "word": "sunny",
+          "zh": "晴天",
+          "example": "It's sunny. Put on your hat!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Where's the ball? — It's under the table.",
+          "zh": "球在哪儿？——在桌子下面。"
+        },
+        {
+          "en": "I'm eating. / I see a big tree.",
+          "zh": "我正在吃。／我看见一棵大树。"
+        },
+        {
+          "en": "It's sunny. Put on your hat!",
+          "zh": "天晴了，戴上帽子！"
+        }
+      ],
+      "notes": [
+        "主教材：三站闯关卡 + 小展示节目单（画图不写字）+ 贴星",
+        "课后练习 W3：三站闯关 Review Stations — 指令接龙 → 藏物 → 天气穿衣，过一站贴一颗星，回捞 5–11 月（练「综合」）",
+        "主游戏：摆三个站点连续过；周四三站连过贴三颗星",
+        "复现：5–11 月 Where's...? / I'm... / I see... / It's...",
+        "周末生活：把全年贴墙的句子读一遍",
+        "记录三档：三站连过"
+      ]
+    },
+    {
+      "id": "2027-12-w4",
+      "title": "12月 W4 · 英语小展示 Show Time",
+      "enTitle": "Show Time!",
+      "category": "m12",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "玩偶故事 / 绘本复述 / 家庭演出，孩子自己选一个主题，录 2 分钟视频与 1 月对照。",
+      "tip": "只夸不纠，全家当观众鼓掌。年底整理「今年孩子主动说过的句子」清单，不写「还有哪些没学会」。",
+      "vocab": [
+        {
+          "word": "show time",
+          "zh": "表演时间",
+          "example": "Show Time!"
+        },
+        {
+          "word": "story",
+          "zh": "故事",
+          "example": "My story."
+        },
+        {
+          "word": "star",
+          "zh": "星星",
+          "example": "Here's your star!"
+        },
+        {
+          "word": "well done",
+          "zh": "做得好",
+          "example": "Well done!"
+        },
+        {
+          "word": "thank you",
+          "zh": "谢谢",
+          "example": "Thank you!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Show Time!",
+          "zh": "表演开始啦！"
+        },
+        {
+          "en": "Well done! High five!",
+          "zh": "做得好！击掌！"
+        },
+        {
+          "en": "First... then... The end. Thank you!",
+          "zh": "首先……然后……讲完啦，谢谢！"
+        }
+      ],
+      "notes": [
+        "主教材：全年自制图卡 + 玩偶 + 绘本 + 手机录制",
+        "课后练习 W4：英语小展示 Show Time — 玩偶故事 / 绘本复述 / 家庭演出，孩子自己选，录 2 分钟视频与 1 月对照，只夸不纠（练「会说」）",
+        "主游戏：周一让孩子自己选主题；周二准备道具、选 4 张图排顺序；周三排练一遍留点即兴；周四正式展示",
+        "复现：全年 12 个月所有目标句型，孩子自己选用哪一句都行",
+        "周末生活：整理「今年孩子主动说过的句子」清单（家长代笔、孩子贴星），写进下一年计划的起点",
+        "Q4 里程碑：看图讲 3–4 句，完成一次自愿的英语小展示",
+        "分龄提示：5 岁半可开始字母形状认读与首音听辨游戏，仍不教拼读规则；全年不教拼读、不描红抄写、不背词表"
+      ]
+    }
+  ]
+}

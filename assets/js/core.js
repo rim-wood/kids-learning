@@ -147,24 +147,29 @@
       return Promise.all(parts.map(function (part) {
         var src = typeof part === 'string' ? part : part.path;
         var year = typeof part === 'string' ? null : part.year;
+        var month = typeof part === 'string' ? null : part.month;
         if (/\.json(\?.*)?$/i.test(src)) {
-          return loadJson(src).then(function (data) { return { data: data, year: year }; });
+          return loadJson(src).then(function (data) {
+            return {
+              data: data,
+              year: year != null ? year : data.year,
+              month: month != null ? month : data.month
+            };
+          });
         }
-        return loadScript(src).then(function () { return { data: registry[id], year: year }; });
+        return loadScript(src).then(function () { return { data: registry[id], year: year, month: month }; });
       })).then(function (loaded) {
-        var merged = null;
+        var merged = {
+          name: item.name,
+          en: item.en,
+          description: item.description || item.desc || '',
+          categories: [],
+          lessons: []
+        };
         loaded.forEach(function (entry) {
           if (!entry.data) return;
-          if (!merged) {
-            merged = {
-              name: entry.data.name,
-              en: entry.data.en,
-              description: entry.data.description,
-              categories: (entry.data.categories || []).slice(),
-              lessons: []
-            };
-          }
-          (entry.data.categories || []).forEach(function (c) {
+          var cats = entry.data.categories || (entry.data.category ? [entry.data.category] : []);
+          cats.forEach(function (c) {
             if (!merged.categories.some(function (x) { return x.id === c.id; })) {
               merged.categories.push(c);
             }
@@ -173,10 +178,11 @@
             var copy = {};
             Object.keys(l).forEach(function (k) { copy[k] = l[k]; });
             if (entry.year != null) copy.year = entry.year;
+            if (entry.month != null) copy.month = entry.month;
             merged.lessons.push(copy);
           });
         });
-        if (!merged) throw new Error('无法加载学科: ' + id);
+        if (!merged.lessons.length) throw new Error('无法加载学科: ' + id);
         registry[id] = merged;
         return merged;
       });
@@ -185,9 +191,10 @@
       var item = this.getSubjectMeta(id);
       var spec = item && item.data;
       if (!spec) return [];
-      return (Array.isArray(spec) ? spec : [spec])
+      var years = (Array.isArray(spec) ? spec : [spec])
         .map(function (p) { return typeof p === 'string' ? null : p.year; })
         .filter(function (y) { return y != null; });
+      return years.filter(function (y, i) { return years.indexOf(y) === i; });
     },
     loadAllSubjects: function () {
       return Promise.all((window.SITE_CONFIG.subjects || [])

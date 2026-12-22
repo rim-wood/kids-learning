@@ -1,0 +1,260 @@
+{
+  "year": 2027,
+  "month": 7,
+  "category": {
+    "id": "m7",
+    "name": "7月 · 家与方位",
+    "en": "Home & Positions",
+    "color": "#54a96b"
+  },
+  "lessons": [
+    {
+      "id": "2027-07-w1",
+      "title": "7月 W1 · 家具词",
+      "enTitle": "Furniture",
+      "category": "m7",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "A bed. A table. A chair. 屋子里跑动找家具，复现 2 月玩具词。",
+      "tip": "全年第一个真台阶的起步周，宁可慢一点。把 ball 放到 chair 上，提前埋下方位的种子。",
+      "vocab": [
+        {
+          "word": "bed",
+          "zh": "床",
+          "example": "This is a bed."
+        },
+        {
+          "word": "table",
+          "zh": "桌子",
+          "example": "Touch the table!"
+        },
+        {
+          "word": "chair",
+          "zh": "椅子",
+          "example": "Put it on the table."
+        },
+        {
+          "word": "door",
+          "zh": "门",
+          "example": "Touch the door!"
+        },
+        {
+          "word": "window",
+          "zh": "窗户",
+          "example": "Touch the window!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is a bed. This is a table.",
+          "zh": "这是床。这是桌子。"
+        },
+        {
+          "en": "Touch the table!",
+          "zh": "摸摸桌子！"
+        },
+        {
+          "en": "Put it on the table.",
+          "zh": "把它放在桌子上。"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《Rosie's Walk》/《Where's Spot?》／儿歌 \"In and Out\" / \"Where Is Thumbkin?\"／动画 Maisy 找东西集／家具卡 5 张 + 位置卡 in/on/under + 盒子和小球",
+        "课后练习 W1：找家具跑动 Find the Furniture — 听指令 Touch the table! 跑去摸，换孩子发令家长跑（练「听懂」）",
+        "主游戏：屋里找家具跑动游戏；周四藏一张家具图问 What's missing?",
+        "复现：2 月玩具词，把 ball 放到 chair 上",
+        "周末生活：收拾房间时指认 Put it on the table.",
+        "记录三档：听词找家具 5 个"
+      ]
+    },
+    {
+      "id": "2027-07-w2",
+      "title": "7月 W2 · 房间词",
+      "enTitle": "Rooms at Home",
+      "category": "m7",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "The bedroom. The kitchen. 物品卡送回「对的房间」，复现 4 月食物词。",
+      "tip": "用房子剖面图把房间和物品对应起来，milk → kitchen，让旧词在新场景里回来。",
+      "vocab": [
+        {
+          "word": "bedroom",
+          "zh": "卧室",
+          "example": "This is the bedroom."
+        },
+        {
+          "word": "kitchen",
+          "zh": "厨房",
+          "example": "Put the milk in the kitchen."
+        },
+        {
+          "word": "bathroom",
+          "zh": "浴室",
+          "example": "This is the bathroom."
+        },
+        {
+          "word": "room",
+          "zh": "房间",
+          "example": "Which room?"
+        },
+        {
+          "word": "milk",
+          "zh": "牛奶",
+          "example": "Milk is in the kitchen."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is the kitchen.",
+          "zh": "这是厨房。"
+        },
+        {
+          "en": "Put the milk in the kitchen.",
+          "zh": "把牛奶放到厨房里。"
+        },
+        {
+          "en": "Good night, bedroom.",
+          "zh": "晚安，卧室。"
+        }
+      ],
+      "notes": [
+        "主教材：房子剖面图（分 3 间）+ 物品卡／房间词卡",
+        "课后练习 W2：房间分类 Which Room? — 把物品卡送回对的房间（床→卧室），放一张说一句（练「听懂」）",
+        "主游戏：物品送回房间；周四孩子说房间名、家长放卡，说错就笑着换房间再试",
+        "复现：4 月食物词（milk → kitchen）、7 月家具词",
+        "周末生活：睡前说 Good night, bedroom.",
+        "记录三档：物品分类 5 样"
+      ]
+    },
+    {
+      "id": "2027-07-w3",
+      "title": "7月 W3 · in / on / under 与 Where's...?",
+      "enTitle": "In, On, Under",
+      "category": "m7",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "featured": true,
+      "summary": "全年最需要慢下来的一周：Where's the ball? — It's in / on / under the box. 三个介词 + 问答。",
+      "tip": "手偶藏球，动作夸张，全程不翻译，靠位置建立理解。家长故意放错，等孩子喊 \"No! Under!\"。",
+      "vocab": [
+        {
+          "word": "in",
+          "zh": "在……里面",
+          "example": "It's in the box."
+        },
+        {
+          "word": "on",
+          "zh": "在……上面",
+          "example": "It's on the table."
+        },
+        {
+          "word": "under",
+          "zh": "在……下面",
+          "example": "Put the ball under the chair."
+        },
+        {
+          "word": "box",
+          "zh": "盒子",
+          "example": "It's in the box."
+        },
+        {
+          "word": "where's",
+          "zh": "……在哪里",
+          "example": "Where's the ball?"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Where's the ball? — It's in the box.",
+          "zh": "球在哪儿？——在盒子里。"
+        },
+        {
+          "en": "It's on the table. / It's under the chair.",
+          "zh": "在桌子上。／在椅子下面。"
+        },
+        {
+          "en": "Put the ball under the chair.",
+          "zh": "把球放到椅子下面。"
+        },
+        {
+          "en": "In, on, under — Where's the ball?",
+          "zh": "里面、上面、下面——球在哪儿？"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《Rosie's Walk》找介词／儿歌 \"In and Out\"／一只袜子手偶 + 一个球 + 一个盒子",
+        "课后练习 W3：介词指令卡 In / On / Under — 按指令 Put the ball in the box. 摆位，动作夸张不翻译（练「听懂」）",
+        "主游戏：手偶藏球，三个位置各重复整句 2 遍；周四家长故意放错引导孩子喊 No! Under!",
+        "复现：3 月 TPR（Put the ball under the chair）、7 月家具词",
+        "周末生活：藏一件东西让全家找，边找边说",
+        "记录三档：介词指令 3 个；只说 under 也达标",
+        "若一周内还不稳：直接用 8 月第 5 周机动周只玩藏物游戏，不推新内容"
+      ]
+    },
+    {
+      "id": "2027-07-w4",
+      "title": "7月 W4 · 藏物游戏 Where's...?",
+      "enTitle": "Hide & Find",
+      "category": "m7",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "孩子藏、家长找，孩子说位置：It's under the table! 复现 1–6 月全部名词。",
+      "tip": "藏物练习天然复现所有旧词。可加 i+1 补 behind / next to，但仅作听力，不要求说。",
+      "vocab": [
+        {
+          "word": "under",
+          "zh": "在……下面",
+          "example": "It's under the table!"
+        },
+        {
+          "word": "behind",
+          "zh": "在……后面（听力）",
+          "example": "Behind the door."
+        },
+        {
+          "word": "next to",
+          "zh": "在……旁边（听力）",
+          "example": "Next to the bed."
+        },
+        {
+          "word": "table",
+          "zh": "桌子",
+          "example": "It's under the table."
+        },
+        {
+          "word": "bed",
+          "zh": "床",
+          "example": "It's under the bed!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Where's the ball? — It's under the table!",
+          "zh": "球在哪儿？——在桌子下面！"
+        },
+        {
+          "en": "Your turn! You hide it, I look for it.",
+          "zh": "轮到你！你藏，我来找。"
+        },
+        {
+          "en": "Yes! It's under the bed.",
+          "zh": "对！它在床底下。"
+        }
+      ],
+      "notes": [
+        "主教材：手偶 + 小球 + 1–6 月玩具与动物玩偶",
+        "课后练习 W4：藏物游戏记录 Hide & Find — 藏一件玩具，找到后引导说 It's under the bed.，只说 under 也达标（练「会说」）",
+        "主游戏：孩子藏家长找（故意找不到）；周三可加 behind / next to 仅听力",
+        "复现：1–6 月所有名词全都可以拿来「藏」",
+        "周末生活：找钥匙、找遥控器的真实场景练位置",
+        "月底小展示：手偶演「找东西」一问一答，照五环节走一遍（热身—输入—操练—输出—收尾）",
+        "月底练习：介词小测 Position Check — 手偶问 Where's the ball?，一问一答 3 轮，记三档",
+        "Q3 里程碑预告：会用 in / on / under 描述位置，能排出 3 步日常顺序"
+      ]
+    }
+  ]
+}

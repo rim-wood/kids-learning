@@ -1,0 +1,257 @@
+{
+  "year": 2027,
+  "month": 2,
+  "category": {
+    "id": "m2",
+    "name": "2月 · 玩具与数量",
+    "en": "Toys & Numbers",
+    "color": "#e09835"
+  },
+  "lessons": [
+    {
+      "id": "2027-02-w1",
+      "title": "2月 W1 · 玩具词",
+      "enTitle": "Toy Words",
+      "category": "m2",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "玩具箱里摸一个说一个：A ball. A car. A teddy. 冠词整体输入。",
+      "tip": "玩具词孩子多已认识，重点听「a + 名词」的整块节奏；复现颜色时说 a red car。",
+      "vocab": [
+        {
+          "word": "ball",
+          "zh": "球",
+          "example": "A ball."
+        },
+        {
+          "word": "car",
+          "zh": "小汽车",
+          "example": "A red car."
+        },
+        {
+          "word": "doll",
+          "zh": "洋娃娃",
+          "example": "A doll."
+        },
+        {
+          "word": "teddy",
+          "zh": "泰迪熊",
+          "example": "Find the teddy."
+        },
+        {
+          "word": "blocks",
+          "zh": "积木",
+          "example": "Six blocks."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A ball! A car! A teddy!",
+          "zh": "一个球！一辆车！一只泰迪熊！"
+        },
+        {
+          "en": "Find the teddy.",
+          "zh": "找到泰迪熊。"
+        },
+        {
+          "en": "Give me the ball, please.",
+          "zh": "请把球给我。"
+        },
+        {
+          "en": "What's missing?",
+          "zh": "少了什么？"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《One Fish Two Fish Red Fish Blue Fish》／儿歌 \"Five Little Ducks\"／动画 Maisy 数数集／自制玩具图卡 5 张 + 数字卡 1–10",
+        "课后练习 W1：摸袋找玩具 Feely Bag — 5 件不同质感玩具装袋，摸到后家长说 A ball! 孩子指认（练「听懂」）",
+        "主游戏：玩具箱「摸一个说一个」；周四藏起一个玩具问 What's missing?",
+        "复现：颜色 a red car；收玩具时说 Give me the ball, please.",
+        "周末生活：收玩具时边说边收",
+        "记录三档：摸一个说一个，3–5 个即可"
+      ]
+    },
+    {
+      "id": "2027-02-w2",
+      "title": "2月 W2 · How many?（1–5）",
+      "enTitle": "How Many? 1–5",
+      "category": "m2",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "数量问答 1–5：How many cars? — Three! 指一个数一个，只数不考。",
+      "tip": "数字只作图片和点数用，不要求认读字形。孩子说 \"Three!\" 或指数字卡都算达标。",
+      "vocab": [
+        {
+          "word": "one",
+          "zh": "一",
+          "example": "One car."
+        },
+        {
+          "word": "two",
+          "zh": "二",
+          "example": "Two cars."
+        },
+        {
+          "word": "three",
+          "zh": "三",
+          "example": "Three cars!"
+        },
+        {
+          "word": "four",
+          "zh": "四",
+          "example": "Four blocks."
+        },
+        {
+          "word": "five",
+          "zh": "五",
+          "example": "Five little ducks."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "How many cars? — Three!",
+          "zh": "有几辆车？——三辆！"
+        },
+        {
+          "en": "One, two, three — three cars!",
+          "zh": "一、二、三——三辆车！"
+        },
+        {
+          "en": "How many steps?",
+          "zh": "有几级台阶？"
+        }
+      ],
+      "notes": [
+        "主教材：儿歌 \"Five Little Ducks\" / \"How Many Fingers?\"／停车场玩具车",
+        "课后练习 W2：点数贴纸 How Many? — 纸上画 1–5 个玩具，家长问 How many cars?，孩子贴数字（练「听懂」）",
+        "主游戏：停车场数车、贴纸点数；周四孩子问家长 How many?，家长故意数错让孩子纠正",
+        "复现：数字 1–5、2 月玩具词",
+        "周末生活：数楼梯、数水果，只数不考",
+        "记录三档：点数贴纸 + 听词找数"
+      ]
+    },
+    {
+      "id": "2027-02-w3",
+      "title": "2月 W3 · I have...（6–10）",
+      "enTitle": "I Have... 6–10",
+      "category": "m2",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "6–10 点数 + 拥有表达：I have six blocks. 复数只作听力输入。",
+      "tip": "孩子说 \"two car\" 时只重复正确版本 \"Two cars!\"，不讲复数规则、不纠错。",
+      "vocab": [
+        {
+          "word": "six",
+          "zh": "六",
+          "example": "I have six blocks."
+        },
+        {
+          "word": "seven",
+          "zh": "七",
+          "example": "Seven cars."
+        },
+        {
+          "word": "eight",
+          "zh": "八",
+          "example": "Eight blocks."
+        },
+        {
+          "word": "nine",
+          "zh": "九",
+          "example": "Nine balls."
+        },
+        {
+          "word": "ten",
+          "zh": "十",
+          "example": "Ten little ducks."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I have six blocks.",
+          "zh": "我有六块积木。"
+        },
+        {
+          "en": "I have four, you have three.",
+          "zh": "我有四个，你有三个。"
+        },
+        {
+          "en": "I have two.",
+          "zh": "我有两个。"
+        }
+      ],
+      "notes": [
+        "主教材：数数绘本／数字连线图 6–10／积木",
+        "课后练习 W3：数字连线 Count & Match 6–10 — 左边 6–10 圆点组，右边数字，家长念数字孩子连线（数字只作图，不要求认读）",
+        "主游戏：分玩具 I have four, you have three，孩子按数拿",
+        "复现：数字 6–10、玩具词；复数只作听力 cars / blocks",
+        "周末生活：分筷子、分碗分勺时说 I have two.",
+        "记录三档：数字连线 + 分玩具"
+      ]
+    },
+    {
+      "id": "2027-02-w4",
+      "title": "2月 W4 · 三重叠加 I have two red cars",
+      "enTitle": "Number + Colour + Noun",
+      "category": "m2",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "数量 + 颜色 + 名词三重叠加：I have two red cars. 无新词，只做组合。",
+      "tip": "手指点数、颜色、物体依次点出来，帮孩子把三个信息排成一句话；说不全家长自然补上。",
+      "vocab": [
+        {
+          "word": "red",
+          "zh": "红色",
+          "example": "Two red cars."
+        },
+        {
+          "word": "two",
+          "zh": "两个",
+          "example": "I have two red cars."
+        },
+        {
+          "word": "cars",
+          "zh": "小汽车（复数）",
+          "example": "Colour two cars red."
+        },
+        {
+          "word": "brown",
+          "zh": "棕色",
+          "example": "Two brown dogs."
+        },
+        {
+          "word": "things",
+          "zh": "东西",
+          "example": "Two red things!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I have two red cars.",
+          "zh": "我有两辆红色的小汽车。"
+        },
+        {
+          "en": "Colour two cars red.",
+          "zh": "给两辆小汽车涂红色。"
+        },
+        {
+          "en": "Two brown dogs.",
+          "zh": "两只棕色的狗。"
+        }
+      ],
+      "notes": [
+        "主教材：黑白玩具线图 + 彩笔／圆点贴纸",
+        "课后练习 W4：分类涂色 Two Red Cars — 听指令 Colour two cars red.，练数量 + 颜色 + 名词（练「综合」）",
+        "主游戏：找玩具、数玩具、说颜色三连任务；混入 1 月动物 two brown dogs",
+        "复现：1 月动物词、数字 1–10、全部颜色",
+        "周末生活：超市找「两个红色的东西」Two red things!",
+        "月底小展示：摆 5 件玩具，挑一件说一句带数量或颜色的话；只说 \"Two!\" 也算达标",
+        "月底练习：数玩具记录表 My Toy Count — 球/车/玩偶各数一遍画点，最后说 I have three cars."
+      ]
+    }
+  ]
+}

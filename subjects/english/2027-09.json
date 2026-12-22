@@ -1,0 +1,254 @@
+{
+  "year": 2027,
+  "month": 9,
+  "category": {
+    "id": "m9",
+    "name": "9月 · 交通与出行",
+    "en": "Transport",
+    "color": "#4b8bf4"
+  },
+  "lessons": [
+    {
+      "id": "2027-09-w1",
+      "title": "9月 W1 · 交通工具",
+      "enTitle": "Cars, Buses & Planes",
+      "category": "m9",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "A bus. A train. A plane. 高兴趣主题，开启半年大复现，复现颜色。",
+      "tip": "孩子对车、飞机兴趣高，正好用来把数字、颜色、动物、方位全部捞回来。",
+      "vocab": [
+        {
+          "word": "car",
+          "zh": "小汽车",
+          "example": "A red car."
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "A bus! A red bus!"
+        },
+        {
+          "word": "bike",
+          "zh": "自行车",
+          "example": "A bike."
+        },
+        {
+          "word": "train",
+          "zh": "火车",
+          "example": "A train."
+        },
+        {
+          "word": "plane",
+          "zh": "飞机",
+          "example": "A plane."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A bus! A train! A plane!",
+          "zh": "一辆公交车！一列火车！一架飞机！"
+        },
+        {
+          "en": "Look! A red bus!",
+          "zh": "看！一辆红色公交车！"
+        },
+        {
+          "en": "What's missing?",
+          "zh": "少了哪一辆？"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《Freight Train》（Donald Crews）或《The Wheels on the Bus》绘本版／儿歌 \"The Wheels on the Bus\"／动画 Peppa Pig《The New Car》／交通工具卡 5 张 + 路线图",
+        "课后练习 W1：交通工具涂色 Colour the Transport — 听指令 Colour the bus red.，练词 + 颜色（练「听懂」）",
+        "主游戏：玩具车排队、听引擎声辨车；周四藏一辆车问 What's missing?",
+        "复现：1 月颜色、1–8 月旧词",
+        "周末生活：路上看到真的车就指一下 Look! A bus!",
+        "记录三档：听词找车 + 涂色"
+      ]
+    },
+    {
+      "id": "2027-09-w2",
+      "title": "9月 W2 · Go! Stop! Turn!",
+      "enTitle": "Go, Stop, Turn",
+      "category": "m9",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "红绿灯游戏：绿灯 Go! 跑、红灯 Stop! 定住，与真实过马路结合。",
+      "tip": "把 Stop! 和真实过马路的安全动作绑定，孩子记得最牢；复现 3 月 jump / turn around。",
+      "vocab": [
+        {
+          "word": "go",
+          "zh": "走／开",
+          "example": "Go! Go! Go!"
+        },
+        {
+          "word": "stop",
+          "zh": "停",
+          "example": "Stop!"
+        },
+        {
+          "word": "turn",
+          "zh": "转弯",
+          "example": "Turn!"
+        },
+        {
+          "word": "walk",
+          "zh": "走",
+          "example": "Walk! Walk!"
+        },
+        {
+          "word": "green / red",
+          "zh": "绿灯／红灯",
+          "example": "Green light, go! Red light, stop!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Go! Stop! Turn! Walk!",
+          "zh": "走！停！转弯！步行！"
+        },
+        {
+          "en": "Green light, go! Red light, stop!",
+          "zh": "绿灯行！红灯停！"
+        },
+        {
+          "en": "The wheels on the bus go round and round.",
+          "zh": "公交车的轮子转呀转。"
+        }
+      ],
+      "notes": [
+        "主教材：红绿两张卡／儿歌 \"The Wheels on the Bus\"",
+        "课后练习 W2：红绿灯游戏 Go! Stop! — 举绿灯跑、举红灯定住，与真实过马路结合（练「听懂」）",
+        "主游戏：连续指令越喊越快；周四孩子当红绿灯发 Go! Stop! 家长照做",
+        "复现：3 月 jump / turn around",
+        "周末生活：过马路时说 Stop! 与真实安全动作结合",
+        "记录三档：指令游戏 4 个"
+      ]
+    },
+    {
+      "id": "2027-09-w3",
+      "title": "9月 W3 · Let's go by bus",
+      "enTitle": "Let's Go By...",
+      "category": "m9",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "提议句型：Let's go by bus! 玩偶买票上车，复现 5 月 How are you? 问候。",
+      "tip": "让孩子替玩偶选交通工具并提议，家长「配合演出」立刻出发，输出就自然发生了。",
+      "vocab": [
+        {
+          "word": "let's",
+          "zh": "让我们",
+          "example": "Let's go by bus!"
+        },
+        {
+          "word": "by",
+          "zh": "乘坐（方式）",
+          "example": "by car / by bus"
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "Let's go by bus."
+        },
+        {
+          "word": "ticket",
+          "zh": "车票",
+          "example": "A ticket, please."
+        },
+        {
+          "word": "train",
+          "zh": "火车",
+          "example": "Let's go by train."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Let's go by bus!",
+          "zh": "我们坐公交车去吧！"
+        },
+        {
+          "en": "Let's go by car.",
+          "zh": "我们开车去吧。"
+        },
+        {
+          "en": "How are you? — I'm happy!",
+          "zh": "你好吗？——我很开心！"
+        }
+      ],
+      "notes": [
+        "主教材：玩偶 + 交通工具卡 + 自制车票",
+        "课后练习 W3：选择出行卡 Let's Go By... — 玩偶要出门，孩子替它选交通工具并说 Let's go by bus.（练「会说」）",
+        "主游戏：买票上车角色扮演，玩偶排队、买票、上车",
+        "复现：5 月 How are you? 上车问候、9 月交通工具",
+        "周末生活：出门前说 Let's go by car.",
+        "记录三档：选择卡 3 轮"
+      ]
+    },
+    {
+      "id": "2027-09-w4",
+      "title": "9月 W4 · 路线游戏与半年复现",
+      "enTitle": "Route Game & Review",
+      "category": "m9",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "The car is under the bridge! 地上贴路线图，玩具车开过颜色站、数字站、动物站。",
+      "tip": "每站捞回一个旧主题，把 1–8 月词放在一张地图上，是全年最热闹的一次大复现。",
+      "vocab": [
+        {
+          "word": "bridge",
+          "zh": "桥",
+          "example": "The car is under the bridge!"
+        },
+        {
+          "word": "station",
+          "zh": "站",
+          "example": "It's at the number station!"
+        },
+        {
+          "word": "colour station",
+          "zh": "颜色站",
+          "example": "A red station."
+        },
+        {
+          "word": "number station",
+          "zh": "数字站",
+          "example": "Station three!"
+        },
+        {
+          "word": "animal station",
+          "zh": "动物站",
+          "example": "A brown dog!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The car is under the bridge!",
+          "zh": "小汽车在桥下面！"
+        },
+        {
+          "en": "Go! Stop! It's at the number station!",
+          "zh": "开！停！到数字站啦！"
+        },
+        {
+          "en": "The car is on the red station.",
+          "zh": "小汽车在红色站上。"
+        }
+      ],
+      "notes": [
+        "主教材：地上贴纸路线图（颜色站 / 数字站 / 动物站）+ 玩具车",
+        "课后练习 W4：玩具车路线 Route Game — 车开过各站，每到一站说一个旧词，回捞 1–8 月（练「综合」）",
+        "主游戏：一路复现 1–8 月词；周四孩子指挥车开 Go! Stop!",
+        "复现：数字、颜色、1 月动物、7 月方位 in/on/under",
+        "周末生活：画一张自己的路线图，边走边说",
+        "月底小展示：用玩具车跑完一条路线，途中说出 3 个旧词即可",
+        "月底练习：交通工具分类 Sort the Transport — 按「天上飞/地上跑」分两栏，边贴边说词",
+        "Q3 里程碑：会用 in / on / under 描述位置，能排出 3 步日常顺序"
+      ]
+    }
+  ]
+}

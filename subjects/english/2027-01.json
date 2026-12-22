@@ -1,0 +1,265 @@
+{
+  "year": 2027,
+  "month": 1,
+  "category": {
+    "id": "m1",
+    "name": "1月 · 动物表达",
+    "en": "Animals",
+    "color": "#f2724c"
+  },
+  "lessons": [
+    {
+      "id": "2027-01-w1",
+      "title": "1月 W1 · 宠物与 It's a...",
+      "enTitle": "Pets & It's a...",
+      "category": "m1",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "featured": true,
+      "summary": "用已会的动物词练整句 It's a cat / It's a dog.，建立开口信心，不考单词。",
+      "tip": "全年起点：不重新教 cat / dog，只把已知名词装进句子框架。孩子说 \"Cat!\" 就接成 \"Yes, it's a cat.\"，不要求重说。",
+      "vocab": [
+        {
+          "word": "cat",
+          "zh": "猫",
+          "example": "It's a cat."
+        },
+        {
+          "word": "dog",
+          "zh": "狗",
+          "example": "It's a dog."
+        },
+        {
+          "word": "bird",
+          "zh": "鸟",
+          "example": "It's a bird."
+        },
+        {
+          "word": "brown",
+          "zh": "棕色",
+          "example": "It's a brown dog."
+        },
+        {
+          "word": "white",
+          "zh": "白色",
+          "example": "It's a white cat."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Look! What's this?",
+          "zh": "看！这是什么？"
+        },
+        {
+          "en": "It's a cat. It's a dog.",
+          "zh": "它是一只猫。它是一只狗。"
+        },
+        {
+          "en": "It's a brown dog.",
+          "zh": "它是一只棕色的狗。"
+        },
+        {
+          "en": "Show me the dog.",
+          "zh": "指给我看狗。"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《Brown Bear, Brown Bear, What Do You See?》／儿歌 \"Old MacDonald Had a Farm\"／动画 Peppa Pig S1《Zoo》（5 分钟/集，每天 ≤15 分钟）",
+        "课后练习 W1：动物图卡配对 Match the Animals — 图卡一式两份扣在桌上，翻两张找一样的；翻对一张家长说一句 It's a dog.（练「听懂」）",
+        "主游戏：动物图卡快闪，家长说整句孩子指图；周四手偶问 What is it?，孩子答 \"Cat!\" 就接整句",
+        "复现：颜色词叠加，It's a brown dog.",
+        "周末生活：路上看到狗说 Look! It's a dog.；睡前把本周句子再念给孩子听",
+        "记录三档：听懂 / 会说 / 需复习，不计分；月底用 3 张动物图说 3 句（含一句 can）"
+      ]
+    },
+    {
+      "id": "2027-01-w2",
+      "title": "1月 W2 · 农场动物与颜色",
+      "enTitle": "Farm Animals & Colours",
+      "category": "m1",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "农场动物 + 颜色叠加：Look! A white duck. 已会的动物跳过，只补缺。",
+      "tip": "听叫声找图、涂色页都只涂不写。颜色是复现旧词，重点是「动物 + 颜色」两个词一起听懂。",
+      "vocab": [
+        {
+          "word": "cow",
+          "zh": "奶牛",
+          "example": "A cow. Moo!"
+        },
+        {
+          "word": "pig",
+          "zh": "猪",
+          "example": "The pink pig."
+        },
+        {
+          "word": "duck",
+          "zh": "鸭子",
+          "example": "A white duck."
+        },
+        {
+          "word": "pink",
+          "zh": "粉色",
+          "example": "Show me the pink pig."
+        },
+        {
+          "word": "moo",
+          "zh": "哞（牛叫声）",
+          "example": "Which one says moo?"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Look! A white duck.",
+          "zh": "看！一只白色的鸭子。"
+        },
+        {
+          "en": "Which one says moo?",
+          "zh": "哪一只会哞哞叫？"
+        },
+        {
+          "en": "Show me the pink pig.",
+          "zh": "把粉色的猪指给我看。"
+        },
+        {
+          "en": "It's white milk.",
+          "zh": "牛奶是白色的。"
+        }
+      ],
+      "notes": [
+        "主教材：Old MacDonald 配套绘本／儿歌 \"Old MacDonald Had a Farm\"／动物涂色页",
+        "课后练习 W2：听叫声贴贴纸 Listen & Stick — 家长学叫声，孩子把贴纸贴到对应动物上（练「听懂」）",
+        "主游戏：学叫声找图；周四家长故意说错 A black duck? 引导孩子喊 No! White!",
+        "复现：全部颜色词；早餐指牛奶说 It's white milk.",
+        "周末生活：吃早餐指牛奶说 It's white milk.；看到路上的动物说颜色 + 动物",
+        "月底练习：我的动物小书 My Animal Book — 4 张动物图钉成一本，逐页说一句，录 30 秒音频留档"
+      ]
+    },
+    {
+      "id": "2027-01-w3",
+      "title": "1月 W3 · 动作词与 can",
+      "enTitle": "Actions & Can",
+      "category": "m1",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "本月核心台阶：A bird can fly. / A fish can swim. 用动作把动物和能力连起来。",
+      "tip": "can 只作整体语块输入，不解释语法。TPR 边说边做，孩子先做动作、后说单词即达标。",
+      "vocab": [
+        {
+          "word": "run",
+          "zh": "跑",
+          "example": "I can run!"
+        },
+        {
+          "word": "jump",
+          "zh": "跳",
+          "example": "I can jump!"
+        },
+        {
+          "word": "swim",
+          "zh": "游泳",
+          "example": "A fish can swim."
+        },
+        {
+          "word": "fly",
+          "zh": "飞",
+          "example": "A bird can fly."
+        },
+        {
+          "word": "fish",
+          "zh": "鱼",
+          "example": "A fish can swim."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A bird can fly.",
+          "zh": "小鸟会飞。"
+        },
+        {
+          "en": "A fish can swim.",
+          "zh": "小鱼会游泳。"
+        },
+        {
+          "en": "What can a bird do? — Fly!",
+          "zh": "小鸟会做什么？——飞！"
+        },
+        {
+          "en": "I can jump!",
+          "zh": "我会跳！"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《From Head to Toe》（动作预热）／儿歌与动作 TPR",
+        "课后练习 W3：动物动作指令卡 A Bird Can Fly — 抽一张动物卡，背面写动作，家长先示范 A bird can fly!，一起做动作（练「综合」）",
+        "主游戏：说 A bird can fly 就一起展开双臂飞；周二家长说动作词孩子做，速度渐快",
+        "复现：1 月动物词、A bird can fly.",
+        "周末生活：户外跑跳时说 I can jump!，孩子跟着一起做",
+        "记录三档：听动作做动作 + 抽卡说 can，说单词即达标"
+      ]
+    },
+    {
+      "id": "2027-01-w4",
+      "title": "1月 W4 · 猜动物与数字复现",
+      "enTitle": "Is It a...? & Numbers",
+      "category": "m1",
+      "level": "Q1 词块→短句",
+      "age": "4.5-5岁",
+      "minutes": 20,
+      "summary": "第一次练主动提问与判断：Is it a...? — Yes! / No!，并复现数字 1–10。",
+      "tip": "这是孩子第一次自己提问，答对就交换角色。沉默时继续用英语自问自答，不催「你说呀」。",
+      "vocab": [
+        {
+          "word": "is it",
+          "zh": "它是……吗",
+          "example": "Is it a dog?"
+        },
+        {
+          "word": "yes",
+          "zh": "是",
+          "example": "Yes, it is!"
+        },
+        {
+          "word": "no",
+          "zh": "不是",
+          "example": "No! It's a cat."
+        },
+        {
+          "word": "bag",
+          "zh": "袋子",
+          "example": "A toy in the bag."
+        },
+        {
+          "word": "ten",
+          "zh": "十",
+          "example": "Count the animals, one to ten."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Is it a dog? — Yes! / No!",
+          "zh": "它是一只狗吗？——是！／不是！"
+        },
+        {
+          "en": "No! It's a cat.",
+          "zh": "不是！它是一只猫。"
+        },
+        {
+          "en": "I see... Is it a bus?",
+          "zh": "我看见……它是一辆公交车吗？"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《Dear Zoo》／动物玩具与不透明布袋",
+        "课后练习 W4：摸袋猜动物 Is It a...? — 玩具动物装进布袋摸一摸猜，猜错说 No、猜对说 Yes，不要求整句（练「会说」）",
+        "主游戏：摸袋猜物 3 轮；周四孩子自己提问 Is it a...?，家长答 Yes/No",
+        "复现：数字 1–10（数动物）、1 月颜色与动物词",
+        "周末生活：车窗外面玩 I see... Is it a bus? 一路猜着走",
+        "月底小展示：用 3 张动物图说 3 句（含一句 can），只记录「听懂 / 会说 / 需复习」"
+      ]
+    }
+  ]
+}

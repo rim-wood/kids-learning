@@ -1,0 +1,258 @@
+{
+  "year": 2027,
+  "month": 4,
+  "category": {
+    "id": "m4",
+    "name": "4月 · 食物与喜好",
+    "en": "Food & Likes",
+    "color": "#2aa89b"
+  },
+  "lessons": [
+    {
+      "id": "2027-04-w1",
+      "title": "4月 W1 · 水果词",
+      "enTitle": "Fruit Words",
+      "category": "m4",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "An apple. A banana. 真实水果闻一闻、摸一摸，复现颜色 a red apple。",
+      "tip": "从「说物」走向「表达自己」的第一个月。先用真实食物建立直接理解，不翻译。",
+      "vocab": [
+        {
+          "word": "apple",
+          "zh": "苹果",
+          "example": "A red apple."
+        },
+        {
+          "word": "banana",
+          "zh": "香蕉",
+          "example": "A banana."
+        },
+        {
+          "word": "orange",
+          "zh": "橙子",
+          "example": "An orange."
+        },
+        {
+          "word": "pear",
+          "zh": "梨",
+          "example": "A pear."
+        },
+        {
+          "word": "fruit",
+          "zh": "水果",
+          "example": "One apple, two oranges!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "An apple. A banana.",
+          "zh": "一个苹果。一根香蕉。"
+        },
+        {
+          "en": "What's this?",
+          "zh": "这是什么？"
+        },
+        {
+          "en": "Colour the apple red.",
+          "zh": "把苹果涂成红色。"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《The Very Hungry Caterpillar》／儿歌 \"Do You Like Broccoli Ice Cream?\"／动画 Peppa Pig《Picnic》／食物卡 8 张 + 喜欢/不喜欢盘子",
+        "课后练习 W1：水果涂色 Colour the Fruit — 听指令 Colour the apple red.，只涂不写（练「听懂」）",
+        "主游戏：真实水果摆盘、摸袋猜物；周四藏一个水果问 What's missing?",
+        "复现：颜色 a red apple、2 月数量 One apple, two oranges!",
+        "周末生活：洗水果时数一数",
+        "记录三档：听词找水果 + 涂色"
+      ]
+    },
+    {
+      "id": "2027-04-w2",
+      "title": "4月 W2 · 主食词",
+      "enTitle": "Bread, Egg, Milk, Rice",
+      "category": "m4",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "早餐桌上实物教学：This is bread. This is milk. 复现 I have...",
+      "tip": "把英语锚定在每天真实的一餐上，孩子点一样就递过去并接整句 Here's your milk.",
+      "vocab": [
+        {
+          "word": "bread",
+          "zh": "面包",
+          "example": "This is bread."
+        },
+        {
+          "word": "egg",
+          "zh": "鸡蛋",
+          "example": "Show me the egg."
+        },
+        {
+          "word": "milk",
+          "zh": "牛奶",
+          "example": "Here's your milk."
+        },
+        {
+          "word": "rice",
+          "zh": "米饭",
+          "example": "I have rice."
+        },
+        {
+          "word": "breakfast",
+          "zh": "早餐",
+          "example": "I have milk and bread."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is bread. This is milk.",
+          "zh": "这是面包。这是牛奶。"
+        },
+        {
+          "en": "Show me the egg.",
+          "zh": "把鸡蛋指给我看。"
+        },
+        {
+          "en": "Here's your milk.",
+          "zh": "给你牛奶。"
+        },
+        {
+          "en": "I have milk and bread.",
+          "zh": "我有牛奶和面包。"
+        }
+      ],
+      "notes": [
+        "主教材：早餐实物 + 食物图卡 + 报菜名贴纸",
+        "课后练习 W2：食物配对 Food Match — 早餐桌上摆面包鸡蛋牛奶，把图卡对上去并说 This is bread.（练「听懂」）",
+        "主游戏：报菜名贴纸；周四孩子点餐说 Milk!，家长递过去接 Here's your milk.",
+        "复现：2 月 I have...、颜色与数量",
+        "周末生活：早餐全程用英语报菜名，孩子点一样",
+        "记录三档：食物配对 + 点餐小游戏"
+      ]
+    },
+    {
+      "id": "2027-04-w3",
+      "title": "4月 W3 · I like / I don't like",
+      "enTitle": "Likes & Dislikes",
+      "category": "m4",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "featured": true,
+      "summary": "第一次表达自己与否定：I like apples. / I don't like rice. 用笑脸盘和哭脸盘投票。",
+      "tip": "否定 don't like 和 Yes, I do / No, I don't 都只作整体输入，不讲语法；孩子摇头投盘也算会。",
+      "vocab": [
+        {
+          "word": "like",
+          "zh": "喜欢",
+          "example": "I like apples."
+        },
+        {
+          "word": "don't like",
+          "zh": "不喜欢",
+          "example": "I don't like rice."
+        },
+        {
+          "word": "apples",
+          "zh": "苹果（复数）",
+          "example": "I like apples. Yum!"
+        },
+        {
+          "word": "rice",
+          "zh": "米饭",
+          "example": "I don't like rice."
+        },
+        {
+          "word": "yum",
+          "zh": "好吃",
+          "example": "Yum! I like it!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I like apples. Yum!",
+          "zh": "我喜欢苹果。真好吃！"
+        },
+        {
+          "en": "I don't like rice.",
+          "zh": "我不喜欢米饭。"
+        },
+        {
+          "en": "Do you like it? — Yes, I do. / No, I don't.",
+          "zh": "你喜欢吗？——是的／不，我不喜欢。"
+        }
+      ],
+      "notes": [
+        "主教材：儿歌 \"Do You Like Broccoli Ice Cream?\"／两张盘子（笑脸、哭脸）+ 食物卡",
+        "课后练习 W3：喜欢不喜欢分盘 Like / Don't Like — 把食物卡投进笑脸盘或哭脸盘，放一张说 I like it 或摇头，家长接完整句（练「会说」）",
+        "主游戏：喜好投票；听儿歌做表情，Yes I do / No I don't 只作输入",
+        "复现：全部食物词、2 月 I have two apples、1 月颜色",
+        "周末生活：真实一餐里让孩子投一次票",
+        "记录三档：看孩子是否自发表达喜好"
+      ]
+    },
+    {
+      "id": "2027-04-w4",
+      "title": "4月 W4 · 野餐问答 Do you like...?",
+      "enTitle": "Picnic Talk",
+      "category": "m4",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "假装野餐，一问一答：Do you like pears? — Yes, I do. 孩子当主人分食物。",
+      "tip": "用玩偶降低开口压力：先让玩偶问，孩子只需点头或回答；孩子用中文回答也接住，家长用英语复述即可。",
+      "vocab": [
+        {
+          "word": "pears",
+          "zh": "梨（复数）",
+          "example": "Do you like pears?"
+        },
+        {
+          "word": "picnic",
+          "zh": "野餐",
+          "example": "Let's have a picnic!"
+        },
+        {
+          "word": "food",
+          "zh": "食物",
+          "example": "I like this food."
+        },
+        {
+          "word": "yes",
+          "zh": "是的",
+          "example": "Yes, I do!"
+        },
+        {
+          "word": "don't",
+          "zh": "不（否定）",
+          "example": "No, I don't."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Do you like pears? — Yes, I do.",
+          "zh": "你喜欢梨吗？——是的，我喜欢。"
+        },
+        {
+          "en": "Do you like pears? — No, I don't.",
+          "zh": "你喜欢梨吗？——不，我不喜欢。"
+        },
+        {
+          "en": "Have some bread, please.",
+          "zh": "请吃点面包。"
+        }
+      ],
+      "notes": [
+        "主教材：动画 Peppa Pig《Picnic》／野餐布 + 玩偶 + 食物卡",
+        "课后练习 W4：野餐角色扮演 Picnic Talk — 玩偶做客，孩子当主人分食物并提问 Do you like pears?（练「会说」）",
+        "主游戏：野餐布 + 玩偶分食物；周一看 Peppa Picnic 聊一句剧情",
+        "复现：1 月 Is it a...? 的 Yes/No、4 月食物与喜好",
+        "周末生活：吃水果时真的问一次 Do you like apples?",
+        "月底小展示：玩偶野餐对话 3 轮；只记录三档",
+        "月底练习：食物分类 Sort the Food — 按「水果/主食」分两栏，边贴边说词"
+      ]
+    }
+  ]
+}

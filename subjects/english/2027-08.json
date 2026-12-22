@@ -1,0 +1,254 @@
+{
+  "year": 2027,
+  "month": 8,
+  "category": {
+    "id": "m8",
+    "name": "8月 · 日常生活",
+    "en": "My Day",
+    "color": "#b5652e"
+  },
+  "lessons": [
+    {
+      "id": "2027-08-w1",
+      "title": "8月 W1 · 日常动词",
+      "enTitle": "Wake Up, Eat, Wash, Sleep",
+      "category": "m8",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "Wake up! Eat. Wash. Sleep. 图片排一天，边说边演动作，复现 6 月穿衣指令。",
+      "tip": "第二个台阶：先从孩子每天真实经历的四件事入手，图片排序 + 动作表演，不做纸面作业。",
+      "vocab": [
+        {
+          "word": "wake up",
+          "zh": "起床",
+          "example": "Wake up!"
+        },
+        {
+          "word": "eat",
+          "zh": "吃",
+          "example": "Eat your breakfast."
+        },
+        {
+          "word": "wash",
+          "zh": "洗",
+          "example": "Wash your hands."
+        },
+        {
+          "word": "sleep",
+          "zh": "睡觉",
+          "example": "Good night, sleep!"
+        },
+        {
+          "word": "my day",
+          "zh": "我的一天",
+          "example": "This is my day."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Wake up! Eat. Wash. Sleep.",
+          "zh": "起床！吃饭。洗漱。睡觉。"
+        },
+        {
+          "en": "Wash! Sleep!",
+          "zh": "洗漱！睡觉！"
+        },
+        {
+          "en": "Put on your shoes.",
+          "zh": "穿上你的鞋子。"
+        }
+      ],
+      "notes": [
+        "主教材：绘本 Maisy 系列《Maisy's Morning》／儿歌 \"This Is the Way We...\"／动画 Maisy 日常集／日常动作序列卡",
+        "课后练习 W1：一天顺序贴纸 My Day — 起床/吃饭/洗漱/睡觉按顺序贴好，边贴边说（练「听懂」）",
+        "主游戏：图片排一天演动作；周四孩子说词家长演，换孩子当指挥",
+        "复现：6 月 Put on your...",
+        "周末生活：早上真的说 Wake up!，晚上说 Sleep!",
+        "记录三档：听词演动作 4 个"
+      ]
+    },
+    {
+      "id": "2027-08-w2",
+      "title": "8月 W2 · 洗漱穿衣步骤",
+      "enTitle": "Brush & Dress",
+      "category": "m8",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "Brush my teeth. Get dressed. 洗漱台前实景 TPR，步骤卡排 2–3 步。",
+      "tip": "把英语直接挂在洗漱台前的真实动作上，早晚各说一次，不追问、不要求复述。",
+      "vocab": [
+        {
+          "word": "brush my teeth",
+          "zh": "刷牙",
+          "example": "Brush my teeth!"
+        },
+        {
+          "word": "get dressed",
+          "zh": "穿衣服",
+          "example": "Get dressed!"
+        },
+        {
+          "word": "teeth",
+          "zh": "牙齿",
+          "example": "Brush your teeth."
+        },
+        {
+          "word": "hands",
+          "zh": "手",
+          "example": "Wash your hands."
+        },
+        {
+          "word": "face",
+          "zh": "脸",
+          "example": "Wash your face."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Brush my teeth!",
+          "zh": "刷牙！"
+        },
+        {
+          "en": "Get dressed!",
+          "zh": "穿衣服！"
+        },
+        {
+          "en": "This is the way we brush our teeth.",
+          "zh": "我们就是这样刷牙的。"
+        }
+      ],
+      "notes": [
+        "主教材：儿歌 \"This Is the Way We...\"／洗漱步骤卡 3 张",
+        "课后练习 W2：洗漱步骤卡 Brush & Dress — 刷牙/穿衣步骤排成 2–3 步，排对后一起说 Brush my teeth! 并做动作（练「综合」）",
+        "主游戏：洗漱台实景 TPR；周四孩子发指令家长做，孩子检查",
+        "复现：3 月身体词 teeth / hands / face",
+        "周末生活：早晚各说一次，不追问",
+        "记录三档：步骤卡排 3 步"
+      ]
+    },
+    {
+      "id": "2027-08-w3",
+      "title": "8月 W3 · I'm eating 进行时",
+      "enTitle": "I'm ...ing",
+      "category": "m8",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "I'm eating. I'm washing. 进行时整体输入，家长做动作孩子猜 You're eating!",
+      "tip": "进行时只作整体语块输入，不讲语法。孩子说 eating 就算对，拍视频当「解说员」更有兴趣。",
+      "vocab": [
+        {
+          "word": "eating",
+          "zh": "正在吃",
+          "example": "I'm eating."
+        },
+        {
+          "word": "washing",
+          "zh": "正在洗",
+          "example": "I'm washing."
+        },
+        {
+          "word": "jumping",
+          "zh": "正在跳",
+          "example": "You're jumping!"
+        },
+        {
+          "word": "sleeping",
+          "zh": "正在睡",
+          "example": "The baby is sleeping."
+        },
+        {
+          "word": "drinking",
+          "zh": "正在喝",
+          "example": "I'm drinking milk."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I'm eating. / I'm washing.",
+          "zh": "我正在吃。／我正在洗。"
+        },
+        {
+          "en": "You're eating!",
+          "zh": "你正在吃！"
+        },
+        {
+          "en": "I'm eating rice.",
+          "zh": "我正在吃米饭。"
+        }
+      ],
+      "notes": [
+        "主教材：动作卡 + 手机（拍小视频当解说员）",
+        "课后练习 W3：动作猜卡 I'm ...ing — 抽动作卡表演，孩子猜并说 You're eating!，不纠语法，说 eating 就对（练「会说」）",
+        "主游戏：家长做动作孩子猜；孩子做动作说 I'm eating.",
+        "复现：4 月食物、6 月衣物、8 月日常动词",
+        "周末生活：吃饭时说 I'm eating rice.",
+        "记录三档：动作猜卡 4 个"
+      ]
+    },
+    {
+      "id": "2027-08-w4",
+      "title": "8月 W4 · First... then... 顺序",
+      "enTitle": "First... Then...",
+      "category": "m8",
+      "level": "Q3 问答→连句",
+      "age": "5-5.3岁",
+      "minutes": 20,
+      "summary": "First I wash, then I eat. 3 张图排序并连起来说，句子开始变长。",
+      "tip": "手指第一步、第二步，顺序排对就达标，句子不完整不纠正；first / second 只作听力。",
+      "vocab": [
+        {
+          "word": "first",
+          "zh": "首先",
+          "example": "First I wash."
+        },
+        {
+          "word": "then",
+          "zh": "然后",
+          "example": "Then I eat."
+        },
+        {
+          "word": "wash",
+          "zh": "洗",
+          "example": "First I wash, then I eat."
+        },
+        {
+          "word": "eat",
+          "zh": "吃",
+          "example": "Then I eat."
+        },
+        {
+          "word": "sleep",
+          "zh": "睡",
+          "example": "Then I sleep."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "First I wash, then I eat.",
+          "zh": "我先洗漱，然后吃饭。"
+        },
+        {
+          "en": "First... then...",
+          "zh": "首先……然后……"
+        },
+        {
+          "en": "First I eat, then I sleep.",
+          "zh": "我先吃饭，然后睡觉。"
+        }
+      ],
+      "notes": [
+        "主教材：3 张日常动作图 + 日常顺序拼图 6 张",
+        "课后练习 W4：First Then 排序 — 抽 3 张动作卡排顺序，家长示范 First I wash, then I eat.，孩子接（练「会说」）",
+        "主游戏：3 张图排序并连起来说；周四孩子排序并说 First... then...，说不全家长起头",
+        "复现：2 月数字（first, second, third 只作听力）、8 月日常动作",
+        "周末生活：睡前回顾今天 First... then...",
+        "月底小展示：用 3 张日常图排顺序并说 2–3 句；顺序对就达标",
+        "月底练习：日常顺序拼图 Routine Puzzle — 6 张卡排成完整一天，排对 3 步以上即达标，允许中英混说",
+        "机动周（8 月第 5 周）：7 月方位介词若还不稳，这一周只玩藏物游戏，不推 9 月新内容"
+      ]
+    }
+  ]
+}

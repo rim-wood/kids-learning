@@ -1,0 +1,254 @@
+{
+  "year": 2027,
+  "month": 5,
+  "category": {
+    "id": "m5",
+    "name": "5月 · 家人和情绪",
+    "en": "Family & Feelings",
+    "color": "#6b7cf6"
+  },
+  "lessons": [
+    {
+      "id": "2027-05-w1",
+      "title": "5月 W1 · 家人称呼",
+      "enTitle": "My Family",
+      "category": "m5",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "从「说物」到「说人」：Mum, dad, baby! 拿家庭照片逐张介绍。",
+      "tip": "照片是最有温度教具。孩子说 \"Mum!\" 就接 \"This is mum.\"，不要求完整复述。",
+      "vocab": [
+        {
+          "word": "mum",
+          "zh": "妈妈",
+          "example": "This is mum."
+        },
+        {
+          "word": "dad",
+          "zh": "爸爸",
+          "example": "This is dad."
+        },
+        {
+          "word": "sister",
+          "zh": "姐妹",
+          "example": "This is my sister."
+        },
+        {
+          "word": "brother",
+          "zh": "兄弟",
+          "example": "This is my brother."
+        },
+        {
+          "word": "baby",
+          "zh": "宝宝",
+          "example": "Baby's nose!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is mum. This is dad.",
+          "zh": "这是妈妈。这是爸爸。"
+        },
+        {
+          "en": "Where's mum?",
+          "zh": "妈妈在哪里？"
+        },
+        {
+          "en": "Who's this? — Mum!",
+          "zh": "这是谁？——妈妈！"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《The Feelings Book》/《When Sophie Gets Angry》／儿歌 \"If You're Happy and You Know It\"／动画 Maisy 情绪家庭集／家庭照片",
+        "课后练习 W1：家庭树贴照片 Family Tree — 把家人照片贴到树上，边贴边说 This is mum.（练「听懂」）",
+        "主游戏：照片指认、给玩偶分配家人角色；周四指照片问 Who's this?",
+        "复现：3 月身体词 baby's nose",
+        "周末生活：看相册逐页说 This is dad.",
+        "记录三档：找照片指认 + 说称呼"
+      ]
+    },
+    {
+      "id": "2027-05-w2",
+      "title": "5月 W2 · 情绪词",
+      "enTitle": "Feelings",
+      "category": "m5",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "做表情说情绪：I'm happy. I'm tired. 每日心情打卡，从说人走向说感受。",
+      "tip": "情绪卡只用来玩表情模仿和打卡，不用来考。睡前聊今天的心情，不问英语「怎么说」。",
+      "vocab": [
+        {
+          "word": "happy",
+          "zh": "开心",
+          "example": "I'm happy!"
+        },
+        {
+          "word": "sad",
+          "zh": "难过",
+          "example": "I'm sad."
+        },
+        {
+          "word": "tired",
+          "zh": "累",
+          "example": "I'm tired."
+        },
+        {
+          "word": "angry",
+          "zh": "生气",
+          "example": "I'm angry."
+        },
+        {
+          "word": "feelings",
+          "zh": "感受",
+          "example": "Happy, sad, tired, angry."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I'm happy! / I'm sad.",
+          "zh": "我很开心！／我很难过。"
+        },
+        {
+          "en": "How are you? — I'm tired.",
+          "zh": "你好吗？——我有点累。"
+        },
+        {
+          "en": "Show me happy!",
+          "zh": "做个开心的表情！"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《The Feelings Book》（Todd Parr）／情绪卡 4 张 + 表情贴纸",
+        "课后练习 W2：情绪表情配对 Feelings Match — 表情卡两两配对，或听词举卡，家长说 I'm happy.，孩子举笑脸卡并做表情（练「听懂」）",
+        "主游戏：表情模仿、每日心情打卡；周四问 How are you? 孩子抽卡答 I'm tired.",
+        "复现：颜色配对（只当游戏）",
+        "周末生活：睡前聊今天心情，贴一张表情贴",
+        "记录三档：情绪打卡 + 表情配对"
+      ]
+    },
+    {
+      "id": "2027-05-w3",
+      "title": "5月 W3 · Who's this? 介绍他人",
+      "enTitle": "Who's This?",
+      "category": "m5",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "照片盖一半猜人：Who's this? — This is my dad. 复现 my / your。",
+      "tip": "念错、猜错都笑着再来一次。孩子说 \"Dad!\" 就自然扩展成 \"This is my dad.\"。",
+      "vocab": [
+        {
+          "word": "who's this",
+          "zh": "这是谁",
+          "example": "Who's this?"
+        },
+        {
+          "word": "this is",
+          "zh": "这是",
+          "example": "This is my dad."
+        },
+        {
+          "word": "my",
+          "zh": "我的",
+          "example": "This is my sister."
+        },
+        {
+          "word": "dad",
+          "zh": "爸爸",
+          "example": "This is my dad."
+        },
+        {
+          "word": "photo",
+          "zh": "照片",
+          "example": "Look at the photo."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Who's this? — This is my dad.",
+          "zh": "这是谁？——这是我爸爸。"
+        },
+        {
+          "en": "This is my sister.",
+          "zh": "这是我姐姐/妹妹。"
+        },
+        {
+          "en": "This is my car.",
+          "zh": "这是我的小车。"
+        }
+      ],
+      "notes": [
+        "主教材：家庭照片卡 + 玩偶",
+        "课后练习 W3：猜人卡 Who's This? — 照片盖一半露一角，孩子猜 This is my dad.，词或短句都算（练「会说」）",
+        "主游戏：照片藏一半猜人；给玩偶分配家人角色演一遍互相介绍",
+        "复现：2 月 my / your（This is my car）、5 月家人称呼",
+        "周末生活：视频通话时向对方介绍一次家人",
+        "记录三档：猜人卡 3 轮 + 介绍 2 人"
+      ]
+    },
+    {
+      "id": "2027-05-w4",
+      "title": "5月 W4 · How are you? 问候对话",
+      "enTitle": "How Are You?",
+      "category": "m5",
+      "level": "Q2 短句→问答",
+      "age": "约5岁",
+      "minutes": 20,
+      "summary": "玩偶轮流打招呼：How are you? — I'm happy. 走完 3 轮有来有回的问答。",
+      "tip": "孩子用表情或情绪卡回应也算完成，不催开口；混入 4 月 Do you like...? 让旧句型回来。",
+      "vocab": [
+        {
+          "word": "how are you",
+          "zh": "你好吗",
+          "example": "How are you?"
+        },
+        {
+          "word": "hello",
+          "zh": "你好",
+          "example": "Hello! How are you?"
+        },
+        {
+          "word": "OK",
+          "zh": "还好",
+          "example": "I'm OK."
+        },
+        {
+          "word": "happy",
+          "zh": "开心",
+          "example": "I'm happy."
+        },
+        {
+          "word": "tired",
+          "zh": "累",
+          "example": "I'm tired."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "How are you? — I'm happy.",
+          "zh": "你好吗？——我很开心。"
+        },
+        {
+          "en": "How are you? — I'm OK.",
+          "zh": "你好吗？——我还好。"
+        },
+        {
+          "en": "Do you like pears? — Yes, I do.",
+          "zh": "你喜欢梨吗？——是的，我喜欢。"
+        }
+      ],
+      "notes": [
+        "主教材：两只玩偶 + 情绪卡／儿歌 \"If You're Happy and You Know It\"",
+        "课后练习 W4：问候对话卡 How Are You? — 两个玩偶互相打招呼，抽情绪卡替玩偶答 I'm tired.（练「会说」）",
+        "主游戏：玩偶轮流打招呼 3 轮，混入 4 月 Do you like...?",
+        "复现：4 月喜好问答、5 月情绪与家人",
+        "周末生活：见面时真的用一次 How are you?",
+        "月底小展示：拿 2 张家庭照片做 3 轮问答；愿意参与比答对更重要",
+        "月底练习：心情打卡周记 My Week of Feelings — 一周七格贴表情贴，只贴不写",
+        "机动周（5 月第 5 周）：让孩子从 1–5 月自己挑一个主题重玩一整周，兴趣是最好的复习"
+      ]
+    }
+  ]
+}

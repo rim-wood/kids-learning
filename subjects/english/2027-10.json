@@ -1,0 +1,253 @@
+{
+  "year": 2027,
+  "month": 10,
+  "category": {
+    "id": "m10",
+    "name": "10月 · 自然与户外",
+    "en": "Nature",
+    "color": "#46a870"
+  },
+  "lessons": [
+    {
+      "id": "2027-10-w1",
+      "title": "10月 W1 · 植物词",
+      "enTitle": "Trees, Flowers & Leaves",
+      "category": "m10",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "A tree. A flower. A leaf. 从「是什么」走向「什么样」，捡叶子做分类贴画。",
+      "tip": "户外寻物是 5 岁孩子专注最久的活动，放满 20 分钟也没问题。贴一片说一个词，不写字。",
+      "vocab": [
+        {
+          "word": "tree",
+          "zh": "树",
+          "example": "A tree."
+        },
+        {
+          "word": "flower",
+          "zh": "花",
+          "example": "A flower."
+        },
+        {
+          "word": "grass",
+          "zh": "草",
+          "example": "Green grass."
+        },
+        {
+          "word": "leaf",
+          "zh": "叶子",
+          "example": "A green leaf."
+        },
+        {
+          "word": "green",
+          "zh": "绿色",
+          "example": "A green leaf."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A tree. A flower. A leaf.",
+          "zh": "一棵树。一朵花。一片叶子。"
+        },
+        {
+          "en": "Find a leaf!",
+          "zh": "找一片叶子！"
+        },
+        {
+          "en": "What's this? — A tree!",
+          "zh": "这是什么？——一棵树！"
+        }
+      ],
+      "notes": [
+        "主教材：绘本《The Tiny Seed》或《A Tree Is Nice》／儿歌 \"Mr. Golden Sun\" / \"Twinkle Twinkle Little Star\"／动画 Maisy 户外集／自然物卡 + big/small 对照卡",
+        "课后练习 W1：树叶剪贴 Leaf Collage — 捡来的叶子贴成一幅画，贴一片说 a green leaf（练「听懂」）",
+        "主游戏：小区找物 Find a leaf!；捡叶子做分类贴画",
+        "复现：1 月颜色 a green leaf、2 月数量",
+        "周末生活：小区里找 3 样植物",
+        "记录三档：找 3 样植物 + 说词"
+      ]
+    },
+    {
+      "id": "2027-10-w2",
+      "title": "10月 W2 · 天空词",
+      "enTitle": "Sun, Moon & Stars",
+      "category": "m10",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "The sun. The moon. A star. 白天/夜晚图片分类，复现 6 月天气 sunny / cloudy。",
+      "tip": "晚上看窗外说一句 I see the moon!，把英语留在真实的生活瞬间里。",
+      "vocab": [
+        {
+          "word": "sun",
+          "zh": "太阳",
+          "example": "The sun is in the day."
+        },
+        {
+          "word": "moon",
+          "zh": "月亮",
+          "example": "I see the moon!"
+        },
+        {
+          "word": "star",
+          "zh": "星星",
+          "example": "A star at night."
+        },
+        {
+          "word": "cloud",
+          "zh": "云",
+          "example": "A white cloud."
+        },
+        {
+          "word": "night",
+          "zh": "夜晚",
+          "example": "The moon is at night."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The sun. The moon. A star.",
+          "zh": "太阳。月亮。一颗星星。"
+        },
+        {
+          "en": "Put the sun in the day.",
+          "zh": "把太阳放到白天。"
+        },
+        {
+          "en": "I see the moon!",
+          "zh": "我看见月亮了！"
+        }
+      ],
+      "notes": [
+        "主教材：儿歌 \"Twinkle Twinkle Little Star\"／白天夜晚分类纸 + 天空图涂色页",
+        "课后练习 W2：白天黑夜分类 Day & Night — 把太阳/月亮/星星/云分到白天或黑夜，说 The sun is in the day.（练「听懂」）",
+        "主游戏：白天/夜晚分类；唱 Twinkle Twinkle",
+        "复现：6 月天气 sunny / cloudy、1 月颜色",
+        "周末生活：晚上看窗外说 I see the moon!；睡前看夜空说一句",
+        "记录三档：白天黑夜分类"
+      ]
+    },
+    {
+      "id": "2027-10-w3",
+      "title": "10月 W3 · big / small 与 I see...",
+      "enTitle": "Big & Small",
+      "category": "m10",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "I see a big tree! 形容词入门，双臂张开 vs 两指捏，从「是什么」到「什么样」。",
+      "tip": "用身体幅度表达大小，再连成观察句。孩子说 \"Big!\" 也算对，家长自然接成整句。",
+      "vocab": [
+        {
+          "word": "big",
+          "zh": "大的",
+          "example": "I see a big tree!"
+        },
+        {
+          "word": "small",
+          "zh": "小的",
+          "example": "A small leaf."
+        },
+        {
+          "word": "I see",
+          "zh": "我看见",
+          "example": "I see a big tree."
+        },
+        {
+          "word": "tree",
+          "zh": "树",
+          "example": "A big tree."
+        },
+        {
+          "word": "flowers",
+          "zh": "花（复数）",
+          "example": "Two small flowers."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I see a big tree!",
+          "zh": "我看见一棵大树！"
+        },
+        {
+          "en": "Find something big!",
+          "zh": "找一个大的东西！"
+        },
+        {
+          "en": "Two small flowers.",
+          "zh": "两朵小花。"
+        }
+      ],
+      "notes": [
+        "主教材：自然绘本 + 户外寻物清单（画图不写字）",
+        "课后练习 W3：大小找一找 Big or Small — 家里找 3 个大的、3 个小的，找到一起说 A big tree!（练「综合」）",
+        "主游戏：找「大的」「小的」各 3 样；户外寻物清单打卡",
+        "复现：2 月数量 two small flowers、10 月植物词",
+        "周末生活：公园里找大小对照物",
+        "记录三档：大小找一找 3 组"
+      ]
+    },
+    {
+      "id": "2027-10-w4",
+      "title": "10月 W4 · and 连句",
+      "enTitle": "I See... And...",
+      "category": "m10",
+      "level": "Q4 描述→连贯表达",
+      "age": "5.3-5.5岁",
+      "minutes": 20,
+      "summary": "I see a big tree and a small leaf. 两句合并，开始连句，复现 7 月 under the tree。",
+      "tip": "手指两样东西，先说一句再说一句，再用 and 接起来；孩子说 2 句分开的也完全达标。",
+      "vocab": [
+        {
+          "word": "and",
+          "zh": "和／并且",
+          "example": "A big tree and a small leaf."
+        },
+        {
+          "word": "big",
+          "zh": "大的",
+          "example": "I see a big tree."
+        },
+        {
+          "word": "small",
+          "zh": "小的",
+          "example": "I see a small leaf."
+        },
+        {
+          "word": "under",
+          "zh": "在……下面",
+          "example": "Under the tree."
+        },
+        {
+          "word": "nature",
+          "zh": "大自然",
+          "example": "My nature finds."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I see a big tree and a small leaf.",
+          "zh": "我看见一棵大树和一片小叶子。"
+        },
+        {
+          "en": "I see a big tree. I see a small leaf.",
+          "zh": "我看见一棵大树。我看见一片小叶子。"
+        },
+        {
+          "en": "The flower is under the tree.",
+          "zh": "花在树底下。"
+        }
+      ],
+      "notes": [
+        "主教材：户外寻物清单 + 3 样捡到的自然物",
+        "课后练习 W4：户外寻物清单 Nature Hunt — 按清单（画图不写字）在户外找自然物，找到说 I see a big tree.（练「综合」）",
+        "主游戏：户外寻宝，家长说连句孩子指两样；捡 3 样回来摆着说",
+        "复现：7 月介词 under the tree、10 月 big/small",
+        "周末生活：公园里完整玩一次寻物 + 连句",
+        "月底小展示：拿 3 样捡到的自然物，各说一句带形容词的话",
+        "月底练习：自然观察记录 My Nature Finds — 3 样实物各说一句 It's big / small."
+      ]
+    }
+  ]
+}
