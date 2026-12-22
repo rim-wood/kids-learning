@@ -30,21 +30,23 @@ A personal learning hub for my son, organized by subject. Currently includes the
 
 ## 目录结构
 
-数据与代码分离，课程数据按「学科/年-月.json」拆分，每月一个独立 JSON，避免单个文件过大：
+数据与代码分离，课程数据按「学科/年份/月.json」归档，每年一个目录、每月一个独立 JSON，避免单个文件过大：
 
 ```
 .
 ├── index.html                        # 首页：学科总览、统计、推荐课程、家长指南
 ├── subject.html                      # 学科课程列表（支持年份、分类筛选与搜索）
 ├── lesson.html                       # 课程详情页（单词卡、点读、测验）
-├── config/site.js                    # 学科模块配置（自动生成按年-月的 JSON 路径）
-├── subjects/english/2027-01.json     # 英语 2027 年 1 月课程（每月一个文件，至 2027-12.json）
+├── config/site.js                    # 学科模块配置（自动生成按年份目录的月度 JSON 路径）
+├── subjects/english/2027/            # 英语 2027 年课程归档目录
+│   ├── 01.json                       # 1 月课程（至 12.json，每月一个文件）
+│   └── ...
 └── assets/                           # 样式与脚本（core.js 负责加载并合并各月 JSON）
 ```
 
 ## 本地预览
 
-页面通过 `fetch` 加载按「学科/年-月」拆分的 JSON 数据，浏览器对 `file://` 协议的本地文件请求有安全限制，因此需要用任意静态服务器预览（无需 Python，也不用构建工具）。例如 VS Code 的 Live Server 插件，或在项目根目录运行：
+页面通过 `fetch` 加载按「学科/年份/月」归档的 JSON 数据，浏览器对 `file://` 协议的本地文件请求有安全限制，因此需要用任意静态服务器预览（无需 Python，也不用构建工具）。例如 VS Code 的 Live Server 插件，或在项目根目录运行：
 
 ```bash
 npx serve .

@@ -5,7 +5,7 @@ window.SITE_CONFIG = (function () {
       list.push({
         year: year,
         month: m,
-        path: 'subjects/' + subject + '/' + year + '-' + (m < 10 ? '0' + m : m) + '.json'
+        path: 'subjects/' + subject + '/' + year + '/' + (m < 10 ? '0' + m : m) + '.json'
       });
     }
     return list;
