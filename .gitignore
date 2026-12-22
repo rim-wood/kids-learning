@@ -21,3 +21,6 @@ Gemfile.lock
 .DS_Store
 *.swp
 node_modules/
+
+# AI 操作规则（本地专用，不入库）
+.skill

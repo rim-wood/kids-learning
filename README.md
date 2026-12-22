@@ -52,53 +52,6 @@ npx serve .
 
 然后打开终端显示的本地地址。推送到 GitHub Pages 后直接访问线上地址即可，功能完整可用。
 
-## 修改或新增一节课
-
-编辑对应年份的 `subjects/english/2027/data.json`（纯 JSON，注意键名和字符串都要用双引号、不能有注释），在 `lessons` 数组中按 `id` 命名规则（`年份-月-w周`，如 `2027-07-w3`）修改或追加对象：
-
-```json
-{
-  "id": "2027-07-w5",
-  "title": "7月 W5 · 主题",
-  "enTitle": "English Title",
-  "category": "m7",
-  "level": "Q3 问答→连句",
-  "age": "5-5.3岁",
-  "minutes": 20,
-  "featured": false,
-  "summary": "本周目标句型与一句话简介",
-  "tip": "给家长的教学建议",
-  "vocab": [
-    { "word": "under", "zh": "在……下面", "example": "It's under the table." }
-  ],
-  "sentences": [
-    { "en": "Where's the ball?", "zh": "球在哪儿？" }
-  ],
-  "notes": [
-    "主教材：绘本 / 儿歌 / 动画",
-    "课后练习：玩法与做法（练「听懂」/「会说」/「综合」）",
-    "复现：穿插的旧句型",
-    "周末生活：真实场景任务"
-  ]
-}
-```
-
-`year` 字段由加载器根据文件所在年份自动附加，`category` 对应同文件 `categories` 中的月份 id（`m1`–`m12`）；`vocab` 建议 4–6 个，页面会自动生成 5 题小测验；`notes` 中「标题：内容」格式会自动加粗标题。保存后刷新页面即可看到更新；提交推送到 GitHub 后，Pages 会自动更新。
-
-## 新增一个年份
-
-按年份隔离数据，避免单个 JSON 过大：
-
-1. 新建 `subjects/english/2028/data.json`，结构与 `2027/data.json` 一致（包含 `name`、`en`、`description`、`categories`、`lessons`），课程 `id` 以 `2028-` 开头。
-2. 在 `config/site.js` 的英语 `data` 数组中追加一项 `{ year: 2028, path: 'subjects/english/2028/data.json' }`。
-3. 页面会自动加载所有年份并合并课程，课程列表页顶部会出现年份筛选按钮。
-
-## 新增一个学科
-
-1. 在 `config/site.js` 的 `subjects` 中增加一项，去掉 `planned: true`，并指定 `data` 为年份 JSON 数组，如 `[{ year: 2027, path: 'subjects/math/2027/data.json' }]`（也可兼容单个 JS 文件路径）。
-2. 新建对应的 JSON 文件，包含 `name`、`en`、`description`、`categories` 和 `lessons`，结构与 `subjects/english/2027/data.json` 一致。
-3. 在 `assets/js/ui.js` 的导航中按需加入入口。
-
 ## 发布说明
 
 本项目无需打包或构建，可直接由 GitHub Pages 托管：
