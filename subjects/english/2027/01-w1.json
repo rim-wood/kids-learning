@@ -1,0 +1,261 @@
+{
+  "year": 2027,
+  "month": 1,
+  "week": 1,
+  "title": "1月 W1 · 宠物与 It's a...",
+  "category": {
+    "id": "m1",
+    "name": "1月 · 动物表达",
+    "color": "#f2724c"
+  },
+  "weekGoal": "把已会的动物词装进 It's a ... 的整句框架，只输入不考试。",
+  "classes": [
+    {
+      "id": "2027-01-w1-l1",
+      "no": 1,
+      "type": "new",
+      "typeIcon": "🆕",
+      "typeName": "新知岛",
+      "title": "认识猫、狗、鸟",
+      "enTitle": "Meet the Animals",
+      "minutes": 20,
+      "goal": "听懂 It's a cat / dog / bird，只看、只指，不要求说",
+      "outputLevel": "zero",
+      "outputHint": "零输出：孩子只需看图、听音、指认，不要求开口",
+      "materials": "动物玩偶或图卡（cat / dog / bird）3 张、Hello song 音频",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "热身歌",
+          "say": "Hello! Let's sing!",
+          "do": "唱 Hello song，拿动物玩偶跟孩子打招呼",
+          "tip": "目的只是切换语言频道，不要求跟唱"
+        },
+        {
+          "time": "8′",
+          "name": "新知呈现",
+          "say": "Look! A cat. It's a cat.",
+          "do": "出示猫的玩偶/图卡说整句 2 遍；再换 dog、bird 各一遍",
+          "tip": "全英文 + 夸张动作，不翻译；孩子只看不要求说"
+        },
+        {
+          "time": "6′",
+          "name": "快闪操练",
+          "say": "Show me the cat. / It's a dog!",
+          "do": "3 张卡快闪，家长说整句孩子指图，指对就击掌",
+          "tip": "节奏快、每张停 1 秒；指错不纠正，再说一遍正确版本"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: It's a cat.",
+          "do": "把今天一句话贴上墙，睡前再念一遍给孩子听",
+          "tip": "只念不问，不要求复述"
+        }
+      ],
+      "vocab": [
+        { "word": "cat", "zh": "猫", "example": "It's a cat." },
+        { "word": "dog", "zh": "狗", "example": "It's a dog." },
+        { "word": "bird", "zh": "鸟", "example": "It's a bird." }
+      ],
+      "sentences": [
+        { "en": "It's a cat.", "zh": "它是一只猫。" },
+        { "en": "It's a dog.", "zh": "它是一只狗。" },
+        { "en": "It's a bird.", "zh": "它是一只鸟。" }
+      ],
+      "activity": {
+        "name": "动物图卡快闪",
+        "how": "家长说 It's a dog.，孩子指对应的图卡；每张停 1 秒，越闪越快",
+        "tip": "只指不纠，指错就再说一遍正确版本"
+      },
+      "parentTip": "不重新教 cat / dog —— 孩子已经会了。今天的重点是把已知名词装进 It's a ... 的整句框架里。孩子说「Cat!」就接成「Yes, it's a cat.」，不要求重说。"
+    },
+    {
+      "id": "2027-01-w1-l2",
+      "no": 2,
+      "type": "listen",
+      "typeIcon": "👂",
+      "typeName": "听力屋",
+      "title": "听指令找动物",
+      "enTitle": "Listen & Point",
+      "minutes": 20,
+      "goal": "听懂 Show me the... / Point to the...，指对动物",
+      "outputLevel": "zero",
+      "outputHint": "零输出：今天只听、只指、只找，输出期待为零",
+      "materials": "动物图卡 3 张（一式两份）、圆点贴纸、Old MacDonald 音频",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "儿歌热身",
+          "say": "Old MacDonald had a farm!",
+          "do": "唱 Old MacDonald，唱到动物就指图卡，复现昨天的词",
+          "tip": "复现旧词，不要求唱"
+        },
+        {
+          "time": "8′",
+          "name": "听力指认",
+          "say": "Show me the dog. / Point to the bird.",
+          "do": "摆 3 张卡，家长说指令孩子指；指对击掌，指错笑着重说",
+          "tip": "今天输出期待为零，只观察听懂"
+        },
+        {
+          "time": "6′",
+          "name": "配对游戏",
+          "say": "Find the same one!",
+          "do": "动物图卡配对：一式两份扣在桌上，翻两张找一样的，翻对说 It's a dog.",
+          "tip": "这是本周课后练习，练「听懂」"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: Show me the dog.",
+          "do": "今天一句话贴上墙，睡前念一遍",
+          "tip": "不提问、不考核"
+        }
+      ],
+      "vocab": [
+        { "word": "cat", "zh": "猫", "example": "Show me the cat." },
+        { "word": "dog", "zh": "狗", "example": "Point to the dog." },
+        { "word": "bird", "zh": "鸟", "example": "Show me the bird." }
+      ],
+      "sentences": [
+        { "en": "Show me the dog.", "zh": "把狗指给我看。" },
+        { "en": "Point to the bird.", "zh": "指一指小鸟。" }
+      ],
+      "activity": {
+        "name": "动物图卡配对 Match the Animals",
+        "how": "图卡一式两份扣在桌上，翻两张找一样的；翻对一张家长说一句 It's a dog.",
+        "tip": "只练听辨，不要求孩子说"
+      },
+      "parentTip": "周二固定「只听不说」，给沉默期留空间。孩子愿意指、愿意找，就说明输入在起作用，不要用「你说一遍」去验证。"
+    },
+    {
+      "id": "2027-01-w1-l3",
+      "no": 3,
+      "type": "story",
+      "typeIcon": "📖",
+      "typeName": "故事会",
+      "title": "Brown Bear 绘本共读",
+      "enTitle": "Brown Bear Story Time",
+      "minutes": 20,
+      "goal": "在绘本情境里听动物词和颜色，愿意跟读即可",
+      "outputLevel": "low",
+      "outputHint": "低输出：可跟读、可指图，不要求独立说",
+      "materials": "绘本《Brown Bear, Brown Bear, What Do You See?》、Old MacDonald 音频",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "儿歌热身",
+          "say": "Old MacDonald! E-I-E-I-O!",
+          "do": "唱 Old MacDonald 学动物叫声，边唱边做动作",
+          "tip": "唤醒耳朵，切换语言频道"
+        },
+        {
+          "time": "8′",
+          "name": "绘本共读",
+          "say": "Brown Bear, what do you see? I see a ... looking at me.",
+          "do": "读到动物词停一拍，让孩子指图猜；不逐句翻译",
+          "tip": "用动作、表情、指图让孩子猜意思 —— 可理解输入"
+        },
+        {
+          "time": "6′",
+          "name": "颜色叠加",
+          "say": "It's a brown dog. / It's a white cat.",
+          "do": "复现颜色词，把颜色和动物连起来说；孩子跟读即可",
+          "tip": "颜色是复现旧词，重点听懂「动物 + 颜色」一起出现"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: It's a brown dog.",
+          "do": "贴上墙，睡前念一遍",
+          "tip": "不问「这个用英语怎么说」"
+        }
+      ],
+      "vocab": [
+        { "word": "brown", "zh": "棕色", "example": "It's a brown dog." },
+        { "word": "white", "zh": "白色", "example": "It's a white cat." },
+        { "word": "bear", "zh": "熊", "example": "Brown Bear, Brown Bear!" }
+      ],
+      "sentences": [
+        { "en": "It's a brown dog.", "zh": "它是一只棕色的狗。" },
+        { "en": "It's a white cat.", "zh": "它是一只白色的猫。" },
+        { "en": "What do you see?", "zh": "你看见了什么？" }
+      ],
+      "activity": {
+        "name": "预测式共读",
+        "how": "每页翻之前停一拍，让孩子猜下一页是什么动物；读到动物词就指图",
+        "tip": "孩子会期待下一页，注意力最集中"
+      },
+      "parentTip": "绘本不必逐句翻译。读到动物词停一拍让孩子指图，这就是「预测式共读」——孩子会期待下一页，注意力最集中。"
+    },
+    {
+      "id": "2027-01-w1-l4",
+      "no": 4,
+      "type": "speak",
+      "typeIcon": "🎤",
+      "typeName": "输出台",
+      "title": "手偶问答 + 小测验",
+      "enTitle": "Puppet Talk & Quiz",
+      "minutes": 20,
+      "goal": "用手偶降低开口压力，愿意说 It's a cat；完成 5 题小测验",
+      "outputLevel": "high",
+      "outputHint": "输出展示：孩子说单词也算达标，家长接成完整句",
+      "materials": "袜子手偶 1 只、动物与颜色图卡 5 张（cat / dog / bird / brown / white）",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "词汇快闪",
+          "say": "Cat! Dog! Bird!",
+          "do": "本周 5 个词快闪一遍，只闪不考",
+          "tip": "召回，不是测试"
+        },
+        {
+          "time": "7′",
+          "name": "手偶对话",
+          "say": "What is it? — Cat!",
+          "do": "手偶问 What is it?，孩子答「Cat!」就接「Yes! It's a cat.」；再交换，孩子拿卡问家长",
+          "tip": "孩子只说一个词也照单全收，不要求重说"
+        },
+        {
+          "time": "8′",
+          "name": "小测验",
+          "say": "看中文，选英文",
+          "do": "5 题小测验，看中文选对应的英文单词",
+          "tip": "不计分、不排名；答错只重做，不说「你错了」"
+        },
+        {
+          "time": "2′",
+          "name": "收尾",
+          "say": "Well done! Here's your star!",
+          "do": "贴星，录 30 秒音频留作第 1 个月纪念",
+          "tip": "只夸不纠"
+        }
+      ],
+      "vocab": [
+        { "word": "cat", "zh": "猫", "example": "It's a cat." },
+        { "word": "dog", "zh": "狗", "example": "It's a dog." },
+        { "word": "bird", "zh": "鸟", "example": "It's a bird." },
+        { "word": "brown", "zh": "棕色", "example": "It's a brown dog." },
+        { "word": "white", "zh": "白色", "example": "It's a white cat." }
+      ],
+      "sentences": [
+        { "en": "What is it? — It's a cat.", "zh": "这是什么？——它是一只猫。" },
+        { "en": "Yes! It's a brown dog.", "zh": "对！它是一只棕色的狗。" }
+      ],
+      "activity": {
+        "name": "手偶问与答",
+        "how": "手偶问 What is it?，孩子拿图卡回答；答对换孩子当提问的一方",
+        "tip": "第三方（手偶）提问，比家长直接问压力小"
+      },
+      "quiz": [
+        { "q": "猫", "answer": "cat", "options": ["cat", "dog", "bird", "bag"] },
+        { "q": "狗", "answer": "dog", "options": ["dog", "cat", "bird", "box"] },
+        { "q": "鸟", "answer": "bird", "options": ["bird", "dog", "cat", "bed"] },
+        { "q": "棕色", "answer": "brown", "options": ["brown", "white", "red", "pink"] },
+        { "q": "白色", "answer": "white", "options": ["white", "brown", "black", "green"] }
+      ],
+      "parentTip": "孩子说单词就接成短句：「Cat!」→「Yes, it's a cat.」。纠错会让孩子紧张，重复正确版本就够了。"
+    }
+  ]
+}
