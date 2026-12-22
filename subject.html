@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>学科课程 · 小小学习营</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a><span class="sep">/</span><span id="crumb-name">学科</span></div>
+    <div class="page-head">
+      <h1 id="subject-title">加载中…</h1>
+      <p id="subject-desc"></p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <span id="search-icon"></span>
+        <input id="search" type="search" placeholder="搜索课程标题、单词或主题…" autocomplete="off">
+      </div>
+      <span class="tag" id="result-count"></span>
+    </div>
+    <div class="chips" id="category-chips"></div>
+    <div class="grid-2" id="lesson-grid"></div>
+  </main>
+  <div id="footer"></div>
+
+  <script src="config/site.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/subject.js"></script>
+</body>
+</html>

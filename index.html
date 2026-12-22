@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小小学习营 · 儿子的教学资料库</title>
+  <meta name="description" content="按学科整理的儿童教学资料库，含英语自然拼读、词汇、口语、儿歌与绘本。">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="header"></div>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>每天一点点，<br><span>轻松学起来</span></h1>
+          <p id="hero-desc"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="subject.html?subject=english">开始英语学习</a>
+            <a class="btn btn-ghost" href="#guide">家长使用指南</a>
+          </div>
+        </div>
+        <div class="stats-card">
+          <div class="stats-row"><span class="stats-label">已开设学科</span><span class="stats-value" id="stat-subjects">0<small>门</small></span></div>
+          <div class="stats-row"><span class="stats-label">可用课程</span><span class="stats-value" id="stat-lessons">0<small>节</small></span></div>
+          <div class="stats-row"><span class="stats-label">已完成学习</span><span class="stats-value" id="stat-done">0<small>节</small></span></div>
+          <div class="progress-track"><div class="progress-fill" id="stat-bar" style="width:0%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>学科模块</h2><p>以教学资料为主体，按学科逐步扩充</p></div>
+        </div>
+        <div class="grid-3" id="subject-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>推荐从这里开始</h2><p>适合零基础的入门课程</p></div>
+          <a class="section-link" href="subject.html?subject=english">查看全部英语课程 →</a>
+        </div>
+        <div class="grid-2" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="guide">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>家长使用指南</h2><p>每天 10–15 分钟，重在坚持与鼓励</p></div>
+        </div>
+        <div class="guide-grid">
+          <div class="guide-card">
+            <div class="guide-num">1</div>
+            <h3>点读跟读</h3>
+            <p>点击单词卡右上角的小喇叭或句子旁的朗读按钮，即可听标准英文发音，让孩子跟读模仿。</p>
+          </div>
+          <div class="guide-card">
+            <div class="guide-num">2</div>
+            <h3>翻转记忆</h3>
+            <p>点击单词卡可切换中英文，先回忆再看答案；每节课末尾还有自动生成的小测验巩固效果。</p>
+          </div>
+          <div class="guide-card">
+            <div class="guide-num">3</div>
+            <h3>记录进度</h3>
+            <p>学完一节点击「标记学完」，进度保存在当前浏览器中；新增课程只需编辑对应的学科数据文件。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="footer"></div>
+
+  <script src="config/site.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
