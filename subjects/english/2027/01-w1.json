@@ -202,7 +202,7 @@
         {
           "time": "8′",
           "name": "绘本共读",
-          "say": "It's a brown bear. / It's a white cat.",
+          "say": "Brown bear, brown bear, what do you see? — I see a white cat looking at me.",
           "do": "在下方绘本里逐页翻读：点大图听整句、点小喇叭听单词；读到动物词停一拍让孩子指图猜",
           "tip": "用自制绘本做预测式共读，不逐句翻译 —— 可理解输入",
           "book": true
@@ -412,41 +412,47 @@
     }
   ],
   "book": {
-    "title": "My Animal Book",
-    "zh": "我的动物绘本（自制）",
+    "title": "What Do You See?",
+    "zh": "你看见了什么 · 自制问答绘本（句式参考经典绘本，插画与内容自制）",
     "cover": "scene_l1.jpg",
-    "intro": "点图片听整句，点小喇叭听单词，一页一页慢慢读",
+    "intro": "点大图听整页，点小喇叭听单词；每一页都藏着下一页的动物，一起猜一猜",
     "pages": [
       {
         "img": "bear.jpg",
         "word": "bear",
-        "en": "It's a brown bear.",
-        "zh": "它是一只棕色的熊。"
+        "ask": "Brown bear, brown bear, what do you see?",
+        "en": "I see a white cat looking at me.",
+        "zh": "棕熊，棕熊，你看见了什么？我看见一只白猫在看我。"
       },
       {
         "img": "cat_white.jpg",
         "word": "white",
-        "en": "It's a white cat.",
-        "zh": "它是一只白色的猫。"
+        "ask": "White cat, white cat, what do you see?",
+        "en": "I see a brown dog looking at me.",
+        "zh": "白猫，白猫，你看见了什么？我看见一只棕狗在看我。"
       },
       {
         "img": "dog.jpg",
         "word": "dog",
-        "en": "It's a brown dog.",
-        "zh": "它是一只棕色的狗。"
+        "ask": "Brown dog, brown dog, what do you see?",
+        "en": "I see a blue bird looking at me.",
+        "zh": "棕狗，棕狗，你看见了什么？我看见一只蓝鸟在看我。"
       },
       {
         "img": "bird.jpg",
         "word": "bird",
-        "en": "It's a blue bird.",
-        "zh": "它是一只蓝色的鸟。"
+        "ask": "Blue bird, blue bird, what do you see?",
+        "en": "I see an orange cat looking at me.",
+        "zh": "蓝鸟，蓝鸟，你看见了什么？我看见一只橘猫在看我。"
       },
       {
         "img": "cat.jpg",
         "word": "cat",
-        "en": "It's an orange cat.",
-        "zh": "它是一只橘色的猫。"
+        "ask": "Orange cat, orange cat, what do you see?",
+        "en": "I see a brown bear looking at me!",
+        "zh": "橘猫，橘猫，你看见了什么？我看见一只棕熊在看我！"
       }
-    ]
+    ],
+    "note": "本绘本为原创自制：句式参考《Brown Bear, Brown Bear, What Do You See?》的问答韵律，插画与动物组合为本站自制，未复制原书文字与插画。建议家长另备正版纸质绘本共读。"
   }
 }

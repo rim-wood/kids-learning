@@ -52,15 +52,17 @@
         return;
       }
       var p = pages[i];
+      var full = (p.ask ? p.ask + ' ' : '') + p.en;
       box.innerHTML =
         '<div class="book-page">' +
         '  <div class="book-page-num">' + (i + 1) + ' / ' + pages.length + '</div>' +
-        '  <button class="book-pic" data-speak="' + esc(p.en) + '" aria-label="朗读这一页">' +
+        '  <button class="book-pic" data-speak="' + esc(full) + '" aria-label="朗读这一页">' +
         '    <img src="assets/images/' + esc(p.img) + '" alt="">' +
         '  </button>' +
         '  <div class="book-sentence">' +
-        '    <button class="book-speak" data-speak="' + esc(p.en) + '">🔊 读整句</button>' +
+        '    <button class="book-speak" data-speak="' + esc(full) + '">🔊 读整页</button>' +
         '    <button class="book-word" data-speak="' + esc(p.word) + '">' + esc(p.word) + ' 🔊</button>' +
+        (p.ask ? '    <div class="book-ask">' + esc(p.ask) + '</div>' : '') +
         '    <div class="book-en">' + esc(p.en) + '</div>' +
         '    <div class="book-zh">' + esc(p.zh) + '</div>' +
         '  </div>' +
@@ -97,6 +99,7 @@
       '<h1>' + esc(book.title) + '</h1>' +
       '<div class="book-cover-zh">' + esc(book.zh) + '</div>' +
       '<p>' + esc(book.intro || '') + '</p>' +
+      (book.note ? '<div class="book-note">' + esc(book.note) + '</div>' : '') +
       '</div>';
   }
 })();

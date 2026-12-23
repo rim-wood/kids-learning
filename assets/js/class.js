@@ -39,7 +39,9 @@
       '<button class="inline-book-btn" data-book-prev>← 上一页</button>' +
       '<span class="inline-book-count"></span>' +
       '<button class="inline-book-btn" data-book-next>下一页 →</button>' +
-      '</div></div>';
+      '</div>' +
+      (book.note ? '<div class="book-note">' + esc(book.note) + '</div>' : '') +
+      '</div>';
   }
 
   function stepMarkup(step, i, book) {
@@ -215,11 +217,13 @@
       function paint() {
         if (!pages.length) return;
         var p = pages[page];
+        var full = (p.ask ? p.ask + ' ' : '') + p.en;
         stage.innerHTML =
-          '<button class="inline-book-pic" data-speak="' + esc(p.en) + '" aria-label="朗读这一页">' +
+          '<button class="inline-book-pic" data-speak="' + esc(full) + '" aria-label="朗读这一页">' +
           '<img src="assets/images/' + esc(p.img) + '" alt=""></button>' +
           '<div class="inline-book-text">' +
           '<button class="inline-book-word" data-speak="' + esc(p.word) + '">' + esc(p.word) + ' 🔊</button>' +
+          (p.ask ? '<div class="inline-book-ask">' + esc(p.ask) + '</div>' : '') +
           '<div class="inline-book-en">' + esc(p.en) + '</div>' +
           '<div class="inline-book-zh">' + esc(p.zh) + '</div></div>';
         count.textContent = (page + 1) + ' / ' + pages.length;
