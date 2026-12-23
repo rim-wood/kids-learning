@@ -409,5 +409,43 @@
       "parentTip": "孩子说单词就接成短句：「Cat!」→「Yes, it's a cat.」。纠错会让孩子紧张，重复正确版本就够了。",
       "scene": "scene_l4.jpg"
     }
-  ]
+  ],
+  "book": {
+    "title": "My Animal Book",
+    "zh": "我的动物绘本（自制）",
+    "cover": "scene_l1.jpg",
+    "intro": "点图片听整句，点小喇叭听单词，一页一页慢慢读",
+    "pages": [
+      {
+        "img": "bear.jpg",
+        "word": "bear",
+        "en": "It's a brown bear.",
+        "zh": "它是一只棕色的熊。"
+      },
+      {
+        "img": "cat_white.jpg",
+        "word": "white",
+        "en": "It's a white cat.",
+        "zh": "它是一只白色的猫。"
+      },
+      {
+        "img": "dog.jpg",
+        "word": "dog",
+        "en": "It's a brown dog.",
+        "zh": "它是一只棕色的狗。"
+      },
+      {
+        "img": "bird.jpg",
+        "word": "bird",
+        "en": "It's a blue bird.",
+        "zh": "它是一只蓝色的鸟。"
+      },
+      {
+        "img": "cat.jpg",
+        "word": "cat",
+        "en": "It's an orange cat.",
+        "zh": "它是一只橘色的猫。"
+      }
+    ]
+  }
 }

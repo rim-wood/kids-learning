@@ -1081,6 +1081,57 @@ body {
   .kid-game-opt img, .kid-game-opt span { width: 72px; height: 72px; font-size: 46px; }
 }
 
+/* ================= 自制绘本共读 ================= */
+.class-book-entry {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  background: linear-gradient(135deg, #fff3e0, #fff); border: 2px solid #f5c98a;
+  border-radius: 16px; padding: 10px 16px; margin-bottom: 18px; font-size: 14px; font-weight: 700; color: #a56b1f;
+}
+.book-top-title { font-size: 15px; font-weight: 700; color: var(--ink); }
+
+.book-cover {
+  background: #fff; border: 3px solid #f6d8c2; border-radius: 28px; padding: 28px 24px;
+  text-align: center; box-shadow: 0 12px 34px rgba(242, 114, 76, .14); animation: fun-pop .5s ease both;
+}
+.book-cover-img img { width: 100%; max-width: 260px; border-radius: 20px; }
+.book-cover h1 { margin: 14px 0 2px; font-size: 30px; }
+.book-cover-zh { color: var(--primary); font-weight: 700; }
+.book-cover p { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+
+.book-page {
+  background: #fff; border: 3px solid #f0e2d0; border-bottom-width: 7px; border-radius: 28px;
+  padding: 18px 22px 24px; animation: fun-pop .4s ease both;
+}
+.book-page-num { text-align: center; color: var(--muted); font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+.book-pic {
+  display: block; width: 100%; max-width: 320px; margin: 0 auto; padding: 0;
+  border: 0; background: transparent; cursor: pointer;
+}
+.book-pic img { width: 100%; border-radius: 20px; transition: transform .2s; }
+.book-pic:hover img { transform: scale(1.03); }
+.book-pic.speaking img { animation: fun-pulse .5s ease; }
+.book-sentence { text-align: center; margin-top: 14px; }
+.book-speak, .book-word {
+  display: inline-block; padding: 8px 16px; border-radius: 99px; cursor: pointer;
+  font-size: 13px; font-weight: 700; border: 2px solid var(--line); background: #fff; margin: 0 4px;
+}
+.book-speak { background: var(--primary); color: #fff; border-color: var(--primary-dark); }
+.book-word { color: var(--teal); }
+.book-speak.speaking, .book-word.speaking { animation: fun-pulse .5s ease; }
+.book-en { font-family: Georgia, serif; font-size: 24px; font-weight: 700; margin-top: 12px; }
+.book-zh { color: var(--muted); font-size: 15px; margin-top: 4px; }
+
+.book-nav { display: flex; justify-content: center; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
+.book-btn {
+  padding: 14px 28px; border-radius: 18px; border: 3px solid var(--primary-dark); border-bottom-width: 6px;
+  background: var(--primary); color: #fff; font-size: 17px; font-weight: 800; cursor: pointer; text-decoration: none;
+}
+.book-btn.ghost { background: #fff; color: var(--ink); border-color: var(--line); }
+.book-end { text-align: center; background: #fff; border: 3px solid #f5c98a; border-radius: 28px; padding: 36px 24px; }
+.book-end-emoji { font-size: 64px; }
+.book-end h2 { margin: 8px 0; font-size: 26px; }
+.book-end p { color: var(--muted); }
+
 .class-materials, .class-parent-tip {
   border-radius: 18px; padding: 14px 18px; margin-bottom: 16px; font-size: 14px;
 }

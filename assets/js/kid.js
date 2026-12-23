@@ -60,6 +60,12 @@
     }).join('');
 
     var song = lesson.song && window.Songs ? window.Songs.render(lesson.song) : '';
+    var storyClass = classes.filter(function (c) { return c.type === 'story'; })[0] || classes[0];
+    var bookBtn = week.book
+      ? '<section class="kid-block"><h2>📖 一起读绘本</h2>' +
+        '<a class="kid-next" href="book.html?week=' + encodeURIComponent(weekId) +
+        '&class=' + encodeURIComponent(storyClass.id) + '">打开《' + esc(week.book.title) + '》 →</a></section>'
+      : '';
     var next = classes[idx + 1];
     var nextBtn = next
       ? '<a class="kid-next" href="kid.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(next.id) + '">' +
@@ -82,6 +88,7 @@
       '<div class="kid-game" id="kid-game"></div></section>' +
 
       (song ? '<section class="kid-block"><h2>🎵 唱儿歌</h2>' + song + '</section>' : '') +
+      bookBtn +
 
       '<div class="kid-finish">' + nextBtn + '</div>';
 
