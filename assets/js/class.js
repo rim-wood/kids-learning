@@ -137,7 +137,7 @@
         '<p>' + esc(lesson.activity.how) + '</p><div class="class-step-tip">💡 ' + esc(lesson.activity.tip) + '</div></div></section>' : '') +
 
       (songBox ? '<section class="class-section"><div class="class-section-head"><h2>🎵 本周儿歌</h2>' +
-        '<span class="class-section-sub">点下方国内平台直达原版，附官方歌词</span></div>' + songBox + '</section>' : '') +
+        '<span class="class-section-sub">附官方歌词与听原版搜索建议</span></div>' + songBox + '</section>' : '') +
 
       (lesson.quiz && lesson.quiz.length ? '<section class="class-section"><div class="class-section-head"><h2>📝 5 题小测验</h2>' +
         '<span class="class-section-sub">看中文选英文，不计分，答错只重做</span></div>' +
