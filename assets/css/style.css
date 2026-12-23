@@ -1103,6 +1103,27 @@ body {
 .inline-book-en { font-family: Georgia, serif; font-size: 18px; font-weight: 700; margin-top: 4px; }
 .inline-book-zh { color: var(--muted); font-size: 13px; }
 .book-note { font-size: 11.5px; color: var(--muted); background: #faf6f0; border-radius: 10px; padding: 8px 12px; margin-top: 12px; line-height: 1.6; }
+
+/* 免费正版绘本资源推荐区 */
+.res-box {
+  margin-top: 16px; background: linear-gradient(180deg, #f4f9ff, #fff);
+  border: 2px solid #d3e7ff; border-radius: 18px; padding: 14px 16px;
+}
+.res-box-head { font-size: 15px; font-weight: 800; color: #2b6fb8; margin-bottom: 10px; }
+.res-list { display: grid; gap: 10px; }
+.res-item { display: flex; gap: 12px; align-items: flex-start; background: #fff; border: 1px solid #e3eefc; border-radius: 14px; padding: 10px 12px; }
+.res-icon { font-size: 26px; line-height: 1.2; flex: none; }
+.res-body { flex: 1; min-width: 0; }
+.res-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.res-head strong { font-size: 14px; }
+.res-link {
+  display: inline-block; padding: 5px 12px; border-radius: 99px; font-size: 12px; font-weight: 700;
+  background: #3898ef; color: #fff; text-decoration: none; white-space: nowrap;
+}
+.res-link:hover { background: #2482dc; }
+.res-desc { font-size: 12.5px; color: var(--ink); margin-top: 4px; line-height: 1.55; }
+.res-note { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+.res-foot { font-size: 11px; color: var(--muted); margin-top: 10px; line-height: 1.5; }
 .inline-book-nav {
   display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 12px;
 }
