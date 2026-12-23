@@ -184,13 +184,13 @@
       "type": "story",
       "typeIcon": "📖",
       "typeName": "故事会",
-      "title": "Brown Bear 绘本共读",
-      "enTitle": "Brown Bear Story Time",
+      "title": "动物绘本共读",
+      "enTitle": "My Animal Book",
       "minutes": 20,
       "goal": "在绘本情境里听动物词和颜色，愿意跟读即可",
       "outputLevel": "low",
       "outputHint": "低输出：可跟读、可指图，不要求独立说",
-      "materials": "绘本《Brown Bear, Brown Bear, What Do You See?》、Old MacDonald 音频",
+      "materials": "自制动物绘本（下方直接翻页共读）、Old MacDonald 音频",
       "steps": [
         {
           "time": "3′",
@@ -202,9 +202,10 @@
         {
           "time": "8′",
           "name": "绘本共读",
-          "say": "Brown Bear, what do you see? I see a ... looking at me.",
-          "do": "读到动物词停一拍，让孩子指图猜；不逐句翻译",
-          "tip": "用动作、表情、指图让孩子猜意思 —— 可理解输入"
+          "say": "It's a brown bear. / It's a white cat.",
+          "do": "在下方绘本里逐页翻读：点大图听整句、点小喇叭听单词；读到动物词停一拍让孩子指图猜",
+          "tip": "用自制绘本做预测式共读，不逐句翻译 —— 可理解输入",
+          "book": true
         },
         {
           "time": "6′",

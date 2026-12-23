@@ -31,7 +31,18 @@
     document.getElementById('class-content').innerHTML = '<div class="empty">' + esc(err.message) + '</div>';
   });
 
-  function stepMarkup(step, i) {
+  function inlineBookMarkup(book) {
+    var pages = book.pages || [];
+    return '<div class="inline-book" data-pages="' + esc(JSON.stringify(pages)) + '">' +
+      '<div class="inline-book-stage"></div>' +
+      '<div class="inline-book-nav">' +
+      '<button class="inline-book-btn" data-book-prev>← 上一页</button>' +
+      '<span class="inline-book-count"></span>' +
+      '<button class="inline-book-btn" data-book-next>下一页 →</button>' +
+      '</div></div>';
+  }
+
+  function stepMarkup(step, i, book) {
     return '<div class="class-step">' +
       '<div class="class-step-time">' + esc(step.time) + '</div>' +
       '<div class="class-step-body">' +
@@ -40,6 +51,7 @@
         (U.icons ? U.icons.speaker : '🔊') + '</button><span>' + esc(step.say) + '</span></div>' : '') +
       (step.do ? '<div class="class-step-do"><span class="class-step-label">怎么做</span>' + esc(step.do) + '</div>' : '') +
       (step.tip ? '<div class="class-step-tip">💡 ' + esc(step.tip) + '</div>' : '') +
+      (step.book && book ? inlineBookMarkup(book) : '') +
       '</div></div>';
   }
 
@@ -129,7 +141,7 @@
 
       '<section class="class-section"><div class="class-section-head"><h2>⏱️ 20 分钟怎么上</h2>' +
       '<span class="class-section-sub">顺序固定，每一步都可以缩短</span></div>' +
-      '<div class="class-steps">' + (lesson.steps || []).map(stepMarkup).join('') + '</div></section>' +
+      '<div class="class-steps">' + (lesson.steps || []).map(function (s, si) { return stepMarkup(s, si, week.book); }).join('') + '</div></section>' +
 
       '<section class="class-section"><div class="class-section-head"><h2>🃏 本课词卡</h2>' +
       '<span class="class-section-sub">点大图听发音，点例句听整句</span></div>' +
@@ -192,6 +204,33 @@
           setTimeout(function () { opt.classList.remove('wrong'); }, 600);
         }
       }
+    });
+
+    box.querySelectorAll('.inline-book').forEach(function (el) {
+      var pages = [];
+      try { pages = JSON.parse(el.getAttribute('data-pages')) || []; } catch (e) {}
+      var page = 0;
+      var stage = el.querySelector('.inline-book-stage');
+      var count = el.querySelector('.inline-book-count');
+      function paint() {
+        if (!pages.length) return;
+        var p = pages[page];
+        stage.innerHTML =
+          '<button class="inline-book-pic" data-speak="' + esc(p.en) + '" aria-label="朗读这一页">' +
+          '<img src="assets/images/' + esc(p.img) + '" alt=""></button>' +
+          '<div class="inline-book-text">' +
+          '<button class="inline-book-word" data-speak="' + esc(p.word) + '">' + esc(p.word) + ' 🔊</button>' +
+          '<div class="inline-book-en">' + esc(p.en) + '</div>' +
+          '<div class="inline-book-zh">' + esc(p.zh) + '</div></div>';
+        count.textContent = (page + 1) + ' / ' + pages.length;
+      }
+      el.querySelector('[data-book-prev]').addEventListener('click', function () {
+        if (page > 0) { page--; if (F) F.play('flip'); paint(); }
+      });
+      el.querySelector('[data-book-next]').addEventListener('click', function () {
+        if (page < pages.length - 1) { page++; if (F) F.play('flip'); paint(); }
+      });
+      paint();
     });
 
     var doneBtn = document.getElementById('btn-class-done');

@@ -1082,6 +1082,35 @@ body {
 }
 
 /* ================= 自制绘本共读 ================= */
+/* 步骤内嵌绘本 */
+.inline-book {
+  margin-top: 14px; background: linear-gradient(180deg, #fffdf9, #fff6ea);
+  border: 2px solid #f0dcc2; border-radius: 18px; padding: 14px; overflow: hidden;
+}
+.inline-book-stage { text-align: center; min-height: 190px; }
+.inline-book-pic {
+  display: block; width: 100%; max-width: 220px; margin: 0 auto; padding: 0;
+  border: 0; background: transparent; cursor: pointer;
+}
+.inline-book-pic img { width: 100%; border-radius: 14px; transition: transform .2s; }
+.inline-book-pic:hover img { transform: scale(1.04); }
+.inline-book-text { margin-top: 8px; }
+.inline-book-word {
+  display: inline-block; font-size: 12px; font-weight: 700; color: var(--teal);
+  background: #fff; border: 1px solid var(--line); border-radius: 99px; padding: 2px 12px; cursor: pointer;
+}
+.inline-book-en { font-family: Georgia, serif; font-size: 18px; font-weight: 700; margin-top: 6px; }
+.inline-book-zh { color: var(--muted); font-size: 13px; }
+.inline-book-nav {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 12px;
+}
+.inline-book-btn {
+  padding: 7px 14px; border-radius: 12px; border: 2px solid #f0dcc2; background: #fff;
+  font-size: 13px; font-weight: 700; color: var(--ink); cursor: pointer;
+}
+.inline-book-btn:hover { background: #fff2e6; }
+.inline-book-count { font-size: 12px; color: var(--muted); font-weight: 700; }
+
 .class-book-entry {
   display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
   background: linear-gradient(135deg, #fff3e0, #fff); border: 2px solid #f5c98a;
