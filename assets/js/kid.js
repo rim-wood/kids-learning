@@ -215,71 +215,77 @@
       }
     }
 
-    /* 游戏 2：拼图（上层完整动物图，下层单词槽；从多个单词纸片中挑出正确的向上拖入，拼合为一张整体卡） */
+    /* 游戏 2：撕纸拼图（所有动物图横排摆出，从底下候选单词纸片中选正确的向上拖到对应动物下方，拼合成完整的纸） */
     function gameTear() {
-      var items = shuffle(vocab).slice(0, Math.min(3, vocab.length));
+      var items = shuffle(vocab).slice(0, Math.min(4, vocab.length));
       if (!items.length) { stage.innerHTML = doneHtml('Well Done!'); return; }
-      var round = 0;
+      var words = shuffle(items);
 
-      function show() {
-        if (round >= items.length) {
-          stage.innerHTML = doneHtml('All Pieces Joined!');
-          cheer(40);
-          bindReplay(gameTear);
-          return;
-        }
-        var v = items[round];
-        var others = shuffle(vocab.filter(function (x) { return x.word !== v.word; }));
-        var candidates = shuffle([v].concat(others.slice(0, 2)));
+      stage.innerHTML =
+        '<div class="game-head"><h2>Put the torn paper back together</h2>' +
+        '<button class="game-play-mini" id="tear-hint">' + SPEAKER + ' Hint</button></div>' +
+        '<div class="pz-row" id="pz-row">' +
+        items.map(function (v) {
+          return '<div class="pz-board" data-word="' + esc(v.word) + '">' +
+            '<div class="pz-top"><div class="pz-pic">' + picHtml(v, 'pz-pic-img') + '</div></div>' +
+            '<div class="pz-slot" data-word="' + esc(v.word) + '"><span class="pz-slot-hint">Drop word</span></div>' +
+            '</div>';
+        }).join('') +
+        '</div>' +
+        '<div class="pz-tray" id="pz-tray">' +
+        words.map(function (c) {
+          return '<button class="pz-word-piece" data-word="' + esc(c.word) + '">' + esc(c.word) + '</button>';
+        }).join('') +
+        '</div>' +
+        '<div class="game-progress" id="pz-progress">0 / ' + items.length + '</div>';
+      document.getElementById('tear-hint').addEventListener('click', function () {
+        var todo = stage.querySelectorAll('.pz-board:not(.assembled)');
+        if (todo.length) say(todo[0].getAttribute('data-word'));
+      });
 
-        stage.innerHTML =
-          '<div class="game-head"><h2>Put the torn paper back together</h2>' +
-          '<button class="game-play-mini" id="tear-hint">' + SPEAKER + ' Hint</button></div>' +
-          '<div class="pz-board" id="pz-board">' +
-          '<div class="pz-top"><div class="pz-pic">' + picHtml(v, 'pz-pic-img') + '</div></div>' +
-          '<div class="pz-slot" id="pz-slot"><span class="pz-slot-hint">Drop the word here</span></div>' +
-          '</div>' +
-          '<div class="pz-tray" id="pz-tray">' +
-          candidates.map(function (c) {
-            return '<button class="pz-word-piece" data-word="' + esc(c.word) + '">' + esc(c.word) + '</button>';
-          }).join('') +
-          '</div>' +
-          '<div class="game-progress">' + (round + 1) + ' / ' + items.length + '</div>';
-        document.getElementById('tear-hint').addEventListener('click', function () { say(v.word); });
+      var placed = 0;
+      var progress = document.getElementById('pz-progress');
 
-        var board = document.getElementById('pz-board');
-        var slot = document.getElementById('pz-slot');
-
-        stage.querySelectorAll('.pz-tray .pz-word-piece').forEach(function (piece) {
-          var word = piece.getAttribute('data-word');
-          // 碰一下纸片就能听发音，帮助不认字的孩子选出正确单词
-          piece.addEventListener('pointerdown', function () { say(word); });
-          draggable(piece, function (dx, dy) {
-            var pr = piece.getBoundingClientRect();
-            var cx = pr.left + pr.width / 2, cy = pr.top + pr.height / 2;
+      stage.querySelectorAll('.pz-tray .pz-word-piece').forEach(function (piece) {
+        var word = piece.getAttribute('data-word');
+        piece.addEventListener('pointerdown', function () { say(word); });
+        draggable(piece, function (dx, dy) {
+          var pr = piece.getBoundingClientRect();
+          var cx = pr.left + pr.width / 2, cy = pr.top + pr.height / 2;
+          var hit = null;
+          stage.querySelectorAll('.pz-board:not(.assembled)').forEach(function (board) {
+            var slot = board.querySelector('.pz-slot');
             var sr = slot.getBoundingClientRect();
-            var hit = cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom;
-            if (hit && word === v.word) {
-              piece.style.transform = '';
-              // 用共享撕裂线的下半纸片替换槽位，与上半沿同一锯齿严丝合缝，形成完整的一张纸
-              slot.style.display = 'none';
-              var bottom = document.createElement('div');
-              bottom.className = 'pz-bottom';
-              bottom.innerHTML = '<div class="pz-word">' + esc(word) + '</div>';
-              board.appendChild(bottom);
-              board.classList.add('assembled');
-              say(v.word);
-              cheer(24);
-              round++;
-              setTimeout(show, 1400);
-            } else {
-              piece.style.transform = '';
-              if (hit && F) F.play('wrong');
-            }
+            if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = board;
           });
+          if (hit && hit.getAttribute('data-word') === word) {
+            piece.style.transform = '';
+            piece.classList.add('used');
+            var slot = hit.querySelector('.pz-slot');
+            slot.style.display = 'none';
+            // 共享同一条锯齿撕裂线的下半纸片，与上半严丝合缝拼成完整的一张纸
+            var bottom = document.createElement('div');
+            bottom.className = 'pz-bottom';
+            bottom.innerHTML = '<div class="pz-word">' + esc(word) + '</div>';
+            hit.appendChild(bottom);
+            hit.classList.add('assembled');
+            placed++;
+            progress.textContent = placed + ' / ' + items.length;
+            say(word);
+            cheer(16);
+            if (placed === items.length) {
+              setTimeout(function () {
+                stage.innerHTML = doneHtml('All Pieces Joined!');
+                cheer(40);
+                bindReplay(gameTear);
+              }, 1200);
+            }
+          } else {
+            piece.style.transform = '';
+            if (hit && F) F.play('wrong');
+          }
         });
-      }
-      show();
+      });
     }
 
     /* 游戏 3：翻卡记忆（图片卡 ↔ 单词卡配对） */
