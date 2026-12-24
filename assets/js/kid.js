@@ -17,7 +17,9 @@
     drag: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/></svg>',
     tear: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7l-1 3 1 3-1 3 1 3-1 3H4z"/><path d="M20 4h-7l1 3-1 3 1 3-1 3 1 3h7z"/></svg>',
     memory: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="12" height="12" rx="2"/><path d="M9 20h9a2 2 0 0 0 2-2V9"/></svg>',
-    listen: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>'
+    listen: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>',
+    pop: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 3-2"/></svg>',
+    odd: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="6" height="6" rx="1"/><rect x="9" y="7" width="6" height="6" rx="1"/><circle cx="18" cy="10" r="3"/></svg>'
   };
 
   if (F) F.init();
@@ -88,12 +90,6 @@
     var back = document.getElementById('kid-back');
     if (back) back.href = 'class.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(lesson.id);
 
-    document.getElementById('kid-dots').innerHTML = classes.map(function (c, i) {
-      var href = 'kid.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(c.id);
-      return '<a class="kid-dot' + (i === idx ? ' active' : '') + '" href="' + href + '" title="' +
-        esc(TYPE_EN[c.typeName] || c.typeName) + '">' + (i + 1) + '</a>';
-    }).join('');
-
     var vocab = lesson.vocab || [];
     var typeEn = TYPE_EN[lesson.typeName] || lesson.typeName;
     var next = classes[idx + 1];
@@ -105,7 +101,9 @@
       { key: 'drag', label: 'Match', icon: ICON.drag },
       { key: 'tear', label: 'Puzzle', icon: ICON.tear },
       { key: 'memory', label: 'Memory', icon: ICON.memory },
-      { key: 'listen', label: 'Listen', icon: ICON.listen }
+      { key: 'listen', label: 'Listen', icon: ICON.listen },
+      { key: 'pop', label: 'Pop', icon: ICON.pop },
+      { key: 'odd', label: 'Odd One', icon: ICON.odd }
     ];
     var nav = games.map(function (g, i) {
       return '<button class="game-tab' + (i === 0 ? ' active' : '') + '" data-game="' + g.key + '">' +
@@ -374,7 +372,94 @@
       renderRound();
     }
 
-    var map = { drag: gameDrag, tear: gameTear, memory: gameMemory, listen: gameListen };
+    /* 游戏 5：戳泡泡（听发音，点破对应的动物泡泡） */
+    function gamePop() {
+      var items = shuffle(vocab).slice(0, Math.min(5, vocab.length));
+      if (items.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
+      var pool = shuffle(items), round = 0;
+      function renderRound() {
+        if (round >= pool.length) {
+          stage.innerHTML = doneHtml('All Popped!');
+          cheer(40);
+          bindReplay(gamePop);
+          return;
+        }
+        var target = pool[round];
+        var popped = 0;
+        stage.innerHTML =
+          '<div class="game-head"><h2>Pop the bubble you hear</h2>' +
+          '<button class="game-play-mini" id="pop-say">' + SPEAKER + ' Listen</button></div>' +
+          '<div class="pop-field">' + items.map(function (v, i) {
+            return '<button class="pop-bubble" data-word="' + esc(v.word) + '" style="--i:' + i + '">' +
+              picHtml(v, 'pop-pic') + '</button>';
+          }).join('') + '</div>' +
+          '<div class="game-progress">' + (round + 1) + ' / ' + pool.length + '</div>';
+        document.getElementById('pop-say').addEventListener('click', function () { say(target.word, 0.78); });
+        say(target.word, 0.78);
+        stage.querySelectorAll('.pop-bubble').forEach(function (b) {
+          b.addEventListener('click', function () {
+            if (b.classList.contains('popped')) return;
+            if (b.getAttribute('data-word') === target.word) {
+              b.classList.add('popped');
+              popped++;
+              say(target.word);
+              cheer(14);
+              round++;
+              setTimeout(renderRound, 850);
+            } else {
+              if (F) F.play('wrong');
+              b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong');
+            }
+          });
+        });
+      }
+      renderRound();
+    }
+
+    /* 游戏 6：找不同（3 个里 2 个相同、1 个不同，点出不一样的） */
+    function gameOdd() {
+      var items = shuffle(vocab);
+      if (items.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
+      var round = 0, total = 3;
+      function renderRound() {
+        if (round >= total) {
+          stage.innerHTML = doneHtml('Sharp Eyes!');
+          cheer(40);
+          bindReplay(gameOdd);
+          return;
+        }
+        var pair = items[round % items.length];
+        var others = items.filter(function (x) { return x.word !== pair.word; });
+        var odd = others[Math.floor(Math.random() * others.length)];
+        var cards = shuffle([pair, pair, odd]);
+        stage.innerHTML =
+          '<div class="game-head"><h2>Find the odd one out</h2>' +
+          '<button class="game-play-mini" id="odd-hint">' + SPEAKER + ' Hint</button></div>' +
+          '<div class="odd-row">' + cards.map(function (c) {
+            return '<button class="odd-card" data-word="' + esc(c.word) + '">' + picHtml(c, 'odd-pic') + '</button>';
+          }).join('') + '</div>' +
+          '<div class="game-progress">' + (round + 1) + ' / ' + total + '</div>';
+        document.getElementById('odd-hint').addEventListener('click', function () { say(pair.word); });
+        stage.querySelectorAll('.odd-card').forEach(function (b) {
+          b.addEventListener('click', function () {
+            if (b.classList.contains('correct')) return;
+            if (b.getAttribute('data-word') === odd.word) {
+              b.classList.add('correct');
+              say(odd.word);
+              cheer(14);
+              round++;
+              setTimeout(renderRound, 900);
+            } else {
+              b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong');
+              if (F) F.play('wrong');
+            }
+          });
+        });
+      }
+      renderRound();
+    }
+
+    var map = { drag: gameDrag, tear: gameTear, memory: gameMemory, listen: gameListen, pop: gamePop, odd: gameOdd };
     bar.addEventListener('click', function (e) {
       var tab = e.target.closest('[data-game]');
       if (!tab) return;
