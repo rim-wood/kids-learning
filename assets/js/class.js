@@ -57,7 +57,6 @@
       (step.do ? '<div class="class-step-do"><span class="class-step-label">怎么做</span>' + esc(step.do) + '</div>' : '') +
       (step.tip ? '<div class="class-step-tip">' + esc(step.tip) + '</div>' : '') +
       (step.book && book ? inlineBookMarkup(book) : '') +
-      (step.book && window.Resources ? window.Resources.renderBooks() : '') +
       '</div></div>';
   }
 

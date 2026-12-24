@@ -43,10 +43,10 @@
       }
       if (i >= pages.length) {
         box.innerHTML = '<div class="book-end">' +
-          '<h2>读完啦！真棒！</h2><p>再读一遍，或者去读免费正版绘本</p>' +
+          '<h2>读完啦！真棒！</h2><p>再读一遍，或者回到课堂</p>' +
           '<div class="book-nav"><button class="book-btn" id="book-again">再读一遍</button>' +
           '<a class="book-btn ghost" href="' + back.href + '">返回课堂</a></div>' +
-          (window.Resources ? window.Resources.renderBooks() : '') + '</div>';
+          '</div>';
         if (F) { F.play('cheer'); F.confetti(36); }
         document.getElementById('book-again').addEventListener('click', function () {
           i = 0; show();
