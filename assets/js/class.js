@@ -118,12 +118,6 @@
       ? '<img class="class-hero-scene" src="assets/images/' + esc(lesson.scene) + '" alt="">'
       : (F ? F.mascot('happy') : '');
     var songBox = lesson.song && window.Songs ? window.Songs.render(lesson.song) : '';
-    var storyClass = classes.filter(function (c) { return c.type === 'story'; })[0] || classes[0];
-    var bookBtn = week.book
-      ? '<div class="class-book-entry"><span>本周自制绘本《' + esc(week.book.title) + '</span>' +
-        '<a class="btn btn-primary btn-sm" href="book.html?week=' + encodeURIComponent(weekId) +
-        '&class=' + encodeURIComponent(storyClass.id) + '">打开绘本共读 →</a></div>'
-      : '';
 
     var html =
       '<div class="class-hero">' +
@@ -139,7 +133,6 @@
       '</div></div></div>' +
 
       '<div class="class-tabs">' + tabs + '</div>' +
-      bookBtn +
 
       '<div class="class-goal-box"><div><strong>这节课的目标</strong><p>' + esc(lesson.goal) + '</p>' +
       '<div class="class-output-hint">' + esc(lesson.outputHint) + '</div></div></div>' +

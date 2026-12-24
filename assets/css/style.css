@@ -202,7 +202,6 @@ svg { display: block; flex: none; }
 .class-page { padding-bottom: 48px; }
 .class-role-switch { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; margin: 8px 0 18px; }
 .role-now { font-size: 13.5px; font-weight: 800; color: var(--ink-2); }
-.class-book-entry { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; margin-bottom: 20px; font-size: 13.5px; font-weight: 700; color: var(--ink-2); }
 .class-hero { display: flex; align-items: center; gap: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; margin: 8px 0 22px; box-shadow: var(--shadow); }
 .class-mascot .fun-mascot { width: 78px; height: 78px; }
 .class-hero-scene { width: 112px; height: 112px; object-fit: contain; border-radius: 14px; background: var(--surface-soft); }
