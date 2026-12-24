@@ -57,17 +57,20 @@
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "A red car."
+          "example": "A red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "bus",
           "zh": "公交车",
-          "example": "A bus! A red bus!"
+          "example": "A bus! A red bus!",
+          "img": "w_bus.jpg"
         },
         {
           "word": "bike",
           "zh": "自行车",
-          "example": "A bike."
+          "example": "A bike.",
+          "img": "w_bike.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "A red car."
+          "example": "A red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "bus",
           "zh": "公交车",
-          "example": "A bus! A red bus!"
+          "example": "A bus! A red bus!",
+          "img": "w_bus.jpg"
         },
         {
           "word": "bike",
           "zh": "自行车",
-          "example": "A bike."
+          "example": "A bike.",
+          "img": "w_bike.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "A red car."
+          "example": "A red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "bus",
           "zh": "公交车",
-          "example": "A bus! A red bus!"
+          "example": "A bus! A red bus!",
+          "img": "w_bus.jpg"
         },
         {
           "word": "bike",
           "zh": "自行车",
-          "example": "A bike."
+          "example": "A bike.",
+          "img": "w_bike.jpg"
         },
         {
           "word": "train",
           "zh": "火车",
-          "example": "A train."
+          "example": "A train.",
+          "img": "w_train.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "A red car."
+          "example": "A red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "bus",
           "zh": "公交车",
-          "example": "A bus! A red bus!"
+          "example": "A bus! A red bus!",
+          "img": "w_bus.jpg"
         },
         {
           "word": "bike",
           "zh": "自行车",
-          "example": "A bike."
+          "example": "A bike.",
+          "img": "w_bike.jpg"
         },
         {
           "word": "train",
           "zh": "火车",
-          "example": "A train."
+          "example": "A train.",
+          "img": "w_train.jpg"
         },
         {
           "word": "plane",
           "zh": "飞机",
-          "example": "A plane."
+          "example": "A plane.",
+          "img": "w_plane.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "car",
         "ask": "Look! What's this?",
         "en": "A red car.",
-        "zh": "看！这是什么？小汽车"
+        "zh": "看！这是什么？小汽车",
+        "img": "w_car.jpg"
       },
       {
         "word": "bus",
         "ask": "Look! What's this?",
         "en": "A bus! A red bus!",
-        "zh": "看！这是什么？公交车"
+        "zh": "看！这是什么？公交车",
+        "img": "w_bus.jpg"
       },
       {
         "word": "bike",
         "ask": "Look! What's this?",
         "en": "A bike.",
-        "zh": "看！这是什么？自行车"
+        "zh": "看！这是什么？自行车",
+        "img": "w_bike.jpg"
       },
       {
         "word": "train",
         "ask": "Look! What's this?",
         "en": "A train.",
-        "zh": "看！这是什么？火车"
+        "zh": "看！这是什么？火车",
+        "img": "w_train.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

@@ -57,17 +57,20 @@
         {
           "word": "boy",
           "zh": "男孩",
-          "example": "The boy is in the house."
+          "example": "The boy is in the house.",
+          "img": "w_boy.jpg"
         },
         {
           "word": "girl",
           "zh": "女孩",
-          "example": "The girl is in the forest."
+          "example": "The girl is in the forest.",
+          "img": "w_girl.jpg"
         },
         {
           "word": "house",
           "zh": "房子",
-          "example": "A boy. A house."
+          "example": "A boy. A house.",
+          "img": "w_house.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "boy",
           "zh": "男孩",
-          "example": "The boy is in the house."
+          "example": "The boy is in the house.",
+          "img": "w_boy.jpg"
         },
         {
           "word": "girl",
           "zh": "女孩",
-          "example": "The girl is in the forest."
+          "example": "The girl is in the forest.",
+          "img": "w_girl.jpg"
         },
         {
           "word": "house",
           "zh": "房子",
-          "example": "A boy. A house."
+          "example": "A boy. A house.",
+          "img": "w_house.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "boy",
           "zh": "男孩",
-          "example": "The boy is in the house."
+          "example": "The boy is in the house.",
+          "img": "w_boy.jpg"
         },
         {
           "word": "girl",
           "zh": "女孩",
-          "example": "The girl is in the forest."
+          "example": "The girl is in the forest.",
+          "img": "w_girl.jpg"
         },
         {
           "word": "house",
           "zh": "房子",
-          "example": "A boy. A house."
+          "example": "A boy. A house.",
+          "img": "w_house.jpg"
         },
         {
           "word": "forest",
           "zh": "森林",
-          "example": "In the forest."
+          "example": "In the forest.",
+          "img": "w_forest.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "boy",
           "zh": "男孩",
-          "example": "The boy is in the house."
+          "example": "The boy is in the house.",
+          "img": "w_boy.jpg"
         },
         {
           "word": "girl",
           "zh": "女孩",
-          "example": "The girl is in the forest."
+          "example": "The girl is in the forest.",
+          "img": "w_girl.jpg"
         },
         {
           "word": "house",
           "zh": "房子",
-          "example": "A boy. A house."
+          "example": "A boy. A house.",
+          "img": "w_house.jpg"
         },
         {
           "word": "forest",
           "zh": "森林",
-          "example": "In the forest."
+          "example": "In the forest.",
+          "img": "w_forest.jpg"
         },
         {
           "word": "lives",
           "zh": "住在",
-          "example": "Where does the boy live?"
+          "example": "Where does the boy live?",
+          "img": "w_lives.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "boy",
         "ask": "Look! What's this?",
         "en": "The boy is in the house.",
-        "zh": "看！这是什么？男孩"
+        "zh": "看！这是什么？男孩",
+        "img": "w_boy.jpg"
       },
       {
         "word": "girl",
         "ask": "Look! What's this?",
         "en": "The girl is in the forest.",
-        "zh": "看！这是什么？女孩"
+        "zh": "看！这是什么？女孩",
+        "img": "w_girl.jpg"
       },
       {
         "word": "house",
         "ask": "Look! What's this?",
         "en": "A boy. A house.",
-        "zh": "看！这是什么？房子"
+        "zh": "看！这是什么？房子",
+        "img": "w_house.jpg"
       },
       {
         "word": "forest",
         "ask": "Look! What's this?",
         "en": "In the forest.",
-        "zh": "看！这是什么？森林"
+        "zh": "看！这是什么？森林",
+        "img": "w_forest.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

@@ -57,17 +57,20 @@
         {
           "word": "in",
           "zh": "在……里面",
-          "example": "It's in the box."
+          "example": "It's in the box.",
+          "img": "w_in.jpg"
         },
         {
           "word": "on",
           "zh": "在……上面",
-          "example": "It's on the table."
+          "example": "It's on the table.",
+          "img": "w_on.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "Put the ball under the chair."
+          "example": "Put the ball under the chair.",
+          "img": "w_under.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "in",
           "zh": "在……里面",
-          "example": "It's in the box."
+          "example": "It's in the box.",
+          "img": "w_in.jpg"
         },
         {
           "word": "on",
           "zh": "在……上面",
-          "example": "It's on the table."
+          "example": "It's on the table.",
+          "img": "w_on.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "Put the ball under the chair."
+          "example": "Put the ball under the chair.",
+          "img": "w_under.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "in",
           "zh": "在……里面",
-          "example": "It's in the box."
+          "example": "It's in the box.",
+          "img": "w_in.jpg"
         },
         {
           "word": "on",
           "zh": "在……上面",
-          "example": "It's on the table."
+          "example": "It's on the table.",
+          "img": "w_on.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "Put the ball under the chair."
+          "example": "Put the ball under the chair.",
+          "img": "w_under.jpg"
         },
         {
           "word": "box",
           "zh": "盒子",
-          "example": "It's in the box."
+          "example": "It's in the box.",
+          "img": "w_box.jpg"
         }
       ],
       "sentences": [
@@ -312,27 +322,32 @@
         {
           "word": "in",
           "zh": "在……里面",
-          "example": "It's in the box."
+          "example": "It's in the box.",
+          "img": "w_in.jpg"
         },
         {
           "word": "on",
           "zh": "在……上面",
-          "example": "It's on the table."
+          "example": "It's on the table.",
+          "img": "w_on.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "Put the ball under the chair."
+          "example": "Put the ball under the chair.",
+          "img": "w_under.jpg"
         },
         {
           "word": "box",
           "zh": "盒子",
-          "example": "It's in the box."
+          "example": "It's in the box.",
+          "img": "w_box.jpg"
         },
         {
           "word": "where's",
           "zh": "……在哪里",
-          "example": "Where's the ball?"
+          "example": "Where's the ball?",
+          "img": "w_wheres.jpg"
         }
       ],
       "sentences": [
@@ -424,25 +439,29 @@
         "word": "in",
         "ask": "Look! What's this?",
         "en": "It's in the box.",
-        "zh": "看！这是什么？在……里面"
+        "zh": "看！这是什么？在……里面",
+        "img": "w_in.jpg"
       },
       {
         "word": "on",
         "ask": "Look! What's this?",
         "en": "It's on the table.",
-        "zh": "看！这是什么？在……上面"
+        "zh": "看！这是什么？在……上面",
+        "img": "w_on.jpg"
       },
       {
         "word": "under",
         "ask": "Look! What's this?",
         "en": "Put the ball under the chair.",
-        "zh": "看！这是什么？在……下面"
+        "zh": "看！这是什么？在……下面",
+        "img": "w_under.jpg"
       },
       {
         "word": "box",
         "ask": "Look! What's this?",
         "en": "It's in the box.",
-        "zh": "看！这是什么？盒子"
+        "zh": "看！这是什么？盒子",
+        "img": "w_box.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

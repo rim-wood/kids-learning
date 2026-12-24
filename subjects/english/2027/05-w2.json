@@ -57,17 +57,20 @@
         {
           "word": "happy",
           "zh": "开心",
-          "example": "I'm happy!"
+          "example": "I'm happy!",
+          "img": "w_happy.jpg"
         },
         {
           "word": "sad",
           "zh": "难过",
-          "example": "I'm sad."
+          "example": "I'm sad.",
+          "img": "w_sad.jpg"
         },
         {
           "word": "tired",
           "zh": "累",
-          "example": "I'm tired."
+          "example": "I'm tired.",
+          "img": "w_tired.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "happy",
           "zh": "开心",
-          "example": "I'm happy!"
+          "example": "I'm happy!",
+          "img": "w_happy.jpg"
         },
         {
           "word": "sad",
           "zh": "难过",
-          "example": "I'm sad."
+          "example": "I'm sad.",
+          "img": "w_sad.jpg"
         },
         {
           "word": "tired",
           "zh": "累",
-          "example": "I'm tired."
+          "example": "I'm tired.",
+          "img": "w_tired.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "happy",
           "zh": "开心",
-          "example": "I'm happy!"
+          "example": "I'm happy!",
+          "img": "w_happy.jpg"
         },
         {
           "word": "sad",
           "zh": "难过",
-          "example": "I'm sad."
+          "example": "I'm sad.",
+          "img": "w_sad.jpg"
         },
         {
           "word": "tired",
           "zh": "累",
-          "example": "I'm tired."
+          "example": "I'm tired.",
+          "img": "w_tired.jpg"
         },
         {
           "word": "angry",
           "zh": "生气",
-          "example": "I'm angry."
+          "example": "I'm angry.",
+          "img": "w_angry.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "happy",
           "zh": "开心",
-          "example": "I'm happy!"
+          "example": "I'm happy!",
+          "img": "w_happy.jpg"
         },
         {
           "word": "sad",
           "zh": "难过",
-          "example": "I'm sad."
+          "example": "I'm sad.",
+          "img": "w_sad.jpg"
         },
         {
           "word": "tired",
           "zh": "累",
-          "example": "I'm tired."
+          "example": "I'm tired.",
+          "img": "w_tired.jpg"
         },
         {
           "word": "angry",
           "zh": "生气",
-          "example": "I'm angry."
+          "example": "I'm angry.",
+          "img": "w_angry.jpg"
         },
         {
           "word": "feelings",
           "zh": "感受",
-          "example": "Happy, sad, tired, angry."
+          "example": "Happy, sad, tired, angry.",
+          "img": "w_happy.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "happy",
         "ask": "Look! What's this?",
         "en": "I'm happy!",
-        "zh": "看！这是什么？开心"
+        "zh": "看！这是什么？开心",
+        "img": "w_happy.jpg"
       },
       {
         "word": "sad",
         "ask": "Look! What's this?",
         "en": "I'm sad.",
-        "zh": "看！这是什么？难过"
+        "zh": "看！这是什么？难过",
+        "img": "w_sad.jpg"
       },
       {
         "word": "tired",
         "ask": "Look! What's this?",
         "en": "I'm tired.",
-        "zh": "看！这是什么？累"
+        "zh": "看！这是什么？累",
+        "img": "w_tired.jpg"
       },
       {
         "word": "angry",
         "ask": "Look! What's this?",
         "en": "I'm angry.",
-        "zh": "看！这是什么？生气"
+        "zh": "看！这是什么？生气",
+        "img": "w_angry.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

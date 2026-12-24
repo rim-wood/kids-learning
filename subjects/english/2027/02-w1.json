@@ -57,17 +57,20 @@
         {
           "word": "ball",
           "zh": "球",
-          "example": "A ball."
+          "example": "A ball.",
+          "img": "w_ball.jpg"
         },
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "A red car."
+          "example": "A red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "doll",
           "zh": "洋娃娃",
-          "example": "A doll."
+          "example": "A doll.",
+          "img": "w_doll.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "ball",
           "zh": "球",
-          "example": "A ball."
+          "example": "A ball.",
+          "img": "w_ball.jpg"
         },
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "A red car."
+          "example": "A red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "doll",
           "zh": "洋娃娃",
-          "example": "A doll."
+          "example": "A doll.",
+          "img": "w_doll.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "ball",
           "zh": "球",
-          "example": "A ball."
+          "example": "A ball.",
+          "img": "w_ball.jpg"
         },
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "A red car."
+          "example": "A red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "doll",
           "zh": "洋娃娃",
-          "example": "A doll."
+          "example": "A doll.",
+          "img": "w_doll.jpg"
         },
         {
           "word": "teddy",
           "zh": "泰迪熊",
-          "example": "Find the teddy."
+          "example": "Find the teddy.",
+          "img": "w_teddy.jpg"
         }
       ],
       "sentences": [
@@ -312,27 +322,32 @@
         {
           "word": "ball",
           "zh": "球",
-          "example": "A ball."
+          "example": "A ball.",
+          "img": "w_ball.jpg"
         },
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "A red car."
+          "example": "A red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "doll",
           "zh": "洋娃娃",
-          "example": "A doll."
+          "example": "A doll.",
+          "img": "w_doll.jpg"
         },
         {
           "word": "teddy",
           "zh": "泰迪熊",
-          "example": "Find the teddy."
+          "example": "Find the teddy.",
+          "img": "w_teddy.jpg"
         },
         {
           "word": "blocks",
           "zh": "积木",
-          "example": "Six blocks."
+          "example": "Six blocks.",
+          "img": "w_blocks.jpg"
         }
       ],
       "sentences": [
@@ -424,25 +439,29 @@
         "word": "ball",
         "ask": "Look! What's this?",
         "en": "A ball.",
-        "zh": "看！这是什么？球"
+        "zh": "看！这是什么？球",
+        "img": "w_ball.jpg"
       },
       {
         "word": "car",
         "ask": "Look! What's this?",
         "en": "A red car.",
-        "zh": "看！这是什么？小汽车"
+        "zh": "看！这是什么？小汽车",
+        "img": "w_car.jpg"
       },
       {
         "word": "doll",
         "ask": "Look! What's this?",
         "en": "A doll.",
-        "zh": "看！这是什么？洋娃娃"
+        "zh": "看！这是什么？洋娃娃",
+        "img": "w_doll.jpg"
       },
       {
         "word": "teddy",
         "ask": "Look! What's this?",
         "en": "Find the teddy.",
-        "zh": "看！这是什么？泰迪熊"
+        "zh": "看！这是什么？泰迪熊",
+        "img": "w_teddy.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

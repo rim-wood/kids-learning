@@ -57,17 +57,20 @@
         {
           "word": "mum",
           "zh": "妈妈",
-          "example": "This is mum."
+          "example": "This is mum.",
+          "img": "w_mum.jpg"
         },
         {
           "word": "dad",
           "zh": "爸爸",
-          "example": "This is dad."
+          "example": "This is dad.",
+          "img": "w_dad.jpg"
         },
         {
           "word": "sister",
           "zh": "姐妹",
-          "example": "This is my sister."
+          "example": "This is my sister.",
+          "img": "w_sister.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "mum",
           "zh": "妈妈",
-          "example": "This is mum."
+          "example": "This is mum.",
+          "img": "w_mum.jpg"
         },
         {
           "word": "dad",
           "zh": "爸爸",
-          "example": "This is dad."
+          "example": "This is dad.",
+          "img": "w_dad.jpg"
         },
         {
           "word": "sister",
           "zh": "姐妹",
-          "example": "This is my sister."
+          "example": "This is my sister.",
+          "img": "w_sister.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "mum",
           "zh": "妈妈",
-          "example": "This is mum."
+          "example": "This is mum.",
+          "img": "w_mum.jpg"
         },
         {
           "word": "dad",
           "zh": "爸爸",
-          "example": "This is dad."
+          "example": "This is dad.",
+          "img": "w_dad.jpg"
         },
         {
           "word": "sister",
           "zh": "姐妹",
-          "example": "This is my sister."
+          "example": "This is my sister.",
+          "img": "w_sister.jpg"
         },
         {
           "word": "brother",
           "zh": "兄弟",
-          "example": "This is my brother."
+          "example": "This is my brother.",
+          "img": "w_brother.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "mum",
           "zh": "妈妈",
-          "example": "This is mum."
+          "example": "This is mum.",
+          "img": "w_mum.jpg"
         },
         {
           "word": "dad",
           "zh": "爸爸",
-          "example": "This is dad."
+          "example": "This is dad.",
+          "img": "w_dad.jpg"
         },
         {
           "word": "sister",
           "zh": "姐妹",
-          "example": "This is my sister."
+          "example": "This is my sister.",
+          "img": "w_sister.jpg"
         },
         {
           "word": "brother",
           "zh": "兄弟",
-          "example": "This is my brother."
+          "example": "This is my brother.",
+          "img": "w_brother.jpg"
         },
         {
           "word": "baby",
           "zh": "宝宝",
-          "example": "Baby's nose!"
+          "example": "Baby's nose!",
+          "img": "w_baby.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "mum",
         "ask": "Look! What's this?",
         "en": "This is mum.",
-        "zh": "看！这是什么？妈妈"
+        "zh": "看！这是什么？妈妈",
+        "img": "w_mum.jpg"
       },
       {
         "word": "dad",
         "ask": "Look! What's this?",
         "en": "This is dad.",
-        "zh": "看！这是什么？爸爸"
+        "zh": "看！这是什么？爸爸",
+        "img": "w_dad.jpg"
       },
       {
         "word": "sister",
         "ask": "Look! What's this?",
         "en": "This is my sister.",
-        "zh": "看！这是什么？姐妹"
+        "zh": "看！这是什么？姐妹",
+        "img": "w_sister.jpg"
       },
       {
         "word": "brother",
         "ask": "Look! What's this?",
         "en": "This is my brother.",
-        "zh": "看！这是什么？兄弟"
+        "zh": "看！这是什么？兄弟",
+        "img": "w_brother.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

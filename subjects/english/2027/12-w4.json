@@ -57,17 +57,20 @@
         {
           "word": "show time",
           "zh": "表演时间",
-          "example": "Show Time!"
+          "example": "Show Time!",
+          "img": "w_show_time.jpg"
         },
         {
           "word": "story",
           "zh": "故事",
-          "example": "My story."
+          "example": "My story.",
+          "img": "w_story.jpg"
         },
         {
           "word": "star",
           "zh": "星星",
-          "example": "Here's your star!"
+          "example": "Here's your star!",
+          "img": "w_star.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "show time",
           "zh": "表演时间",
-          "example": "Show Time!"
+          "example": "Show Time!",
+          "img": "w_show_time.jpg"
         },
         {
           "word": "story",
           "zh": "故事",
-          "example": "My story."
+          "example": "My story.",
+          "img": "w_story.jpg"
         },
         {
           "word": "star",
           "zh": "星星",
-          "example": "Here's your star!"
+          "example": "Here's your star!",
+          "img": "w_star.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "show time",
           "zh": "表演时间",
-          "example": "Show Time!"
+          "example": "Show Time!",
+          "img": "w_show_time.jpg"
         },
         {
           "word": "story",
           "zh": "故事",
-          "example": "My story."
+          "example": "My story.",
+          "img": "w_story.jpg"
         },
         {
           "word": "star",
           "zh": "星星",
-          "example": "Here's your star!"
+          "example": "Here's your star!",
+          "img": "w_star.jpg"
         },
         {
           "word": "well done",
           "zh": "做得好",
-          "example": "Well done!"
+          "example": "Well done!",
+          "img": "w_well_done.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "show time",
           "zh": "表演时间",
-          "example": "Show Time!"
+          "example": "Show Time!",
+          "img": "w_show_time.jpg"
         },
         {
           "word": "story",
           "zh": "故事",
-          "example": "My story."
+          "example": "My story.",
+          "img": "w_story.jpg"
         },
         {
           "word": "star",
           "zh": "星星",
-          "example": "Here's your star!"
+          "example": "Here's your star!",
+          "img": "w_star.jpg"
         },
         {
           "word": "well done",
           "zh": "做得好",
-          "example": "Well done!"
+          "example": "Well done!",
+          "img": "w_well_done.jpg"
         },
         {
           "word": "thank you",
           "zh": "谢谢",
-          "example": "Thank you!"
+          "example": "Thank you!",
+          "img": "w_thank_you.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "show time",
         "ask": "Look! What's this?",
         "en": "Show Time!",
-        "zh": "看！这是什么？表演时间"
+        "zh": "看！这是什么？表演时间",
+        "img": "w_show_time.jpg"
       },
       {
         "word": "story",
         "ask": "Look! What's this?",
         "en": "My story.",
-        "zh": "看！这是什么？故事"
+        "zh": "看！这是什么？故事",
+        "img": "w_story.jpg"
       },
       {
         "word": "star",
         "ask": "Look! What's this?",
         "en": "Here's your star!",
-        "zh": "看！这是什么？星星"
+        "zh": "看！这是什么？星星",
+        "img": "w_star.jpg"
       },
       {
         "word": "well done",
         "ask": "Look! What's this?",
         "en": "Well done!",
-        "zh": "看！这是什么？做得好"
+        "zh": "看！这是什么？做得好",
+        "img": "w_well_done.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

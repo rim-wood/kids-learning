@@ -57,17 +57,20 @@
         {
           "word": "wake up",
           "zh": "起床",
-          "example": "Wake up!"
+          "example": "Wake up!",
+          "img": "w_wake_up.jpg"
         },
         {
           "word": "eat",
           "zh": "吃",
-          "example": "Eat your breakfast."
+          "example": "Eat your breakfast.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "wash",
           "zh": "洗",
-          "example": "Wash your hands."
+          "example": "Wash your hands.",
+          "img": "w_wash.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "wake up",
           "zh": "起床",
-          "example": "Wake up!"
+          "example": "Wake up!",
+          "img": "w_wake_up.jpg"
         },
         {
           "word": "eat",
           "zh": "吃",
-          "example": "Eat your breakfast."
+          "example": "Eat your breakfast.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "wash",
           "zh": "洗",
-          "example": "Wash your hands."
+          "example": "Wash your hands.",
+          "img": "w_wash.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "wake up",
           "zh": "起床",
-          "example": "Wake up!"
+          "example": "Wake up!",
+          "img": "w_wake_up.jpg"
         },
         {
           "word": "eat",
           "zh": "吃",
-          "example": "Eat your breakfast."
+          "example": "Eat your breakfast.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "wash",
           "zh": "洗",
-          "example": "Wash your hands."
+          "example": "Wash your hands.",
+          "img": "w_wash.jpg"
         },
         {
           "word": "sleep",
           "zh": "睡觉",
-          "example": "Good night, sleep!"
+          "example": "Good night, sleep!",
+          "img": "w_sleep.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "wake up",
           "zh": "起床",
-          "example": "Wake up!"
+          "example": "Wake up!",
+          "img": "w_wake_up.jpg"
         },
         {
           "word": "eat",
           "zh": "吃",
-          "example": "Eat your breakfast."
+          "example": "Eat your breakfast.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "wash",
           "zh": "洗",
-          "example": "Wash your hands."
+          "example": "Wash your hands.",
+          "img": "w_wash.jpg"
         },
         {
           "word": "sleep",
           "zh": "睡觉",
-          "example": "Good night, sleep!"
+          "example": "Good night, sleep!",
+          "img": "w_sleep.jpg"
         },
         {
           "word": "my day",
           "zh": "我的一天",
-          "example": "This is my day."
+          "example": "This is my day.",
+          "img": "w_my_day.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "wake up",
         "ask": "Look! What's this?",
         "en": "Wake up!",
-        "zh": "看！这是什么？起床"
+        "zh": "看！这是什么？起床",
+        "img": "w_wake_up.jpg"
       },
       {
         "word": "eat",
         "ask": "Look! What's this?",
         "en": "Eat your breakfast.",
-        "zh": "看！这是什么？吃"
+        "zh": "看！这是什么？吃",
+        "img": "w_eat.jpg"
       },
       {
         "word": "wash",
         "ask": "Look! What's this?",
         "en": "Wash your hands.",
-        "zh": "看！这是什么？洗"
+        "zh": "看！这是什么？洗",
+        "img": "w_wash.jpg"
       },
       {
         "word": "sleep",
         "ask": "Look! What's this?",
         "en": "Good night, sleep!",
-        "zh": "看！这是什么？睡觉"
+        "zh": "看！这是什么？睡觉",
+        "img": "w_sleep.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

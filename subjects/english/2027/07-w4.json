@@ -57,17 +57,20 @@
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "It's under the table!"
+          "example": "It's under the table!",
+          "img": "w_under.jpg"
         },
         {
           "word": "behind",
           "zh": "在……后面（听力）",
-          "example": "Behind the door."
+          "example": "Behind the door.",
+          "img": "w_behind.jpg"
         },
         {
           "word": "next to",
           "zh": "在……旁边（听力）",
-          "example": "Next to the bed."
+          "example": "Next to the bed.",
+          "img": "w_next_to.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "It's under the table!"
+          "example": "It's under the table!",
+          "img": "w_under.jpg"
         },
         {
           "word": "behind",
           "zh": "在……后面（听力）",
-          "example": "Behind the door."
+          "example": "Behind the door.",
+          "img": "w_behind.jpg"
         },
         {
           "word": "next to",
           "zh": "在……旁边（听力）",
-          "example": "Next to the bed."
+          "example": "Next to the bed.",
+          "img": "w_next_to.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "It's under the table!"
+          "example": "It's under the table!",
+          "img": "w_under.jpg"
         },
         {
           "word": "behind",
           "zh": "在……后面（听力）",
-          "example": "Behind the door."
+          "example": "Behind the door.",
+          "img": "w_behind.jpg"
         },
         {
           "word": "next to",
           "zh": "在……旁边（听力）",
-          "example": "Next to the bed."
+          "example": "Next to the bed.",
+          "img": "w_next_to.jpg"
         },
         {
           "word": "table",
           "zh": "桌子",
-          "example": "It's under the table."
+          "example": "It's under the table.",
+          "img": "w_table.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "It's under the table!"
+          "example": "It's under the table!",
+          "img": "w_under.jpg"
         },
         {
           "word": "behind",
           "zh": "在……后面（听力）",
-          "example": "Behind the door."
+          "example": "Behind the door.",
+          "img": "w_behind.jpg"
         },
         {
           "word": "next to",
           "zh": "在……旁边（听力）",
-          "example": "Next to the bed."
+          "example": "Next to the bed.",
+          "img": "w_next_to.jpg"
         },
         {
           "word": "table",
           "zh": "桌子",
-          "example": "It's under the table."
+          "example": "It's under the table.",
+          "img": "w_table.jpg"
         },
         {
           "word": "bed",
           "zh": "床",
-          "example": "It's under the bed!"
+          "example": "It's under the bed!",
+          "img": "w_bed.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "under",
         "ask": "Look! What's this?",
         "en": "It's under the table!",
-        "zh": "看！这是什么？在……下面"
+        "zh": "看！这是什么？在……下面",
+        "img": "w_under.jpg"
       },
       {
         "word": "behind",
         "ask": "Look! What's this?",
         "en": "Behind the door.",
-        "zh": "看！这是什么？在……后面（听力）"
+        "zh": "看！这是什么？在……后面（听力）",
+        "img": "w_behind.jpg"
       },
       {
         "word": "next to",
         "ask": "Look! What's this?",
         "en": "Next to the bed.",
-        "zh": "看！这是什么？在……旁边（听力）"
+        "zh": "看！这是什么？在……旁边（听力）",
+        "img": "w_next_to.jpg"
       },
       {
         "word": "table",
         "ask": "Look! What's this?",
         "en": "It's under the table.",
-        "zh": "看！这是什么？桌子"
+        "zh": "看！这是什么？桌子",
+        "img": "w_table.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

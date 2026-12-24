@@ -68,7 +68,8 @@
         {
           "word": "three",
           "zh": "三",
-          "example": "Three cars!"
+          "example": "Three cars!",
+          "img": "w_three.jpg"
         }
       ],
       "sentences": [
@@ -152,7 +153,8 @@
         {
           "word": "three",
           "zh": "三",
-          "example": "Three cars!"
+          "example": "Three cars!",
+          "img": "w_three.jpg"
         }
       ],
       "sentences": [
@@ -233,7 +235,8 @@
         {
           "word": "three",
           "zh": "三",
-          "example": "Three cars!"
+          "example": "Three cars!",
+          "img": "w_three.jpg"
         },
         {
           "word": "cat",
@@ -323,7 +326,8 @@
         {
           "word": "three",
           "zh": "三",
-          "example": "Three cars!"
+          "example": "Three cars!",
+          "img": "w_three.jpg"
         },
         {
           "word": "cat",
@@ -334,7 +338,8 @@
         {
           "word": "how many",
           "zh": "多少",
-          "example": "How many red cars?"
+          "example": "How many red cars?",
+          "img": "w_how_many.jpg"
         }
       ],
       "sentences": [
@@ -435,7 +440,8 @@
         "word": "three",
         "ask": "Look! What's this?",
         "en": "Three cars!",
-        "zh": "看！这是什么？三"
+        "zh": "看！这是什么？三",
+        "img": "w_three.jpg"
       },
       {
         "word": "cat",

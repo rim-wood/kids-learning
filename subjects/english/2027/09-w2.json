@@ -57,17 +57,20 @@
         {
           "word": "go",
           "zh": "走／开",
-          "example": "Go! Go! Go!"
+          "example": "Go! Go! Go!",
+          "img": "w_go.jpg"
         },
         {
           "word": "stop",
           "zh": "停",
-          "example": "Stop!"
+          "example": "Stop!",
+          "img": "w_stop.jpg"
         },
         {
           "word": "turn",
           "zh": "转弯",
-          "example": "Turn!"
+          "example": "Turn!",
+          "img": "w_turn.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "go",
           "zh": "走／开",
-          "example": "Go! Go! Go!"
+          "example": "Go! Go! Go!",
+          "img": "w_go.jpg"
         },
         {
           "word": "stop",
           "zh": "停",
-          "example": "Stop!"
+          "example": "Stop!",
+          "img": "w_stop.jpg"
         },
         {
           "word": "turn",
           "zh": "转弯",
-          "example": "Turn!"
+          "example": "Turn!",
+          "img": "w_turn.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "go",
           "zh": "走／开",
-          "example": "Go! Go! Go!"
+          "example": "Go! Go! Go!",
+          "img": "w_go.jpg"
         },
         {
           "word": "stop",
           "zh": "停",
-          "example": "Stop!"
+          "example": "Stop!",
+          "img": "w_stop.jpg"
         },
         {
           "word": "turn",
           "zh": "转弯",
-          "example": "Turn!"
+          "example": "Turn!",
+          "img": "w_turn.jpg"
         },
         {
           "word": "walk",
           "zh": "走",
-          "example": "Walk! Walk!"
+          "example": "Walk! Walk!",
+          "img": "w_walk.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "go",
           "zh": "走／开",
-          "example": "Go! Go! Go!"
+          "example": "Go! Go! Go!",
+          "img": "w_go.jpg"
         },
         {
           "word": "stop",
           "zh": "停",
-          "example": "Stop!"
+          "example": "Stop!",
+          "img": "w_stop.jpg"
         },
         {
           "word": "turn",
           "zh": "转弯",
-          "example": "Turn!"
+          "example": "Turn!",
+          "img": "w_turn.jpg"
         },
         {
           "word": "walk",
           "zh": "走",
-          "example": "Walk! Walk!"
+          "example": "Walk! Walk!",
+          "img": "w_walk.jpg"
         },
         {
           "word": "green / red",
           "zh": "绿灯／红灯",
-          "example": "Green light, go! Red light, stop!"
+          "example": "Green light, go! Red light, stop!",
+          "img": "w_green___red.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "go",
         "ask": "Look! What's this?",
         "en": "Go! Go! Go!",
-        "zh": "看！这是什么？走／开"
+        "zh": "看！这是什么？走／开",
+        "img": "w_go.jpg"
       },
       {
         "word": "stop",
         "ask": "Look! What's this?",
         "en": "Stop!",
-        "zh": "看！这是什么？停"
+        "zh": "看！这是什么？停",
+        "img": "w_stop.jpg"
       },
       {
         "word": "turn",
         "ask": "Look! What's this?",
         "en": "Turn!",
-        "zh": "看！这是什么？转弯"
+        "zh": "看！这是什么？转弯",
+        "img": "w_turn.jpg"
       },
       {
         "word": "walk",
         "ask": "Look! What's this?",
         "en": "Walk! Walk!",
-        "zh": "看！这是什么？走"
+        "zh": "看！这是什么？走",
+        "img": "w_walk.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

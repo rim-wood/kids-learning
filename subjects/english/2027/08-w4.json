@@ -57,17 +57,20 @@
         {
           "word": "first",
           "zh": "首先",
-          "example": "First I wash."
+          "example": "First I wash.",
+          "img": "w_first.jpg"
         },
         {
           "word": "then",
           "zh": "然后",
-          "example": "Then I eat."
+          "example": "Then I eat.",
+          "img": "w_then.jpg"
         },
         {
           "word": "wash",
           "zh": "洗",
-          "example": "First I wash, then I eat."
+          "example": "First I wash, then I eat.",
+          "img": "w_wash.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "first",
           "zh": "首先",
-          "example": "First I wash."
+          "example": "First I wash.",
+          "img": "w_first.jpg"
         },
         {
           "word": "then",
           "zh": "然后",
-          "example": "Then I eat."
+          "example": "Then I eat.",
+          "img": "w_then.jpg"
         },
         {
           "word": "wash",
           "zh": "洗",
-          "example": "First I wash, then I eat."
+          "example": "First I wash, then I eat.",
+          "img": "w_wash.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "first",
           "zh": "首先",
-          "example": "First I wash."
+          "example": "First I wash.",
+          "img": "w_first.jpg"
         },
         {
           "word": "then",
           "zh": "然后",
-          "example": "Then I eat."
+          "example": "Then I eat.",
+          "img": "w_then.jpg"
         },
         {
           "word": "wash",
           "zh": "洗",
-          "example": "First I wash, then I eat."
+          "example": "First I wash, then I eat.",
+          "img": "w_wash.jpg"
         },
         {
           "word": "eat",
           "zh": "吃",
-          "example": "Then I eat."
+          "example": "Then I eat.",
+          "img": "w_eat.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "first",
           "zh": "首先",
-          "example": "First I wash."
+          "example": "First I wash.",
+          "img": "w_first.jpg"
         },
         {
           "word": "then",
           "zh": "然后",
-          "example": "Then I eat."
+          "example": "Then I eat.",
+          "img": "w_then.jpg"
         },
         {
           "word": "wash",
           "zh": "洗",
-          "example": "First I wash, then I eat."
+          "example": "First I wash, then I eat.",
+          "img": "w_wash.jpg"
         },
         {
           "word": "eat",
           "zh": "吃",
-          "example": "Then I eat."
+          "example": "Then I eat.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "sleep",
           "zh": "睡",
-          "example": "Then I sleep."
+          "example": "Then I sleep.",
+          "img": "w_sleep.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "first",
         "ask": "Look! What's this?",
         "en": "First I wash.",
-        "zh": "看！这是什么？首先"
+        "zh": "看！这是什么？首先",
+        "img": "w_first.jpg"
       },
       {
         "word": "then",
         "ask": "Look! What's this?",
         "en": "Then I eat.",
-        "zh": "看！这是什么？然后"
+        "zh": "看！这是什么？然后",
+        "img": "w_then.jpg"
       },
       {
         "word": "wash",
         "ask": "Look! What's this?",
         "en": "First I wash, then I eat.",
-        "zh": "看！这是什么？洗"
+        "zh": "看！这是什么？洗",
+        "img": "w_wash.jpg"
       },
       {
         "word": "eat",
         "ask": "Look! What's this?",
         "en": "Then I eat.",
-        "zh": "看！这是什么？吃"
+        "zh": "看！这是什么？吃",
+        "img": "w_eat.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

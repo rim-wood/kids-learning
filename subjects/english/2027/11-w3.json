@@ -57,17 +57,20 @@
         {
           "word": "fast",
           "zh": "快的",
-          "example": "A fast rabbit."
+          "example": "A fast rabbit.",
+          "img": "w_fast.jpg"
         },
         {
           "word": "slow",
           "zh": "慢的",
-          "example": "A slow turtle."
+          "example": "A slow turtle.",
+          "img": "w_slow.jpg"
         },
         {
           "word": "rabbit",
           "zh": "兔子",
-          "example": "Rabbit is fast."
+          "example": "Rabbit is fast.",
+          "img": "w_rabbit.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "fast",
           "zh": "快的",
-          "example": "A fast rabbit."
+          "example": "A fast rabbit.",
+          "img": "w_fast.jpg"
         },
         {
           "word": "slow",
           "zh": "慢的",
-          "example": "A slow turtle."
+          "example": "A slow turtle.",
+          "img": "w_slow.jpg"
         },
         {
           "word": "rabbit",
           "zh": "兔子",
-          "example": "Rabbit is fast."
+          "example": "Rabbit is fast.",
+          "img": "w_rabbit.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "fast",
           "zh": "快的",
-          "example": "A fast rabbit."
+          "example": "A fast rabbit.",
+          "img": "w_fast.jpg"
         },
         {
           "word": "slow",
           "zh": "慢的",
-          "example": "A slow turtle."
+          "example": "A slow turtle.",
+          "img": "w_slow.jpg"
         },
         {
           "word": "rabbit",
           "zh": "兔子",
-          "example": "Rabbit is fast."
+          "example": "Rabbit is fast.",
+          "img": "w_rabbit.jpg"
         },
         {
           "word": "turtle",
           "zh": "乌龟",
-          "example": "Turtle is slow."
+          "example": "Turtle is slow.",
+          "img": "w_turtle.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "fast",
           "zh": "快的",
-          "example": "A fast rabbit."
+          "example": "A fast rabbit.",
+          "img": "w_fast.jpg"
         },
         {
           "word": "slow",
           "zh": "慢的",
-          "example": "A slow turtle."
+          "example": "A slow turtle.",
+          "img": "w_slow.jpg"
         },
         {
           "word": "rabbit",
           "zh": "兔子",
-          "example": "Rabbit is fast."
+          "example": "Rabbit is fast.",
+          "img": "w_rabbit.jpg"
         },
         {
           "word": "turtle",
           "zh": "乌龟",
-          "example": "Turtle is slow."
+          "example": "Turtle is slow.",
+          "img": "w_turtle.jpg"
         },
         {
           "word": "small",
           "zh": "小的",
-          "example": "A small turtle."
+          "example": "A small turtle.",
+          "img": "w_small.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "fast",
         "ask": "Look! What's this?",
         "en": "A fast rabbit.",
-        "zh": "看！这是什么？快的"
+        "zh": "看！这是什么？快的",
+        "img": "w_fast.jpg"
       },
       {
         "word": "slow",
         "ask": "Look! What's this?",
         "en": "A slow turtle.",
-        "zh": "看！这是什么？慢的"
+        "zh": "看！这是什么？慢的",
+        "img": "w_slow.jpg"
       },
       {
         "word": "rabbit",
         "ask": "Look! What's this?",
         "en": "Rabbit is fast.",
-        "zh": "看！这是什么？兔子"
+        "zh": "看！这是什么？兔子",
+        "img": "w_rabbit.jpg"
       },
       {
         "word": "turtle",
         "ask": "Look! What's this?",
         "en": "Turtle is slow.",
-        "zh": "看！这是什么？乌龟"
+        "zh": "看！这是什么？乌龟",
+        "img": "w_turtle.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

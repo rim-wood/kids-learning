@@ -57,17 +57,20 @@
         {
           "word": "bedroom",
           "zh": "卧室",
-          "example": "This is the bedroom."
+          "example": "This is the bedroom.",
+          "img": "w_bedroom.jpg"
         },
         {
           "word": "kitchen",
           "zh": "厨房",
-          "example": "Put the milk in the kitchen."
+          "example": "Put the milk in the kitchen.",
+          "img": "w_kitchen.jpg"
         },
         {
           "word": "bathroom",
           "zh": "浴室",
-          "example": "This is the bathroom."
+          "example": "This is the bathroom.",
+          "img": "w_bathroom.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "bedroom",
           "zh": "卧室",
-          "example": "This is the bedroom."
+          "example": "This is the bedroom.",
+          "img": "w_bedroom.jpg"
         },
         {
           "word": "kitchen",
           "zh": "厨房",
-          "example": "Put the milk in the kitchen."
+          "example": "Put the milk in the kitchen.",
+          "img": "w_kitchen.jpg"
         },
         {
           "word": "bathroom",
           "zh": "浴室",
-          "example": "This is the bathroom."
+          "example": "This is the bathroom.",
+          "img": "w_bathroom.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "bedroom",
           "zh": "卧室",
-          "example": "This is the bedroom."
+          "example": "This is the bedroom.",
+          "img": "w_bedroom.jpg"
         },
         {
           "word": "kitchen",
           "zh": "厨房",
-          "example": "Put the milk in the kitchen."
+          "example": "Put the milk in the kitchen.",
+          "img": "w_kitchen.jpg"
         },
         {
           "word": "bathroom",
           "zh": "浴室",
-          "example": "This is the bathroom."
+          "example": "This is the bathroom.",
+          "img": "w_bathroom.jpg"
         },
         {
           "word": "room",
           "zh": "房间",
-          "example": "Which room?"
+          "example": "Which room?",
+          "img": "w_room.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "bedroom",
           "zh": "卧室",
-          "example": "This is the bedroom."
+          "example": "This is the bedroom.",
+          "img": "w_bedroom.jpg"
         },
         {
           "word": "kitchen",
           "zh": "厨房",
-          "example": "Put the milk in the kitchen."
+          "example": "Put the milk in the kitchen.",
+          "img": "w_kitchen.jpg"
         },
         {
           "word": "bathroom",
           "zh": "浴室",
-          "example": "This is the bathroom."
+          "example": "This is the bathroom.",
+          "img": "w_bathroom.jpg"
         },
         {
           "word": "room",
           "zh": "房间",
-          "example": "Which room?"
+          "example": "Which room?",
+          "img": "w_room.jpg"
         },
         {
           "word": "milk",
           "zh": "牛奶",
-          "example": "Milk is in the kitchen."
+          "example": "Milk is in the kitchen.",
+          "img": "w_milk.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "bedroom",
         "ask": "Look! What's this?",
         "en": "This is the bedroom.",
-        "zh": "看！这是什么？卧室"
+        "zh": "看！这是什么？卧室",
+        "img": "w_bedroom.jpg"
       },
       {
         "word": "kitchen",
         "ask": "Look! What's this?",
         "en": "Put the milk in the kitchen.",
-        "zh": "看！这是什么？厨房"
+        "zh": "看！这是什么？厨房",
+        "img": "w_kitchen.jpg"
       },
       {
         "word": "bathroom",
         "ask": "Look! What's this?",
         "en": "This is the bathroom.",
-        "zh": "看！这是什么？浴室"
+        "zh": "看！这是什么？浴室",
+        "img": "w_bathroom.jpg"
       },
       {
         "word": "room",
         "ask": "Look! What's this?",
         "en": "Which room?",
-        "zh": "看！这是什么？房间"
+        "zh": "看！这是什么？房间",
+        "img": "w_room.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

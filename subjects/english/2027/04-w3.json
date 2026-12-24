@@ -57,17 +57,20 @@
         {
           "word": "like",
           "zh": "喜欢",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_like.jpg"
         },
         {
           "word": "don't like",
           "zh": "不喜欢",
-          "example": "I don't like rice."
+          "example": "I don't like rice.",
+          "img": "w_dont_like.jpg"
         },
         {
           "word": "apples",
           "zh": "苹果（复数）",
-          "example": "I like apples. Yum!"
+          "example": "I like apples. Yum!",
+          "img": "w_apple.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "like",
           "zh": "喜欢",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_like.jpg"
         },
         {
           "word": "don't like",
           "zh": "不喜欢",
-          "example": "I don't like rice."
+          "example": "I don't like rice.",
+          "img": "w_dont_like.jpg"
         },
         {
           "word": "apples",
           "zh": "苹果（复数）",
-          "example": "I like apples. Yum!"
+          "example": "I like apples. Yum!",
+          "img": "w_apple.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "like",
           "zh": "喜欢",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_like.jpg"
         },
         {
           "word": "don't like",
           "zh": "不喜欢",
-          "example": "I don't like rice."
+          "example": "I don't like rice.",
+          "img": "w_dont_like.jpg"
         },
         {
           "word": "apples",
           "zh": "苹果（复数）",
-          "example": "I like apples. Yum!"
+          "example": "I like apples. Yum!",
+          "img": "w_apple.jpg"
         },
         {
           "word": "rice",
           "zh": "米饭",
-          "example": "I don't like rice."
+          "example": "I don't like rice.",
+          "img": "w_rice.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "like",
           "zh": "喜欢",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_like.jpg"
         },
         {
           "word": "don't like",
           "zh": "不喜欢",
-          "example": "I don't like rice."
+          "example": "I don't like rice.",
+          "img": "w_dont_like.jpg"
         },
         {
           "word": "apples",
           "zh": "苹果（复数）",
-          "example": "I like apples. Yum!"
+          "example": "I like apples. Yum!",
+          "img": "w_apple.jpg"
         },
         {
           "word": "rice",
           "zh": "米饭",
-          "example": "I don't like rice."
+          "example": "I don't like rice.",
+          "img": "w_rice.jpg"
         },
         {
           "word": "yum",
           "zh": "好吃",
-          "example": "Yum! I like it!"
+          "example": "Yum! I like it!",
+          "img": "w_yum.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "like",
         "ask": "Look! What's this?",
         "en": "I like apples.",
-        "zh": "看！这是什么？喜欢"
+        "zh": "看！这是什么？喜欢",
+        "img": "w_like.jpg"
       },
       {
         "word": "don't like",
         "ask": "Look! What's this?",
         "en": "I don't like rice.",
-        "zh": "看！这是什么？不喜欢"
+        "zh": "看！这是什么？不喜欢",
+        "img": "w_dont_like.jpg"
       },
       {
         "word": "apples",
         "ask": "Look! What's this?",
         "en": "I like apples. Yum!",
-        "zh": "看！这是什么？苹果（复数）"
+        "zh": "看！这是什么？苹果（复数）",
+        "img": "w_apple.jpg"
       },
       {
         "word": "rice",
         "ask": "Look! What's this?",
         "en": "I don't like rice.",
-        "zh": "看！这是什么？米饭"
+        "zh": "看！这是什么？米饭",
+        "img": "w_rice.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

@@ -57,17 +57,20 @@
         {
           "word": "who's this",
           "zh": "这是谁",
-          "example": "Who's this?"
+          "example": "Who's this?",
+          "img": "w_whos_this.jpg"
         },
         {
           "word": "this is",
           "zh": "这是",
-          "example": "This is my dad."
+          "example": "This is my dad.",
+          "img": "w_this_is.jpg"
         },
         {
           "word": "my",
           "zh": "我的",
-          "example": "This is my sister."
+          "example": "This is my sister.",
+          "img": "w_my.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "who's this",
           "zh": "这是谁",
-          "example": "Who's this?"
+          "example": "Who's this?",
+          "img": "w_whos_this.jpg"
         },
         {
           "word": "this is",
           "zh": "这是",
-          "example": "This is my dad."
+          "example": "This is my dad.",
+          "img": "w_this_is.jpg"
         },
         {
           "word": "my",
           "zh": "我的",
-          "example": "This is my sister."
+          "example": "This is my sister.",
+          "img": "w_my.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "who's this",
           "zh": "这是谁",
-          "example": "Who's this?"
+          "example": "Who's this?",
+          "img": "w_whos_this.jpg"
         },
         {
           "word": "this is",
           "zh": "这是",
-          "example": "This is my dad."
+          "example": "This is my dad.",
+          "img": "w_this_is.jpg"
         },
         {
           "word": "my",
           "zh": "我的",
-          "example": "This is my sister."
+          "example": "This is my sister.",
+          "img": "w_my.jpg"
         },
         {
           "word": "dad",
           "zh": "爸爸",
-          "example": "This is my dad."
+          "example": "This is my dad.",
+          "img": "w_dad.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "who's this",
           "zh": "这是谁",
-          "example": "Who's this?"
+          "example": "Who's this?",
+          "img": "w_whos_this.jpg"
         },
         {
           "word": "this is",
           "zh": "这是",
-          "example": "This is my dad."
+          "example": "This is my dad.",
+          "img": "w_this_is.jpg"
         },
         {
           "word": "my",
           "zh": "我的",
-          "example": "This is my sister."
+          "example": "This is my sister.",
+          "img": "w_my.jpg"
         },
         {
           "word": "dad",
           "zh": "爸爸",
-          "example": "This is my dad."
+          "example": "This is my dad.",
+          "img": "w_dad.jpg"
         },
         {
           "word": "photo",
           "zh": "照片",
-          "example": "Look at the photo."
+          "example": "Look at the photo.",
+          "img": "w_photo.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "who's this",
         "ask": "Look! What's this?",
         "en": "Who's this?",
-        "zh": "看！这是什么？这是谁"
+        "zh": "看！这是什么？这是谁",
+        "img": "w_whos_this.jpg"
       },
       {
         "word": "this is",
         "ask": "Look! What's this?",
         "en": "This is my dad.",
-        "zh": "看！这是什么？这是"
+        "zh": "看！这是什么？这是",
+        "img": "w_this_is.jpg"
       },
       {
         "word": "my",
         "ask": "Look! What's this?",
         "en": "This is my sister.",
-        "zh": "看！这是什么？我的"
+        "zh": "看！这是什么？我的",
+        "img": "w_my.jpg"
       },
       {
         "word": "dad",
         "ask": "Look! What's this?",
         "en": "This is my dad.",
-        "zh": "看！这是什么？爸爸"
+        "zh": "看！这是什么？爸爸",
+        "img": "w_dad.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

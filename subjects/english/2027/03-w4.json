@@ -57,7 +57,8 @@
         {
           "word": "Simon Says",
           "zh": "西蒙说（游戏口令）",
-          "example": "Simon Says, touch your nose!"
+          "example": "Simon Says, touch your nose!",
+          "img": "w_simon_says.jpg"
         },
         {
           "word": "red",
@@ -67,7 +68,8 @@
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "Touch the red car."
+          "example": "Touch the red car.",
+          "img": "w_car.jpg"
         }
       ],
       "sentences": [
@@ -140,7 +142,8 @@
         {
           "word": "Simon Says",
           "zh": "西蒙说（游戏口令）",
-          "example": "Simon Says, touch your nose!"
+          "example": "Simon Says, touch your nose!",
+          "img": "w_simon_says.jpg"
         },
         {
           "word": "red",
@@ -150,7 +153,8 @@
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "Touch the red car."
+          "example": "Touch the red car.",
+          "img": "w_car.jpg"
         }
       ],
       "sentences": [
@@ -220,7 +224,8 @@
         {
           "word": "Simon Says",
           "zh": "西蒙说（游戏口令）",
-          "example": "Simon Says, touch your nose!"
+          "example": "Simon Says, touch your nose!",
+          "img": "w_simon_says.jpg"
         },
         {
           "word": "red",
@@ -230,12 +235,14 @@
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "Touch the red car."
+          "example": "Touch the red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Simon says, touch your nose!"
+          "example": "Simon says, touch your nose!",
+          "img": "w_nose.jpg"
         }
       ],
       "sentences": [
@@ -308,7 +315,8 @@
         {
           "word": "Simon Says",
           "zh": "西蒙说（游戏口令）",
-          "example": "Simon Says, touch your nose!"
+          "example": "Simon Says, touch your nose!",
+          "img": "w_simon_says.jpg"
         },
         {
           "word": "red",
@@ -318,17 +326,20 @@
         {
           "word": "car",
           "zh": "小汽车",
-          "example": "Touch the red car."
+          "example": "Touch the red car.",
+          "img": "w_car.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Simon says, touch your nose!"
+          "example": "Simon says, touch your nose!",
+          "img": "w_nose.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "Simon says, jump!"
+          "example": "Simon says, jump!",
+          "img": "w_jump.jpg"
         }
       ],
       "sentences": [
@@ -416,7 +427,8 @@
         "word": "Simon Says",
         "ask": "Look! What's this?",
         "en": "Simon Says, touch your nose!",
-        "zh": "看！这是什么？西蒙说（游戏口令）"
+        "zh": "看！这是什么？西蒙说（游戏口令）",
+        "img": "w_simon_says.jpg"
       },
       {
         "word": "red",
@@ -428,13 +440,15 @@
         "word": "car",
         "ask": "Look! What's this?",
         "en": "Touch the red car.",
-        "zh": "看！这是什么？小汽车"
+        "zh": "看！这是什么？小汽车",
+        "img": "w_car.jpg"
       },
       {
         "word": "nose",
         "ask": "Look! What's this?",
         "en": "Simon says, touch your nose!",
-        "zh": "看！这是什么？鼻子"
+        "zh": "看！这是什么？鼻子",
+        "img": "w_nose.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

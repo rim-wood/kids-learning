@@ -57,17 +57,20 @@
         {
           "word": "eating",
           "zh": "正在吃",
-          "example": "I'm eating."
+          "example": "I'm eating.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "washing",
           "zh": "正在洗",
-          "example": "I'm washing."
+          "example": "I'm washing.",
+          "img": "w_wash.jpg"
         },
         {
           "word": "jumping",
           "zh": "正在跳",
-          "example": "You're jumping!"
+          "example": "You're jumping!",
+          "img": "w_jump.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "eating",
           "zh": "正在吃",
-          "example": "I'm eating."
+          "example": "I'm eating.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "washing",
           "zh": "正在洗",
-          "example": "I'm washing."
+          "example": "I'm washing.",
+          "img": "w_wash.jpg"
         },
         {
           "word": "jumping",
           "zh": "正在跳",
-          "example": "You're jumping!"
+          "example": "You're jumping!",
+          "img": "w_jump.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "eating",
           "zh": "正在吃",
-          "example": "I'm eating."
+          "example": "I'm eating.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "washing",
           "zh": "正在洗",
-          "example": "I'm washing."
+          "example": "I'm washing.",
+          "img": "w_wash.jpg"
         },
         {
           "word": "jumping",
           "zh": "正在跳",
-          "example": "You're jumping!"
+          "example": "You're jumping!",
+          "img": "w_jump.jpg"
         },
         {
           "word": "sleeping",
           "zh": "正在睡",
-          "example": "The baby is sleeping."
+          "example": "The baby is sleeping.",
+          "img": "w_sleep.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "eating",
           "zh": "正在吃",
-          "example": "I'm eating."
+          "example": "I'm eating.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "washing",
           "zh": "正在洗",
-          "example": "I'm washing."
+          "example": "I'm washing.",
+          "img": "w_wash.jpg"
         },
         {
           "word": "jumping",
           "zh": "正在跳",
-          "example": "You're jumping!"
+          "example": "You're jumping!",
+          "img": "w_jump.jpg"
         },
         {
           "word": "sleeping",
           "zh": "正在睡",
-          "example": "The baby is sleeping."
+          "example": "The baby is sleeping.",
+          "img": "w_sleep.jpg"
         },
         {
           "word": "drinking",
           "zh": "正在喝",
-          "example": "I'm drinking milk."
+          "example": "I'm drinking milk.",
+          "img": "w_drinking.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "eating",
         "ask": "Look! What's this?",
         "en": "I'm eating.",
-        "zh": "看！这是什么？正在吃"
+        "zh": "看！这是什么？正在吃",
+        "img": "w_eat.jpg"
       },
       {
         "word": "washing",
         "ask": "Look! What's this?",
         "en": "I'm washing.",
-        "zh": "看！这是什么？正在洗"
+        "zh": "看！这是什么？正在洗",
+        "img": "w_wash.jpg"
       },
       {
         "word": "jumping",
         "ask": "Look! What's this?",
         "en": "You're jumping!",
-        "zh": "看！这是什么？正在跳"
+        "zh": "看！这是什么？正在跳",
+        "img": "w_jump.jpg"
       },
       {
         "word": "sleeping",
         "ask": "Look! What's this?",
         "en": "The baby is sleeping.",
-        "zh": "看！这是什么？正在睡"
+        "zh": "看！这是什么？正在睡",
+        "img": "w_sleep.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

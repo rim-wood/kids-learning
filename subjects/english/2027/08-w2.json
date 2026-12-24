@@ -57,17 +57,20 @@
         {
           "word": "brush my teeth",
           "zh": "刷牙",
-          "example": "Brush my teeth!"
+          "example": "Brush my teeth!",
+          "img": "w_brush_my_teeth.jpg"
         },
         {
           "word": "get dressed",
           "zh": "穿衣服",
-          "example": "Get dressed!"
+          "example": "Get dressed!",
+          "img": "w_get_dressed.jpg"
         },
         {
           "word": "teeth",
           "zh": "牙齿",
-          "example": "Brush your teeth."
+          "example": "Brush your teeth.",
+          "img": "w_teeth.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "brush my teeth",
           "zh": "刷牙",
-          "example": "Brush my teeth!"
+          "example": "Brush my teeth!",
+          "img": "w_brush_my_teeth.jpg"
         },
         {
           "word": "get dressed",
           "zh": "穿衣服",
-          "example": "Get dressed!"
+          "example": "Get dressed!",
+          "img": "w_get_dressed.jpg"
         },
         {
           "word": "teeth",
           "zh": "牙齿",
-          "example": "Brush your teeth."
+          "example": "Brush your teeth.",
+          "img": "w_teeth.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "brush my teeth",
           "zh": "刷牙",
-          "example": "Brush my teeth!"
+          "example": "Brush my teeth!",
+          "img": "w_brush_my_teeth.jpg"
         },
         {
           "word": "get dressed",
           "zh": "穿衣服",
-          "example": "Get dressed!"
+          "example": "Get dressed!",
+          "img": "w_get_dressed.jpg"
         },
         {
           "word": "teeth",
           "zh": "牙齿",
-          "example": "Brush your teeth."
+          "example": "Brush your teeth.",
+          "img": "w_teeth.jpg"
         },
         {
           "word": "hands",
           "zh": "手",
-          "example": "Wash your hands."
+          "example": "Wash your hands.",
+          "img": "w_hands.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "brush my teeth",
           "zh": "刷牙",
-          "example": "Brush my teeth!"
+          "example": "Brush my teeth!",
+          "img": "w_brush_my_teeth.jpg"
         },
         {
           "word": "get dressed",
           "zh": "穿衣服",
-          "example": "Get dressed!"
+          "example": "Get dressed!",
+          "img": "w_get_dressed.jpg"
         },
         {
           "word": "teeth",
           "zh": "牙齿",
-          "example": "Brush your teeth."
+          "example": "Brush your teeth.",
+          "img": "w_teeth.jpg"
         },
         {
           "word": "hands",
           "zh": "手",
-          "example": "Wash your hands."
+          "example": "Wash your hands.",
+          "img": "w_hands.jpg"
         },
         {
           "word": "face",
           "zh": "脸",
-          "example": "Wash your face."
+          "example": "Wash your face.",
+          "img": "w_face.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "brush my teeth",
         "ask": "Look! What's this?",
         "en": "Brush my teeth!",
-        "zh": "看！这是什么？刷牙"
+        "zh": "看！这是什么？刷牙",
+        "img": "w_brush_my_teeth.jpg"
       },
       {
         "word": "get dressed",
         "ask": "Look! What's this?",
         "en": "Get dressed!",
-        "zh": "看！这是什么？穿衣服"
+        "zh": "看！这是什么？穿衣服",
+        "img": "w_get_dressed.jpg"
       },
       {
         "word": "teeth",
         "ask": "Look! What's this?",
         "en": "Brush your teeth.",
-        "zh": "看！这是什么？牙齿"
+        "zh": "看！这是什么？牙齿",
+        "img": "w_teeth.jpg"
       },
       {
         "word": "hands",
         "ask": "Look! What's this?",
         "en": "Wash your hands.",
-        "zh": "看！这是什么？手"
+        "zh": "看！这是什么？手",
+        "img": "w_hands.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

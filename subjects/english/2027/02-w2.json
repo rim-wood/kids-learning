@@ -57,17 +57,20 @@
         {
           "word": "one",
           "zh": "一",
-          "example": "One car."
+          "example": "One car.",
+          "img": "w_one.jpg"
         },
         {
           "word": "two",
           "zh": "二",
-          "example": "Two cars."
+          "example": "Two cars.",
+          "img": "w_two.jpg"
         },
         {
           "word": "three",
           "zh": "三",
-          "example": "Three cars!"
+          "example": "Three cars!",
+          "img": "w_three.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "one",
           "zh": "一",
-          "example": "One car."
+          "example": "One car.",
+          "img": "w_one.jpg"
         },
         {
           "word": "two",
           "zh": "二",
-          "example": "Two cars."
+          "example": "Two cars.",
+          "img": "w_two.jpg"
         },
         {
           "word": "three",
           "zh": "三",
-          "example": "Three cars!"
+          "example": "Three cars!",
+          "img": "w_three.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "one",
           "zh": "一",
-          "example": "One car."
+          "example": "One car.",
+          "img": "w_one.jpg"
         },
         {
           "word": "two",
           "zh": "二",
-          "example": "Two cars."
+          "example": "Two cars.",
+          "img": "w_two.jpg"
         },
         {
           "word": "three",
           "zh": "三",
-          "example": "Three cars!"
+          "example": "Three cars!",
+          "img": "w_three.jpg"
         },
         {
           "word": "four",
           "zh": "四",
-          "example": "Four blocks."
+          "example": "Four blocks.",
+          "img": "w_four.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "one",
           "zh": "一",
-          "example": "One car."
+          "example": "One car.",
+          "img": "w_one.jpg"
         },
         {
           "word": "two",
           "zh": "二",
-          "example": "Two cars."
+          "example": "Two cars.",
+          "img": "w_two.jpg"
         },
         {
           "word": "three",
           "zh": "三",
-          "example": "Three cars!"
+          "example": "Three cars!",
+          "img": "w_three.jpg"
         },
         {
           "word": "four",
           "zh": "四",
-          "example": "Four blocks."
+          "example": "Four blocks.",
+          "img": "w_four.jpg"
         },
         {
           "word": "five",
           "zh": "五",
-          "example": "Five little ducks."
+          "example": "Five little ducks.",
+          "img": "w_five.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "one",
         "ask": "Look! What's this?",
         "en": "One car.",
-        "zh": "看！这是什么？一"
+        "zh": "看！这是什么？一",
+        "img": "w_one.jpg"
       },
       {
         "word": "two",
         "ask": "Look! What's this?",
         "en": "Two cars.",
-        "zh": "看！这是什么？二"
+        "zh": "看！这是什么？二",
+        "img": "w_two.jpg"
       },
       {
         "word": "three",
         "ask": "Look! What's this?",
         "en": "Three cars!",
-        "zh": "看！这是什么？三"
+        "zh": "看！这是什么？三",
+        "img": "w_three.jpg"
       },
       {
         "word": "four",
         "ask": "Look! What's this?",
         "en": "Four blocks.",
-        "zh": "看！这是什么？四"
+        "zh": "看！这是什么？四",
+        "img": "w_four.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

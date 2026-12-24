@@ -57,17 +57,20 @@
         {
           "word": "head",
           "zh": "头",
-          "example": "Touch your head."
+          "example": "Touch your head.",
+          "img": "w_head.jpg"
         },
         {
           "word": "eyes",
           "zh": "眼睛",
-          "example": "Touch your eyes."
+          "example": "Touch your eyes.",
+          "img": "w_eyes.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Touch your nose!"
+          "example": "Touch your nose!",
+          "img": "w_nose.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "head",
           "zh": "头",
-          "example": "Touch your head."
+          "example": "Touch your head.",
+          "img": "w_head.jpg"
         },
         {
           "word": "eyes",
           "zh": "眼睛",
-          "example": "Touch your eyes."
+          "example": "Touch your eyes.",
+          "img": "w_eyes.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Touch your nose!"
+          "example": "Touch your nose!",
+          "img": "w_nose.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "head",
           "zh": "头",
-          "example": "Touch your head."
+          "example": "Touch your head.",
+          "img": "w_head.jpg"
         },
         {
           "word": "eyes",
           "zh": "眼睛",
-          "example": "Touch your eyes."
+          "example": "Touch your eyes.",
+          "img": "w_eyes.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Touch your nose!"
+          "example": "Touch your nose!",
+          "img": "w_nose.jpg"
         },
         {
           "word": "mouth",
           "zh": "嘴巴",
-          "example": "Touch your mouth."
+          "example": "Touch your mouth.",
+          "img": "w_mouth.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "head",
           "zh": "头",
-          "example": "Touch your head."
+          "example": "Touch your head.",
+          "img": "w_head.jpg"
         },
         {
           "word": "eyes",
           "zh": "眼睛",
-          "example": "Touch your eyes."
+          "example": "Touch your eyes.",
+          "img": "w_eyes.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Touch your nose!"
+          "example": "Touch your nose!",
+          "img": "w_nose.jpg"
         },
         {
           "word": "mouth",
           "zh": "嘴巴",
-          "example": "Touch your mouth."
+          "example": "Touch your mouth.",
+          "img": "w_mouth.jpg"
         },
         {
           "word": "hands",
           "zh": "手",
-          "example": "Clap your hands."
+          "example": "Clap your hands.",
+          "img": "w_hands.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "head",
         "ask": "Look! What's this?",
         "en": "Touch your head.",
-        "zh": "看！这是什么？头"
+        "zh": "看！这是什么？头",
+        "img": "w_head.jpg"
       },
       {
         "word": "eyes",
         "ask": "Look! What's this?",
         "en": "Touch your eyes.",
-        "zh": "看！这是什么？眼睛"
+        "zh": "看！这是什么？眼睛",
+        "img": "w_eyes.jpg"
       },
       {
         "word": "nose",
         "ask": "Look! What's this?",
         "en": "Touch your nose!",
-        "zh": "看！这是什么？鼻子"
+        "zh": "看！这是什么？鼻子",
+        "img": "w_nose.jpg"
       },
       {
         "word": "mouth",
         "ask": "Look! What's this?",
         "en": "Touch your mouth.",
-        "zh": "看！这是什么？嘴巴"
+        "zh": "看！这是什么？嘴巴",
+        "img": "w_mouth.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

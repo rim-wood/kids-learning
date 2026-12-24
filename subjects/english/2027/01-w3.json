@@ -57,17 +57,20 @@
         {
           "word": "run",
           "zh": "跑",
-          "example": "I can run!"
+          "example": "I can run!",
+          "img": "w_run.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "I can jump!"
+          "example": "I can jump!",
+          "img": "w_jump.jpg"
         },
         {
           "word": "swim",
           "zh": "游泳",
-          "example": "A fish can swim."
+          "example": "A fish can swim.",
+          "img": "w_swim.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "run",
           "zh": "跑",
-          "example": "I can run!"
+          "example": "I can run!",
+          "img": "w_run.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "I can jump!"
+          "example": "I can jump!",
+          "img": "w_jump.jpg"
         },
         {
           "word": "swim",
           "zh": "游泳",
-          "example": "A fish can swim."
+          "example": "A fish can swim.",
+          "img": "w_swim.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "run",
           "zh": "跑",
-          "example": "I can run!"
+          "example": "I can run!",
+          "img": "w_run.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "I can jump!"
+          "example": "I can jump!",
+          "img": "w_jump.jpg"
         },
         {
           "word": "swim",
           "zh": "游泳",
-          "example": "A fish can swim."
+          "example": "A fish can swim.",
+          "img": "w_swim.jpg"
         },
         {
           "word": "fly",
           "zh": "飞",
-          "example": "A bird can fly."
+          "example": "A bird can fly.",
+          "img": "w_fly.jpg"
         }
       ],
       "sentences": [
@@ -312,27 +322,32 @@
         {
           "word": "run",
           "zh": "跑",
-          "example": "I can run!"
+          "example": "I can run!",
+          "img": "w_run.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "I can jump!"
+          "example": "I can jump!",
+          "img": "w_jump.jpg"
         },
         {
           "word": "swim",
           "zh": "游泳",
-          "example": "A fish can swim."
+          "example": "A fish can swim.",
+          "img": "w_swim.jpg"
         },
         {
           "word": "fly",
           "zh": "飞",
-          "example": "A bird can fly."
+          "example": "A bird can fly.",
+          "img": "w_fly.jpg"
         },
         {
           "word": "fish",
           "zh": "鱼",
-          "example": "A fish can swim."
+          "example": "A fish can swim.",
+          "img": "w_fish.jpg"
         }
       ],
       "sentences": [
@@ -424,25 +439,29 @@
         "word": "run",
         "ask": "Look! What's this?",
         "en": "I can run!",
-        "zh": "看！这是什么？跑"
+        "zh": "看！这是什么？跑",
+        "img": "w_run.jpg"
       },
       {
         "word": "jump",
         "ask": "Look! What's this?",
         "en": "I can jump!",
-        "zh": "看！这是什么？跳"
+        "zh": "看！这是什么？跳",
+        "img": "w_jump.jpg"
       },
       {
         "word": "swim",
         "ask": "Look! What's this?",
         "en": "A fish can swim.",
-        "zh": "看！这是什么？游泳"
+        "zh": "看！这是什么？游泳",
+        "img": "w_swim.jpg"
       },
       {
         "word": "fly",
         "ask": "Look! What's this?",
         "en": "A bird can fly.",
-        "zh": "看！这是什么？飞"
+        "zh": "看！这是什么？飞",
+        "img": "w_fly.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

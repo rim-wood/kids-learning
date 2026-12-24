@@ -57,17 +57,20 @@
         {
           "word": "tree",
           "zh": "树",
-          "example": "A tree."
+          "example": "A tree.",
+          "img": "w_tree.jpg"
         },
         {
           "word": "flower",
           "zh": "花",
-          "example": "A flower."
+          "example": "A flower.",
+          "img": "w_flower.jpg"
         },
         {
           "word": "grass",
           "zh": "草",
-          "example": "Green grass."
+          "example": "Green grass.",
+          "img": "w_grass.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "tree",
           "zh": "树",
-          "example": "A tree."
+          "example": "A tree.",
+          "img": "w_tree.jpg"
         },
         {
           "word": "flower",
           "zh": "花",
-          "example": "A flower."
+          "example": "A flower.",
+          "img": "w_flower.jpg"
         },
         {
           "word": "grass",
           "zh": "草",
-          "example": "Green grass."
+          "example": "Green grass.",
+          "img": "w_grass.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "tree",
           "zh": "树",
-          "example": "A tree."
+          "example": "A tree.",
+          "img": "w_tree.jpg"
         },
         {
           "word": "flower",
           "zh": "花",
-          "example": "A flower."
+          "example": "A flower.",
+          "img": "w_flower.jpg"
         },
         {
           "word": "grass",
           "zh": "草",
-          "example": "Green grass."
+          "example": "Green grass.",
+          "img": "w_grass.jpg"
         },
         {
           "word": "leaf",
           "zh": "叶子",
-          "example": "A green leaf."
+          "example": "A green leaf.",
+          "img": "w_leaf.jpg"
         }
       ],
       "sentences": [
@@ -308,22 +318,26 @@
         {
           "word": "tree",
           "zh": "树",
-          "example": "A tree."
+          "example": "A tree.",
+          "img": "w_tree.jpg"
         },
         {
           "word": "flower",
           "zh": "花",
-          "example": "A flower."
+          "example": "A flower.",
+          "img": "w_flower.jpg"
         },
         {
           "word": "grass",
           "zh": "草",
-          "example": "Green grass."
+          "example": "Green grass.",
+          "img": "w_grass.jpg"
         },
         {
           "word": "leaf",
           "zh": "叶子",
-          "example": "A green leaf."
+          "example": "A green leaf.",
+          "img": "w_leaf.jpg"
         },
         {
           "word": "green",
@@ -416,25 +430,29 @@
         "word": "tree",
         "ask": "Look! What's this?",
         "en": "A tree.",
-        "zh": "看！这是什么？树"
+        "zh": "看！这是什么？树",
+        "img": "w_tree.jpg"
       },
       {
         "word": "flower",
         "ask": "Look! What's this?",
         "en": "A flower.",
-        "zh": "看！这是什么？花"
+        "zh": "看！这是什么？花",
+        "img": "w_flower.jpg"
       },
       {
         "word": "grass",
         "ask": "Look! What's this?",
         "en": "Green grass.",
-        "zh": "看！这是什么？草"
+        "zh": "看！这是什么？草",
+        "img": "w_grass.jpg"
       },
       {
         "word": "leaf",
         "ask": "Look! What's this?",
         "en": "A green leaf.",
-        "zh": "看！这是什么？叶子"
+        "zh": "看！这是什么？叶子",
+        "img": "w_leaf.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

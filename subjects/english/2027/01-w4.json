@@ -57,17 +57,20 @@
         {
           "word": "is it",
           "zh": "它是……吗",
-          "example": "Is it a dog?"
+          "example": "Is it a dog?",
+          "img": "w_is_it.jpg"
         },
         {
           "word": "yes",
           "zh": "是",
-          "example": "Yes, it is!"
+          "example": "Yes, it is!",
+          "img": "w_yes.jpg"
         },
         {
           "word": "no",
           "zh": "不是",
-          "example": "No! It's a cat."
+          "example": "No! It's a cat.",
+          "img": "w_no.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "is it",
           "zh": "它是……吗",
-          "example": "Is it a dog?"
+          "example": "Is it a dog?",
+          "img": "w_is_it.jpg"
         },
         {
           "word": "yes",
           "zh": "是",
-          "example": "Yes, it is!"
+          "example": "Yes, it is!",
+          "img": "w_yes.jpg"
         },
         {
           "word": "no",
           "zh": "不是",
-          "example": "No! It's a cat."
+          "example": "No! It's a cat.",
+          "img": "w_no.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "is it",
           "zh": "它是……吗",
-          "example": "Is it a dog?"
+          "example": "Is it a dog?",
+          "img": "w_is_it.jpg"
         },
         {
           "word": "yes",
           "zh": "是",
-          "example": "Yes, it is!"
+          "example": "Yes, it is!",
+          "img": "w_yes.jpg"
         },
         {
           "word": "no",
           "zh": "不是",
-          "example": "No! It's a cat."
+          "example": "No! It's a cat.",
+          "img": "w_no.jpg"
         },
         {
           "word": "bag",
           "zh": "袋子",
-          "example": "A toy in the bag."
+          "example": "A toy in the bag.",
+          "img": "w_bag.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "is it",
           "zh": "它是……吗",
-          "example": "Is it a dog?"
+          "example": "Is it a dog?",
+          "img": "w_is_it.jpg"
         },
         {
           "word": "yes",
           "zh": "是",
-          "example": "Yes, it is!"
+          "example": "Yes, it is!",
+          "img": "w_yes.jpg"
         },
         {
           "word": "no",
           "zh": "不是",
-          "example": "No! It's a cat."
+          "example": "No! It's a cat.",
+          "img": "w_no.jpg"
         },
         {
           "word": "bag",
           "zh": "袋子",
-          "example": "A toy in the bag."
+          "example": "A toy in the bag.",
+          "img": "w_bag.jpg"
         },
         {
           "word": "ten",
           "zh": "十",
-          "example": "Count the animals, one to ten."
+          "example": "Count the animals, one to ten.",
+          "img": "w_ten.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "is it",
         "ask": "Look! What's this?",
         "en": "Is it a dog?",
-        "zh": "看！这是什么？它是……吗"
+        "zh": "看！这是什么？它是……吗",
+        "img": "w_is_it.jpg"
       },
       {
         "word": "yes",
         "ask": "Look! What's this?",
         "en": "Yes, it is!",
-        "zh": "看！这是什么？是"
+        "zh": "看！这是什么？是",
+        "img": "w_yes.jpg"
       },
       {
         "word": "no",
         "ask": "Look! What's this?",
         "en": "No! It's a cat.",
-        "zh": "看！这是什么？不是"
+        "zh": "看！这是什么？不是",
+        "img": "w_no.jpg"
       },
       {
         "word": "bag",
         "ask": "Look! What's this?",
         "en": "A toy in the bag.",
-        "zh": "看！这是什么？袋子"
+        "zh": "看！这是什么？袋子",
+        "img": "w_bag.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

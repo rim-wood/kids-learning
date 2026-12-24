@@ -57,17 +57,20 @@
         {
           "word": "apples",
           "zh": "苹果",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_apple.jpg"
         },
         {
           "word": "cars",
           "zh": "小汽车",
-          "example": "I have two cars."
+          "example": "I have two cars.",
+          "img": "w_car.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Touch your nose!"
+          "example": "Touch your nose!",
+          "img": "w_nose.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "apples",
           "zh": "苹果",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_apple.jpg"
         },
         {
           "word": "cars",
           "zh": "小汽车",
-          "example": "I have two cars."
+          "example": "I have two cars.",
+          "img": "w_car.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Touch your nose!"
+          "example": "Touch your nose!",
+          "img": "w_nose.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "apples",
           "zh": "苹果",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_apple.jpg"
         },
         {
           "word": "cars",
           "zh": "小汽车",
-          "example": "I have two cars."
+          "example": "I have two cars.",
+          "img": "w_car.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Touch your nose!"
+          "example": "Touch your nose!",
+          "img": "w_nose.jpg"
         },
         {
           "word": "like",
           "zh": "喜欢",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_like.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "apples",
           "zh": "苹果",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_apple.jpg"
         },
         {
           "word": "cars",
           "zh": "小汽车",
-          "example": "I have two cars."
+          "example": "I have two cars.",
+          "img": "w_car.jpg"
         },
         {
           "word": "nose",
           "zh": "鼻子",
-          "example": "Touch your nose!"
+          "example": "Touch your nose!",
+          "img": "w_nose.jpg"
         },
         {
           "word": "like",
           "zh": "喜欢",
-          "example": "I like apples."
+          "example": "I like apples.",
+          "img": "w_like.jpg"
         },
         {
           "word": "have",
           "zh": "有",
-          "example": "I have two cars."
+          "example": "I have two cars.",
+          "img": "w_have.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "apples",
         "ask": "Look! What's this?",
         "en": "I like apples.",
-        "zh": "看！这是什么？苹果"
+        "zh": "看！这是什么？苹果",
+        "img": "w_apple.jpg"
       },
       {
         "word": "cars",
         "ask": "Look! What's this?",
         "en": "I have two cars.",
-        "zh": "看！这是什么？小汽车"
+        "zh": "看！这是什么？小汽车",
+        "img": "w_car.jpg"
       },
       {
         "word": "nose",
         "ask": "Look! What's this?",
         "en": "Touch your nose!",
-        "zh": "看！这是什么？鼻子"
+        "zh": "看！这是什么？鼻子",
+        "img": "w_nose.jpg"
       },
       {
         "word": "like",
         "ask": "Look! What's this?",
         "en": "I like apples.",
-        "zh": "看！这是什么？喜欢"
+        "zh": "看！这是什么？喜欢",
+        "img": "w_like.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

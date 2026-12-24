@@ -57,17 +57,20 @@
         {
           "word": "touch",
           "zh": "摸",
-          "example": "Touch your nose."
+          "example": "Touch your nose.",
+          "img": "w_touch.jpg"
         },
         {
           "word": "clap",
           "zh": "拍手",
-          "example": "Clap your hands!"
+          "example": "Clap your hands!",
+          "img": "w_clap.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "Jump! Jump!"
+          "example": "Jump! Jump!",
+          "img": "w_jump.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "touch",
           "zh": "摸",
-          "example": "Touch your nose."
+          "example": "Touch your nose.",
+          "img": "w_touch.jpg"
         },
         {
           "word": "clap",
           "zh": "拍手",
-          "example": "Clap your hands!"
+          "example": "Clap your hands!",
+          "img": "w_clap.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "Jump! Jump!"
+          "example": "Jump! Jump!",
+          "img": "w_jump.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "touch",
           "zh": "摸",
-          "example": "Touch your nose."
+          "example": "Touch your nose.",
+          "img": "w_touch.jpg"
         },
         {
           "word": "clap",
           "zh": "拍手",
-          "example": "Clap your hands!"
+          "example": "Clap your hands!",
+          "img": "w_clap.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "Jump! Jump!"
+          "example": "Jump! Jump!",
+          "img": "w_jump.jpg"
         },
         {
           "word": "turn around",
           "zh": "转一圈",
-          "example": "Turn around!"
+          "example": "Turn around!",
+          "img": "w_turn_around.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "touch",
           "zh": "摸",
-          "example": "Touch your nose."
+          "example": "Touch your nose.",
+          "img": "w_touch.jpg"
         },
         {
           "word": "clap",
           "zh": "拍手",
-          "example": "Clap your hands!"
+          "example": "Clap your hands!",
+          "img": "w_clap.jpg"
         },
         {
           "word": "jump",
           "zh": "跳",
-          "example": "Jump! Jump!"
+          "example": "Jump! Jump!",
+          "img": "w_jump.jpg"
         },
         {
           "word": "turn around",
           "zh": "转一圈",
-          "example": "Turn around!"
+          "example": "Turn around!",
+          "img": "w_turn_around.jpg"
         },
         {
           "word": "fly",
           "zh": "飞",
-          "example": "A bird can fly."
+          "example": "A bird can fly.",
+          "img": "w_fly.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "touch",
         "ask": "Look! What's this?",
         "en": "Touch your nose.",
-        "zh": "看！这是什么？摸"
+        "zh": "看！这是什么？摸",
+        "img": "w_touch.jpg"
       },
       {
         "word": "clap",
         "ask": "Look! What's this?",
         "en": "Clap your hands!",
-        "zh": "看！这是什么？拍手"
+        "zh": "看！这是什么？拍手",
+        "img": "w_clap.jpg"
       },
       {
         "word": "jump",
         "ask": "Look! What's this?",
         "en": "Jump! Jump!",
-        "zh": "看！这是什么？跳"
+        "zh": "看！这是什么？跳",
+        "img": "w_jump.jpg"
       },
       {
         "word": "turn around",
         "ask": "Look! What's this?",
         "en": "Turn around!",
-        "zh": "看！这是什么？转一圈"
+        "zh": "看！这是什么？转一圈",
+        "img": "w_turn_around.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

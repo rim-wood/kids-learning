@@ -57,17 +57,20 @@
         {
           "word": "sunny",
           "zh": "晴天",
-          "example": "It's sunny today."
+          "example": "It's sunny today.",
+          "img": "w_sunny.jpg"
         },
         {
           "word": "rainy",
           "zh": "雨天",
-          "example": "It's rainy."
+          "example": "It's rainy.",
+          "img": "w_rainy.jpg"
         },
         {
           "word": "windy",
           "zh": "刮风",
-          "example": "It's windy."
+          "example": "It's windy.",
+          "img": "w_windy.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "sunny",
           "zh": "晴天",
-          "example": "It's sunny today."
+          "example": "It's sunny today.",
+          "img": "w_sunny.jpg"
         },
         {
           "word": "rainy",
           "zh": "雨天",
-          "example": "It's rainy."
+          "example": "It's rainy.",
+          "img": "w_rainy.jpg"
         },
         {
           "word": "windy",
           "zh": "刮风",
-          "example": "It's windy."
+          "example": "It's windy.",
+          "img": "w_windy.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "sunny",
           "zh": "晴天",
-          "example": "It's sunny today."
+          "example": "It's sunny today.",
+          "img": "w_sunny.jpg"
         },
         {
           "word": "rainy",
           "zh": "雨天",
-          "example": "It's rainy."
+          "example": "It's rainy.",
+          "img": "w_rainy.jpg"
         },
         {
           "word": "windy",
           "zh": "刮风",
-          "example": "It's windy."
+          "example": "It's windy.",
+          "img": "w_windy.jpg"
         },
         {
           "word": "cloudy",
           "zh": "多云",
-          "example": "It's cloudy."
+          "example": "It's cloudy.",
+          "img": "w_cloudy.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "sunny",
           "zh": "晴天",
-          "example": "It's sunny today."
+          "example": "It's sunny today.",
+          "img": "w_sunny.jpg"
         },
         {
           "word": "rainy",
           "zh": "雨天",
-          "example": "It's rainy."
+          "example": "It's rainy.",
+          "img": "w_rainy.jpg"
         },
         {
           "word": "windy",
           "zh": "刮风",
-          "example": "It's windy."
+          "example": "It's windy.",
+          "img": "w_windy.jpg"
         },
         {
           "word": "cloudy",
           "zh": "多云",
-          "example": "It's cloudy."
+          "example": "It's cloudy.",
+          "img": "w_cloudy.jpg"
         },
         {
           "word": "weather",
           "zh": "天气",
-          "example": "How's the weather?"
+          "example": "How's the weather?",
+          "img": "w_weather.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "sunny",
         "ask": "Look! What's this?",
         "en": "It's sunny today.",
-        "zh": "看！这是什么？晴天"
+        "zh": "看！这是什么？晴天",
+        "img": "w_sunny.jpg"
       },
       {
         "word": "rainy",
         "ask": "Look! What's this?",
         "en": "It's rainy.",
-        "zh": "看！这是什么？雨天"
+        "zh": "看！这是什么？雨天",
+        "img": "w_rainy.jpg"
       },
       {
         "word": "windy",
         "ask": "Look! What's this?",
         "en": "It's windy.",
-        "zh": "看！这是什么？刮风"
+        "zh": "看！这是什么？刮风",
+        "img": "w_windy.jpg"
       },
       {
         "word": "cloudy",
         "ask": "Look! What's this?",
         "en": "It's cloudy.",
-        "zh": "看！这是什么？多云"
+        "zh": "看！这是什么？多云",
+        "img": "w_cloudy.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

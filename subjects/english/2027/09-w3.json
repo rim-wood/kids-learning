@@ -57,17 +57,20 @@
         {
           "word": "let's",
           "zh": "让我们",
-          "example": "Let's go by bus!"
+          "example": "Let's go by bus!",
+          "img": "w_lets.jpg"
         },
         {
           "word": "by",
           "zh": "乘坐（方式）",
-          "example": "by car / by bus"
+          "example": "by car / by bus",
+          "img": "w_by.jpg"
         },
         {
           "word": "bus",
           "zh": "公交车",
-          "example": "Let's go by bus."
+          "example": "Let's go by bus.",
+          "img": "w_bus.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "let's",
           "zh": "让我们",
-          "example": "Let's go by bus!"
+          "example": "Let's go by bus!",
+          "img": "w_lets.jpg"
         },
         {
           "word": "by",
           "zh": "乘坐（方式）",
-          "example": "by car / by bus"
+          "example": "by car / by bus",
+          "img": "w_by.jpg"
         },
         {
           "word": "bus",
           "zh": "公交车",
-          "example": "Let's go by bus."
+          "example": "Let's go by bus.",
+          "img": "w_bus.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "let's",
           "zh": "让我们",
-          "example": "Let's go by bus!"
+          "example": "Let's go by bus!",
+          "img": "w_lets.jpg"
         },
         {
           "word": "by",
           "zh": "乘坐（方式）",
-          "example": "by car / by bus"
+          "example": "by car / by bus",
+          "img": "w_by.jpg"
         },
         {
           "word": "bus",
           "zh": "公交车",
-          "example": "Let's go by bus."
+          "example": "Let's go by bus.",
+          "img": "w_bus.jpg"
         },
         {
           "word": "ticket",
           "zh": "车票",
-          "example": "A ticket, please."
+          "example": "A ticket, please.",
+          "img": "w_ticket.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "let's",
           "zh": "让我们",
-          "example": "Let's go by bus!"
+          "example": "Let's go by bus!",
+          "img": "w_lets.jpg"
         },
         {
           "word": "by",
           "zh": "乘坐（方式）",
-          "example": "by car / by bus"
+          "example": "by car / by bus",
+          "img": "w_by.jpg"
         },
         {
           "word": "bus",
           "zh": "公交车",
-          "example": "Let's go by bus."
+          "example": "Let's go by bus.",
+          "img": "w_bus.jpg"
         },
         {
           "word": "ticket",
           "zh": "车票",
-          "example": "A ticket, please."
+          "example": "A ticket, please.",
+          "img": "w_ticket.jpg"
         },
         {
           "word": "train",
           "zh": "火车",
-          "example": "Let's go by train."
+          "example": "Let's go by train.",
+          "img": "w_train.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "let's",
         "ask": "Look! What's this?",
         "en": "Let's go by bus!",
-        "zh": "看！这是什么？让我们"
+        "zh": "看！这是什么？让我们",
+        "img": "w_lets.jpg"
       },
       {
         "word": "by",
         "ask": "Look! What's this?",
         "en": "by car / by bus",
-        "zh": "看！这是什么？乘坐（方式）"
+        "zh": "看！这是什么？乘坐（方式）",
+        "img": "w_by.jpg"
       },
       {
         "word": "bus",
         "ask": "Look! What's this?",
         "en": "Let's go by bus.",
-        "zh": "看！这是什么？公交车"
+        "zh": "看！这是什么？公交车",
+        "img": "w_bus.jpg"
       },
       {
         "word": "ticket",
         "ask": "Look! What's this?",
         "en": "A ticket, please.",
-        "zh": "看！这是什么？车票"
+        "zh": "看！这是什么？车票",
+        "img": "w_ticket.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

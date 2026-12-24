@@ -57,17 +57,20 @@
         {
           "word": "how are you",
           "zh": "你好吗",
-          "example": "How are you?"
+          "example": "How are you?",
+          "img": "w_how_are_you.jpg"
         },
         {
           "word": "hello",
           "zh": "你好",
-          "example": "Hello! How are you?"
+          "example": "Hello! How are you?",
+          "img": "w_hello.jpg"
         },
         {
           "word": "OK",
           "zh": "还好",
-          "example": "I'm OK."
+          "example": "I'm OK.",
+          "img": "w_ok.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "how are you",
           "zh": "你好吗",
-          "example": "How are you?"
+          "example": "How are you?",
+          "img": "w_how_are_you.jpg"
         },
         {
           "word": "hello",
           "zh": "你好",
-          "example": "Hello! How are you?"
+          "example": "Hello! How are you?",
+          "img": "w_hello.jpg"
         },
         {
           "word": "OK",
           "zh": "还好",
-          "example": "I'm OK."
+          "example": "I'm OK.",
+          "img": "w_ok.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "how are you",
           "zh": "你好吗",
-          "example": "How are you?"
+          "example": "How are you?",
+          "img": "w_how_are_you.jpg"
         },
         {
           "word": "hello",
           "zh": "你好",
-          "example": "Hello! How are you?"
+          "example": "Hello! How are you?",
+          "img": "w_hello.jpg"
         },
         {
           "word": "OK",
           "zh": "还好",
-          "example": "I'm OK."
+          "example": "I'm OK.",
+          "img": "w_ok.jpg"
         },
         {
           "word": "happy",
           "zh": "开心",
-          "example": "I'm happy."
+          "example": "I'm happy.",
+          "img": "w_happy.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "how are you",
           "zh": "你好吗",
-          "example": "How are you?"
+          "example": "How are you?",
+          "img": "w_how_are_you.jpg"
         },
         {
           "word": "hello",
           "zh": "你好",
-          "example": "Hello! How are you?"
+          "example": "Hello! How are you?",
+          "img": "w_hello.jpg"
         },
         {
           "word": "OK",
           "zh": "还好",
-          "example": "I'm OK."
+          "example": "I'm OK.",
+          "img": "w_ok.jpg"
         },
         {
           "word": "happy",
           "zh": "开心",
-          "example": "I'm happy."
+          "example": "I'm happy.",
+          "img": "w_happy.jpg"
         },
         {
           "word": "tired",
           "zh": "累",
-          "example": "I'm tired."
+          "example": "I'm tired.",
+          "img": "w_tired.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "how are you",
         "ask": "Look! What's this?",
         "en": "How are you?",
-        "zh": "看！这是什么？你好吗"
+        "zh": "看！这是什么？你好吗",
+        "img": "w_how_are_you.jpg"
       },
       {
         "word": "hello",
         "ask": "Look! What's this?",
         "en": "Hello! How are you?",
-        "zh": "看！这是什么？你好"
+        "zh": "看！这是什么？你好",
+        "img": "w_hello.jpg"
       },
       {
         "word": "OK",
         "ask": "Look! What's this?",
         "en": "I'm OK.",
-        "zh": "看！这是什么？还好"
+        "zh": "看！这是什么？还好",
+        "img": "w_ok.jpg"
       },
       {
         "word": "happy",
         "ask": "Look! What's this?",
         "en": "I'm happy.",
-        "zh": "看！这是什么？开心"
+        "zh": "看！这是什么？开心",
+        "img": "w_happy.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

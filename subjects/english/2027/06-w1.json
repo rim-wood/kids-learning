@@ -57,17 +57,20 @@
         {
           "word": "shirt",
           "zh": "衬衫",
-          "example": "My shirt."
+          "example": "My shirt.",
+          "img": "w_shirt.jpg"
         },
         {
           "word": "shoes",
           "zh": "鞋子",
-          "example": "Put on your shoes."
+          "example": "Put on your shoes.",
+          "img": "w_shoes.jpg"
         },
         {
           "word": "hat",
           "zh": "帽子",
-          "example": "Put on the hat."
+          "example": "Put on the hat.",
+          "img": "w_hat.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "shirt",
           "zh": "衬衫",
-          "example": "My shirt."
+          "example": "My shirt.",
+          "img": "w_shirt.jpg"
         },
         {
           "word": "shoes",
           "zh": "鞋子",
-          "example": "Put on your shoes."
+          "example": "Put on your shoes.",
+          "img": "w_shoes.jpg"
         },
         {
           "word": "hat",
           "zh": "帽子",
-          "example": "Put on the hat."
+          "example": "Put on the hat.",
+          "img": "w_hat.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "shirt",
           "zh": "衬衫",
-          "example": "My shirt."
+          "example": "My shirt.",
+          "img": "w_shirt.jpg"
         },
         {
           "word": "shoes",
           "zh": "鞋子",
-          "example": "Put on your shoes."
+          "example": "Put on your shoes.",
+          "img": "w_shoes.jpg"
         },
         {
           "word": "hat",
           "zh": "帽子",
-          "example": "Put on the hat."
+          "example": "Put on the hat.",
+          "img": "w_hat.jpg"
         },
         {
           "word": "socks",
           "zh": "袜子",
-          "example": "Two red socks!"
+          "example": "Two red socks!",
+          "img": "w_socks.jpg"
         }
       ],
       "sentences": [
@@ -312,27 +322,32 @@
         {
           "word": "shirt",
           "zh": "衬衫",
-          "example": "My shirt."
+          "example": "My shirt.",
+          "img": "w_shirt.jpg"
         },
         {
           "word": "shoes",
           "zh": "鞋子",
-          "example": "Put on your shoes."
+          "example": "Put on your shoes.",
+          "img": "w_shoes.jpg"
         },
         {
           "word": "hat",
           "zh": "帽子",
-          "example": "Put on the hat."
+          "example": "Put on the hat.",
+          "img": "w_hat.jpg"
         },
         {
           "word": "socks",
           "zh": "袜子",
-          "example": "Two red socks!"
+          "example": "Two red socks!",
+          "img": "w_socks.jpg"
         },
         {
           "word": "coat",
           "zh": "外套",
-          "example": "Where's your coat?"
+          "example": "Where's your coat?",
+          "img": "w_coat.jpg"
         }
       ],
       "sentences": [
@@ -424,25 +439,29 @@
         "word": "shirt",
         "ask": "Look! What's this?",
         "en": "My shirt.",
-        "zh": "看！这是什么？衬衫"
+        "zh": "看！这是什么？衬衫",
+        "img": "w_shirt.jpg"
       },
       {
         "word": "shoes",
         "ask": "Look! What's this?",
         "en": "Put on your shoes.",
-        "zh": "看！这是什么？鞋子"
+        "zh": "看！这是什么？鞋子",
+        "img": "w_shoes.jpg"
       },
       {
         "word": "hat",
         "ask": "Look! What's this?",
         "en": "Put on the hat.",
-        "zh": "看！这是什么？帽子"
+        "zh": "看！这是什么？帽子",
+        "img": "w_hat.jpg"
       },
       {
         "word": "socks",
         "ask": "Look! What's this?",
         "en": "Two red socks!",
-        "zh": "看！这是什么？袜子"
+        "zh": "看！这是什么？袜子",
+        "img": "w_socks.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

@@ -57,17 +57,20 @@
         {
           "word": "and",
           "zh": "和／并且",
-          "example": "A big tree and a small leaf."
+          "example": "A big tree and a small leaf.",
+          "img": "w_and.jpg"
         },
         {
           "word": "big",
           "zh": "大的",
-          "example": "I see a big tree."
+          "example": "I see a big tree.",
+          "img": "w_big.jpg"
         },
         {
           "word": "small",
           "zh": "小的",
-          "example": "I see a small leaf."
+          "example": "I see a small leaf.",
+          "img": "w_small.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "and",
           "zh": "和／并且",
-          "example": "A big tree and a small leaf."
+          "example": "A big tree and a small leaf.",
+          "img": "w_and.jpg"
         },
         {
           "word": "big",
           "zh": "大的",
-          "example": "I see a big tree."
+          "example": "I see a big tree.",
+          "img": "w_big.jpg"
         },
         {
           "word": "small",
           "zh": "小的",
-          "example": "I see a small leaf."
+          "example": "I see a small leaf.",
+          "img": "w_small.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "and",
           "zh": "和／并且",
-          "example": "A big tree and a small leaf."
+          "example": "A big tree and a small leaf.",
+          "img": "w_and.jpg"
         },
         {
           "word": "big",
           "zh": "大的",
-          "example": "I see a big tree."
+          "example": "I see a big tree.",
+          "img": "w_big.jpg"
         },
         {
           "word": "small",
           "zh": "小的",
-          "example": "I see a small leaf."
+          "example": "I see a small leaf.",
+          "img": "w_small.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "Under the tree."
+          "example": "Under the tree.",
+          "img": "w_under.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "and",
           "zh": "和／并且",
-          "example": "A big tree and a small leaf."
+          "example": "A big tree and a small leaf.",
+          "img": "w_and.jpg"
         },
         {
           "word": "big",
           "zh": "大的",
-          "example": "I see a big tree."
+          "example": "I see a big tree.",
+          "img": "w_big.jpg"
         },
         {
           "word": "small",
           "zh": "小的",
-          "example": "I see a small leaf."
+          "example": "I see a small leaf.",
+          "img": "w_small.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "Under the tree."
+          "example": "Under the tree.",
+          "img": "w_under.jpg"
         },
         {
           "word": "nature",
           "zh": "大自然",
-          "example": "My nature finds."
+          "example": "My nature finds.",
+          "img": "w_nature.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "and",
         "ask": "Look! What's this?",
         "en": "A big tree and a small leaf.",
-        "zh": "看！这是什么？和／并且"
+        "zh": "看！这是什么？和／并且",
+        "img": "w_and.jpg"
       },
       {
         "word": "big",
         "ask": "Look! What's this?",
         "en": "I see a big tree.",
-        "zh": "看！这是什么？大的"
+        "zh": "看！这是什么？大的",
+        "img": "w_big.jpg"
       },
       {
         "word": "small",
         "ask": "Look! What's this?",
         "en": "I see a small leaf.",
-        "zh": "看！这是什么？小的"
+        "zh": "看！这是什么？小的",
+        "img": "w_small.jpg"
       },
       {
         "word": "under",
         "ask": "Look! What's this?",
         "en": "Under the tree.",
-        "zh": "看！这是什么？在……下面"
+        "zh": "看！这是什么？在……下面",
+        "img": "w_under.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

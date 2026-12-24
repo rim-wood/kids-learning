@@ -57,17 +57,20 @@
         {
           "word": "sun",
           "zh": "太阳",
-          "example": "The sun is in the day."
+          "example": "The sun is in the day.",
+          "img": "w_sun.jpg"
         },
         {
           "word": "moon",
           "zh": "月亮",
-          "example": "I see the moon!"
+          "example": "I see the moon!",
+          "img": "w_moon.jpg"
         },
         {
           "word": "star",
           "zh": "星星",
-          "example": "A star at night."
+          "example": "A star at night.",
+          "img": "w_star.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "sun",
           "zh": "太阳",
-          "example": "The sun is in the day."
+          "example": "The sun is in the day.",
+          "img": "w_sun.jpg"
         },
         {
           "word": "moon",
           "zh": "月亮",
-          "example": "I see the moon!"
+          "example": "I see the moon!",
+          "img": "w_moon.jpg"
         },
         {
           "word": "star",
           "zh": "星星",
-          "example": "A star at night."
+          "example": "A star at night.",
+          "img": "w_star.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "sun",
           "zh": "太阳",
-          "example": "The sun is in the day."
+          "example": "The sun is in the day.",
+          "img": "w_sun.jpg"
         },
         {
           "word": "moon",
           "zh": "月亮",
-          "example": "I see the moon!"
+          "example": "I see the moon!",
+          "img": "w_moon.jpg"
         },
         {
           "word": "star",
           "zh": "星星",
-          "example": "A star at night."
+          "example": "A star at night.",
+          "img": "w_star.jpg"
         },
         {
           "word": "cloud",
           "zh": "云",
-          "example": "A white cloud."
+          "example": "A white cloud.",
+          "img": "w_cloud.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "sun",
           "zh": "太阳",
-          "example": "The sun is in the day."
+          "example": "The sun is in the day.",
+          "img": "w_sun.jpg"
         },
         {
           "word": "moon",
           "zh": "月亮",
-          "example": "I see the moon!"
+          "example": "I see the moon!",
+          "img": "w_moon.jpg"
         },
         {
           "word": "star",
           "zh": "星星",
-          "example": "A star at night."
+          "example": "A star at night.",
+          "img": "w_star.jpg"
         },
         {
           "word": "cloud",
           "zh": "云",
-          "example": "A white cloud."
+          "example": "A white cloud.",
+          "img": "w_cloud.jpg"
         },
         {
           "word": "night",
           "zh": "夜晚",
-          "example": "The moon is at night."
+          "example": "The moon is at night.",
+          "img": "w_night.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "sun",
         "ask": "Look! What's this?",
         "en": "The sun is in the day.",
-        "zh": "看！这是什么？太阳"
+        "zh": "看！这是什么？太阳",
+        "img": "w_sun.jpg"
       },
       {
         "word": "moon",
         "ask": "Look! What's this?",
         "en": "I see the moon!",
-        "zh": "看！这是什么？月亮"
+        "zh": "看！这是什么？月亮",
+        "img": "w_moon.jpg"
       },
       {
         "word": "star",
         "ask": "Look! What's this?",
         "en": "A star at night.",
-        "zh": "看！这是什么？星星"
+        "zh": "看！这是什么？星星",
+        "img": "w_star.jpg"
       },
       {
         "word": "cloud",
         "ask": "Look! What's this?",
         "en": "A white cloud.",
-        "zh": "看！这是什么？云"
+        "zh": "看！这是什么？云",
+        "img": "w_cloud.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

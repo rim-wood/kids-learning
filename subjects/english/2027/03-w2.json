@@ -57,17 +57,20 @@
         {
           "word": "arms",
           "zh": "手臂",
-          "example": "Show me your arms."
+          "example": "Show me your arms.",
+          "img": "w_arms.jpg"
         },
         {
           "word": "legs",
           "zh": "腿",
-          "example": "Move your legs."
+          "example": "Move your legs.",
+          "img": "w_legs.jpg"
         },
         {
           "word": "feet",
           "zh": "脚",
-          "example": "Where are your feet?"
+          "example": "Where are your feet?",
+          "img": "w_feet.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "arms",
           "zh": "手臂",
-          "example": "Show me your arms."
+          "example": "Show me your arms.",
+          "img": "w_arms.jpg"
         },
         {
           "word": "legs",
           "zh": "腿",
-          "example": "Move your legs."
+          "example": "Move your legs.",
+          "img": "w_legs.jpg"
         },
         {
           "word": "feet",
           "zh": "脚",
-          "example": "Where are your feet?"
+          "example": "Where are your feet?",
+          "img": "w_feet.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "arms",
           "zh": "手臂",
-          "example": "Show me your arms."
+          "example": "Show me your arms.",
+          "img": "w_arms.jpg"
         },
         {
           "word": "legs",
           "zh": "腿",
-          "example": "Move your legs."
+          "example": "Move your legs.",
+          "img": "w_legs.jpg"
         },
         {
           "word": "feet",
           "zh": "脚",
-          "example": "Where are your feet?"
+          "example": "Where are your feet?",
+          "img": "w_feet.jpg"
         },
         {
           "word": "ears",
           "zh": "耳朵",
-          "example": "Touch your ears."
+          "example": "Touch your ears.",
+          "img": "w_ears.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "arms",
           "zh": "手臂",
-          "example": "Show me your arms."
+          "example": "Show me your arms.",
+          "img": "w_arms.jpg"
         },
         {
           "word": "legs",
           "zh": "腿",
-          "example": "Move your legs."
+          "example": "Move your legs.",
+          "img": "w_legs.jpg"
         },
         {
           "word": "feet",
           "zh": "脚",
-          "example": "Where are your feet?"
+          "example": "Where are your feet?",
+          "img": "w_feet.jpg"
         },
         {
           "word": "ears",
           "zh": "耳朵",
-          "example": "Touch your ears."
+          "example": "Touch your ears.",
+          "img": "w_ears.jpg"
         },
         {
           "word": "shoulders",
           "zh": "肩膀",
-          "example": "Head, shoulders, knees and toes."
+          "example": "Head, shoulders, knees and toes.",
+          "img": "w_shoulders.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "arms",
         "ask": "Look! What's this?",
         "en": "Show me your arms.",
-        "zh": "看！这是什么？手臂"
+        "zh": "看！这是什么？手臂",
+        "img": "w_arms.jpg"
       },
       {
         "word": "legs",
         "ask": "Look! What's this?",
         "en": "Move your legs.",
-        "zh": "看！这是什么？腿"
+        "zh": "看！这是什么？腿",
+        "img": "w_legs.jpg"
       },
       {
         "word": "feet",
         "ask": "Look! What's this?",
         "en": "Where are your feet?",
-        "zh": "看！这是什么？脚"
+        "zh": "看！这是什么？脚",
+        "img": "w_feet.jpg"
       },
       {
         "word": "ears",
         "ask": "Look! What's this?",
         "en": "Touch your ears.",
-        "zh": "看！这是什么？耳朵"
+        "zh": "看！这是什么？耳朵",
+        "img": "w_ears.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

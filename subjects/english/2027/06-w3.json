@@ -57,17 +57,20 @@
         {
           "word": "put on",
           "zh": "穿上",
-          "example": "Put on your coat!"
+          "example": "Put on your coat!",
+          "img": "w_put_on.jpg"
         },
         {
           "word": "take off",
           "zh": "脱下",
-          "example": "Take off your hat."
+          "example": "Take off your hat.",
+          "img": "w_take_off.jpg"
         },
         {
           "word": "cold",
           "zh": "冷",
-          "example": "It's cold."
+          "example": "It's cold.",
+          "img": "w_cold.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "put on",
           "zh": "穿上",
-          "example": "Put on your coat!"
+          "example": "Put on your coat!",
+          "img": "w_put_on.jpg"
         },
         {
           "word": "take off",
           "zh": "脱下",
-          "example": "Take off your hat."
+          "example": "Take off your hat.",
+          "img": "w_take_off.jpg"
         },
         {
           "word": "cold",
           "zh": "冷",
-          "example": "It's cold."
+          "example": "It's cold.",
+          "img": "w_cold.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "put on",
           "zh": "穿上",
-          "example": "Put on your coat!"
+          "example": "Put on your coat!",
+          "img": "w_put_on.jpg"
         },
         {
           "word": "take off",
           "zh": "脱下",
-          "example": "Take off your hat."
+          "example": "Take off your hat.",
+          "img": "w_take_off.jpg"
         },
         {
           "word": "cold",
           "zh": "冷",
-          "example": "It's cold."
+          "example": "It's cold.",
+          "img": "w_cold.jpg"
         },
         {
           "word": "hot",
           "zh": "热",
-          "example": "It's hot."
+          "example": "It's hot.",
+          "img": "w_hot.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "put on",
           "zh": "穿上",
-          "example": "Put on your coat!"
+          "example": "Put on your coat!",
+          "img": "w_put_on.jpg"
         },
         {
           "word": "take off",
           "zh": "脱下",
-          "example": "Take off your hat."
+          "example": "Take off your hat.",
+          "img": "w_take_off.jpg"
         },
         {
           "word": "cold",
           "zh": "冷",
-          "example": "It's cold."
+          "example": "It's cold.",
+          "img": "w_cold.jpg"
         },
         {
           "word": "hot",
           "zh": "热",
-          "example": "It's hot."
+          "example": "It's hot.",
+          "img": "w_hot.jpg"
         },
         {
           "word": "coat",
           "zh": "外套",
-          "example": "Put on your coat."
+          "example": "Put on your coat.",
+          "img": "w_coat.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "put on",
         "ask": "Look! What's this?",
         "en": "Put on your coat!",
-        "zh": "看！这是什么？穿上"
+        "zh": "看！这是什么？穿上",
+        "img": "w_put_on.jpg"
       },
       {
         "word": "take off",
         "ask": "Look! What's this?",
         "en": "Take off your hat.",
-        "zh": "看！这是什么？脱下"
+        "zh": "看！这是什么？脱下",
+        "img": "w_take_off.jpg"
       },
       {
         "word": "cold",
         "ask": "Look! What's this?",
         "en": "It's cold.",
-        "zh": "看！这是什么？冷"
+        "zh": "看！这是什么？冷",
+        "img": "w_cold.jpg"
       },
       {
         "word": "hot",
         "ask": "Look! What's this?",
         "en": "It's hot.",
-        "zh": "看！这是什么？热"
+        "zh": "看！这是什么？热",
+        "img": "w_hot.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

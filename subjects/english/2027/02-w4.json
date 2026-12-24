@@ -62,12 +62,14 @@
         {
           "word": "two",
           "zh": "两个",
-          "example": "I have two red cars."
+          "example": "I have two red cars.",
+          "img": "w_two.jpg"
         },
         {
           "word": "cars",
           "zh": "小汽车（复数）",
-          "example": "Colour two cars red."
+          "example": "Colour two cars red.",
+          "img": "w_car.jpg"
         }
       ],
       "sentences": [
@@ -145,12 +147,14 @@
         {
           "word": "two",
           "zh": "两个",
-          "example": "I have two red cars."
+          "example": "I have two red cars.",
+          "img": "w_two.jpg"
         },
         {
           "word": "cars",
           "zh": "小汽车（复数）",
-          "example": "Colour two cars red."
+          "example": "Colour two cars red.",
+          "img": "w_car.jpg"
         }
       ],
       "sentences": [
@@ -225,18 +229,19 @@
         {
           "word": "two",
           "zh": "两个",
-          "example": "I have two red cars."
+          "example": "I have two red cars.",
+          "img": "w_two.jpg"
         },
         {
           "word": "cars",
           "zh": "小汽车（复数）",
-          "example": "Colour two cars red."
+          "example": "Colour two cars red.",
+          "img": "w_car.jpg"
         },
         {
           "word": "brown",
           "zh": "棕色",
-          "example": "Two brown dogs.",
-          "img": "bear.jpg"
+          "example": "Two brown dogs."
         }
       ],
       "sentences": [
@@ -314,23 +319,25 @@
         {
           "word": "two",
           "zh": "两个",
-          "example": "I have two red cars."
+          "example": "I have two red cars.",
+          "img": "w_two.jpg"
         },
         {
           "word": "cars",
           "zh": "小汽车（复数）",
-          "example": "Colour two cars red."
+          "example": "Colour two cars red.",
+          "img": "w_car.jpg"
         },
         {
           "word": "brown",
           "zh": "棕色",
-          "example": "Two brown dogs.",
-          "img": "bear.jpg"
+          "example": "Two brown dogs."
         },
         {
           "word": "things",
           "zh": "东西",
-          "example": "Two red things!"
+          "example": "Two red things!",
+          "img": "w_things.jpg"
         }
       ],
       "sentences": [
@@ -424,20 +431,21 @@
         "word": "two",
         "ask": "Look! What's this?",
         "en": "I have two red cars.",
-        "zh": "看！这是什么？两个"
+        "zh": "看！这是什么？两个",
+        "img": "w_two.jpg"
       },
       {
         "word": "cars",
         "ask": "Look! What's this?",
         "en": "Colour two cars red.",
-        "zh": "看！这是什么？小汽车（复数）"
+        "zh": "看！这是什么？小汽车（复数）",
+        "img": "w_car.jpg"
       },
       {
         "word": "brown",
         "ask": "Look! What's this?",
         "en": "Two brown dogs.",
-        "zh": "看！这是什么？棕色",
-        "img": "bear.jpg"
+        "zh": "看！这是什么？棕色"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

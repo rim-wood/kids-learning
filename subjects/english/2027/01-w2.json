@@ -57,17 +57,20 @@
         {
           "word": "cow",
           "zh": "奶牛",
-          "example": "A cow. Moo!"
+          "example": "A cow. Moo!",
+          "img": "w_cow.jpg"
         },
         {
           "word": "pig",
           "zh": "猪",
-          "example": "The pink pig."
+          "example": "The pink pig.",
+          "img": "w_pig.jpg"
         },
         {
           "word": "duck",
           "zh": "鸭子",
-          "example": "A white duck."
+          "example": "A white duck.",
+          "img": "w_duck.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "cow",
           "zh": "奶牛",
-          "example": "A cow. Moo!"
+          "example": "A cow. Moo!",
+          "img": "w_cow.jpg"
         },
         {
           "word": "pig",
           "zh": "猪",
-          "example": "The pink pig."
+          "example": "The pink pig.",
+          "img": "w_pig.jpg"
         },
         {
           "word": "duck",
           "zh": "鸭子",
-          "example": "A white duck."
+          "example": "A white duck.",
+          "img": "w_duck.jpg"
         }
       ],
       "sentences": [
@@ -220,17 +226,20 @@
         {
           "word": "cow",
           "zh": "奶牛",
-          "example": "A cow. Moo!"
+          "example": "A cow. Moo!",
+          "img": "w_cow.jpg"
         },
         {
           "word": "pig",
           "zh": "猪",
-          "example": "The pink pig."
+          "example": "The pink pig.",
+          "img": "w_pig.jpg"
         },
         {
           "word": "duck",
           "zh": "鸭子",
-          "example": "A white duck."
+          "example": "A white duck.",
+          "img": "w_duck.jpg"
         },
         {
           "word": "pink",
@@ -312,17 +321,20 @@
         {
           "word": "cow",
           "zh": "奶牛",
-          "example": "A cow. Moo!"
+          "example": "A cow. Moo!",
+          "img": "w_cow.jpg"
         },
         {
           "word": "pig",
           "zh": "猪",
-          "example": "The pink pig."
+          "example": "The pink pig.",
+          "img": "w_pig.jpg"
         },
         {
           "word": "duck",
           "zh": "鸭子",
-          "example": "A white duck."
+          "example": "A white duck.",
+          "img": "w_duck.jpg"
         },
         {
           "word": "pink",
@@ -332,7 +344,8 @@
         {
           "word": "moo",
           "zh": "哞（牛叫声）",
-          "example": "Which one says moo?"
+          "example": "Which one says moo?",
+          "img": "w_moo.jpg"
         }
       ],
       "sentences": [
@@ -424,19 +437,22 @@
         "word": "cow",
         "ask": "Look! What's this?",
         "en": "A cow. Moo!",
-        "zh": "看！这是什么？奶牛"
+        "zh": "看！这是什么？奶牛",
+        "img": "w_cow.jpg"
       },
       {
         "word": "pig",
         "ask": "Look! What's this?",
         "en": "The pink pig.",
-        "zh": "看！这是什么？猪"
+        "zh": "看！这是什么？猪",
+        "img": "w_pig.jpg"
       },
       {
         "word": "duck",
         "ask": "Look! What's this?",
         "en": "A white duck.",
-        "zh": "看！这是什么？鸭子"
+        "zh": "看！这是什么？鸭子",
+        "img": "w_duck.jpg"
       },
       {
         "word": "pink",

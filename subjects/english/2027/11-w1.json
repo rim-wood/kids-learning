@@ -57,7 +57,8 @@
         {
           "word": "rabbit",
           "zh": "兔子",
-          "example": "The rabbit can run!"
+          "example": "The rabbit can run!",
+          "img": "w_rabbit.jpg"
         },
         {
           "word": "bird",
@@ -68,7 +69,8 @@
         {
           "word": "run",
           "zh": "跑",
-          "example": "The rabbit can run!"
+          "example": "The rabbit can run!",
+          "img": "w_run.jpg"
         }
       ],
       "sentences": [
@@ -141,7 +143,8 @@
         {
           "word": "rabbit",
           "zh": "兔子",
-          "example": "The rabbit can run!"
+          "example": "The rabbit can run!",
+          "img": "w_rabbit.jpg"
         },
         {
           "word": "bird",
@@ -152,7 +155,8 @@
         {
           "word": "run",
           "zh": "跑",
-          "example": "The rabbit can run!"
+          "example": "The rabbit can run!",
+          "img": "w_run.jpg"
         }
       ],
       "sentences": [
@@ -222,7 +226,8 @@
         {
           "word": "rabbit",
           "zh": "兔子",
-          "example": "The rabbit can run!"
+          "example": "The rabbit can run!",
+          "img": "w_rabbit.jpg"
         },
         {
           "word": "bird",
@@ -233,12 +238,14 @@
         {
           "word": "run",
           "zh": "跑",
-          "example": "The rabbit can run!"
+          "example": "The rabbit can run!",
+          "img": "w_run.jpg"
         },
         {
           "word": "fly",
           "zh": "飞",
-          "example": "A bird can fly."
+          "example": "A bird can fly.",
+          "img": "w_fly.jpg"
         }
       ],
       "sentences": [
@@ -311,7 +318,8 @@
         {
           "word": "rabbit",
           "zh": "兔子",
-          "example": "The rabbit can run!"
+          "example": "The rabbit can run!",
+          "img": "w_rabbit.jpg"
         },
         {
           "word": "bird",
@@ -322,17 +330,20 @@
         {
           "word": "run",
           "zh": "跑",
-          "example": "The rabbit can run!"
+          "example": "The rabbit can run!",
+          "img": "w_run.jpg"
         },
         {
           "word": "fly",
           "zh": "飞",
-          "example": "A bird can fly."
+          "example": "A bird can fly.",
+          "img": "w_fly.jpg"
         },
         {
           "word": "story",
           "zh": "故事",
-          "example": "An animal story."
+          "example": "An animal story.",
+          "img": "w_story.jpg"
         }
       ],
       "sentences": [
@@ -420,7 +431,8 @@
         "word": "rabbit",
         "ask": "Look! What's this?",
         "en": "The rabbit can run!",
-        "zh": "看！这是什么？兔子"
+        "zh": "看！这是什么？兔子",
+        "img": "w_rabbit.jpg"
       },
       {
         "word": "bird",
@@ -433,13 +445,15 @@
         "word": "run",
         "ask": "Look! What's this?",
         "en": "The rabbit can run!",
-        "zh": "看！这是什么？跑"
+        "zh": "看！这是什么？跑",
+        "img": "w_run.jpg"
       },
       {
         "word": "fly",
         "ask": "Look! What's this?",
         "en": "A bird can fly.",
-        "zh": "看！这是什么？飞"
+        "zh": "看！这是什么？飞",
+        "img": "w_fly.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

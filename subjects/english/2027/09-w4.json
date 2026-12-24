@@ -57,17 +57,20 @@
         {
           "word": "bridge",
           "zh": "桥",
-          "example": "The car is under the bridge!"
+          "example": "The car is under the bridge!",
+          "img": "w_bridge.jpg"
         },
         {
           "word": "station",
           "zh": "站",
-          "example": "It's at the number station!"
+          "example": "It's at the number station!",
+          "img": "w_station.jpg"
         },
         {
           "word": "colour station",
           "zh": "颜色站",
-          "example": "A red station."
+          "example": "A red station.",
+          "img": "w_colour_station.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "bridge",
           "zh": "桥",
-          "example": "The car is under the bridge!"
+          "example": "The car is under the bridge!",
+          "img": "w_bridge.jpg"
         },
         {
           "word": "station",
           "zh": "站",
-          "example": "It's at the number station!"
+          "example": "It's at the number station!",
+          "img": "w_station.jpg"
         },
         {
           "word": "colour station",
           "zh": "颜色站",
-          "example": "A red station."
+          "example": "A red station.",
+          "img": "w_colour_station.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "bridge",
           "zh": "桥",
-          "example": "The car is under the bridge!"
+          "example": "The car is under the bridge!",
+          "img": "w_bridge.jpg"
         },
         {
           "word": "station",
           "zh": "站",
-          "example": "It's at the number station!"
+          "example": "It's at the number station!",
+          "img": "w_station.jpg"
         },
         {
           "word": "colour station",
           "zh": "颜色站",
-          "example": "A red station."
+          "example": "A red station.",
+          "img": "w_colour_station.jpg"
         },
         {
           "word": "number station",
           "zh": "数字站",
-          "example": "Station three!"
+          "example": "Station three!",
+          "img": "w_number_station.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "bridge",
           "zh": "桥",
-          "example": "The car is under the bridge!"
+          "example": "The car is under the bridge!",
+          "img": "w_bridge.jpg"
         },
         {
           "word": "station",
           "zh": "站",
-          "example": "It's at the number station!"
+          "example": "It's at the number station!",
+          "img": "w_station.jpg"
         },
         {
           "word": "colour station",
           "zh": "颜色站",
-          "example": "A red station."
+          "example": "A red station.",
+          "img": "w_colour_station.jpg"
         },
         {
           "word": "number station",
           "zh": "数字站",
-          "example": "Station three!"
+          "example": "Station three!",
+          "img": "w_number_station.jpg"
         },
         {
           "word": "animal station",
           "zh": "动物站",
-          "example": "A brown dog!"
+          "example": "A brown dog!",
+          "img": "w_animal_station.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "bridge",
         "ask": "Look! What's this?",
         "en": "The car is under the bridge!",
-        "zh": "看！这是什么？桥"
+        "zh": "看！这是什么？桥",
+        "img": "w_bridge.jpg"
       },
       {
         "word": "station",
         "ask": "Look! What's this?",
         "en": "It's at the number station!",
-        "zh": "看！这是什么？站"
+        "zh": "看！这是什么？站",
+        "img": "w_station.jpg"
       },
       {
         "word": "colour station",
         "ask": "Look! What's this?",
         "en": "A red station.",
-        "zh": "看！这是什么？颜色站"
+        "zh": "看！这是什么？颜色站",
+        "img": "w_colour_station.jpg"
       },
       {
         "word": "number station",
         "ask": "Look! What's this?",
         "en": "Station three!",
-        "zh": "看！这是什么？数字站"
+        "zh": "看！这是什么？数字站",
+        "img": "w_number_station.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

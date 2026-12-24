@@ -57,17 +57,20 @@
         {
           "word": "bread",
           "zh": "面包",
-          "example": "This is bread."
+          "example": "This is bread.",
+          "img": "w_bread.jpg"
         },
         {
           "word": "egg",
           "zh": "鸡蛋",
-          "example": "Show me the egg."
+          "example": "Show me the egg.",
+          "img": "w_egg.jpg"
         },
         {
           "word": "milk",
           "zh": "牛奶",
-          "example": "Here's your milk."
+          "example": "Here's your milk.",
+          "img": "w_milk.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "bread",
           "zh": "面包",
-          "example": "This is bread."
+          "example": "This is bread.",
+          "img": "w_bread.jpg"
         },
         {
           "word": "egg",
           "zh": "鸡蛋",
-          "example": "Show me the egg."
+          "example": "Show me the egg.",
+          "img": "w_egg.jpg"
         },
         {
           "word": "milk",
           "zh": "牛奶",
-          "example": "Here's your milk."
+          "example": "Here's your milk.",
+          "img": "w_milk.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "bread",
           "zh": "面包",
-          "example": "This is bread."
+          "example": "This is bread.",
+          "img": "w_bread.jpg"
         },
         {
           "word": "egg",
           "zh": "鸡蛋",
-          "example": "Show me the egg."
+          "example": "Show me the egg.",
+          "img": "w_egg.jpg"
         },
         {
           "word": "milk",
           "zh": "牛奶",
-          "example": "Here's your milk."
+          "example": "Here's your milk.",
+          "img": "w_milk.jpg"
         },
         {
           "word": "rice",
           "zh": "米饭",
-          "example": "I have rice."
+          "example": "I have rice.",
+          "img": "w_rice.jpg"
         }
       ],
       "sentences": [
@@ -312,27 +322,32 @@
         {
           "word": "bread",
           "zh": "面包",
-          "example": "This is bread."
+          "example": "This is bread.",
+          "img": "w_bread.jpg"
         },
         {
           "word": "egg",
           "zh": "鸡蛋",
-          "example": "Show me the egg."
+          "example": "Show me the egg.",
+          "img": "w_egg.jpg"
         },
         {
           "word": "milk",
           "zh": "牛奶",
-          "example": "Here's your milk."
+          "example": "Here's your milk.",
+          "img": "w_milk.jpg"
         },
         {
           "word": "rice",
           "zh": "米饭",
-          "example": "I have rice."
+          "example": "I have rice.",
+          "img": "w_rice.jpg"
         },
         {
           "word": "breakfast",
           "zh": "早餐",
-          "example": "I have milk and bread."
+          "example": "I have milk and bread.",
+          "img": "w_breakfast.jpg"
         }
       ],
       "sentences": [
@@ -424,25 +439,29 @@
         "word": "bread",
         "ask": "Look! What's this?",
         "en": "This is bread.",
-        "zh": "看！这是什么？面包"
+        "zh": "看！这是什么？面包",
+        "img": "w_bread.jpg"
       },
       {
         "word": "egg",
         "ask": "Look! What's this?",
         "en": "Show me the egg.",
-        "zh": "看！这是什么？鸡蛋"
+        "zh": "看！这是什么？鸡蛋",
+        "img": "w_egg.jpg"
       },
       {
         "word": "milk",
         "ask": "Look! What's this?",
         "en": "Here's your milk.",
-        "zh": "看！这是什么？牛奶"
+        "zh": "看！这是什么？牛奶",
+        "img": "w_milk.jpg"
       },
       {
         "word": "rice",
         "ask": "Look! What's this?",
         "en": "I have rice.",
-        "zh": "看！这是什么？米饭"
+        "zh": "看！这是什么？米饭",
+        "img": "w_rice.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

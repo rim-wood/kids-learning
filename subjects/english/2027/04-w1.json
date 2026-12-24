@@ -57,17 +57,20 @@
         {
           "word": "apple",
           "zh": "苹果",
-          "example": "A red apple."
+          "example": "A red apple.",
+          "img": "w_apple.jpg"
         },
         {
           "word": "banana",
           "zh": "香蕉",
-          "example": "A banana."
+          "example": "A banana.",
+          "img": "w_banana.jpg"
         },
         {
           "word": "orange",
           "zh": "橙子",
-          "example": "An orange."
+          "example": "An orange.",
+          "img": "w_orange.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "apple",
           "zh": "苹果",
-          "example": "A red apple."
+          "example": "A red apple.",
+          "img": "w_apple.jpg"
         },
         {
           "word": "banana",
           "zh": "香蕉",
-          "example": "A banana."
+          "example": "A banana.",
+          "img": "w_banana.jpg"
         },
         {
           "word": "orange",
           "zh": "橙子",
-          "example": "An orange."
+          "example": "An orange.",
+          "img": "w_orange.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "apple",
           "zh": "苹果",
-          "example": "A red apple."
+          "example": "A red apple.",
+          "img": "w_apple.jpg"
         },
         {
           "word": "banana",
           "zh": "香蕉",
-          "example": "A banana."
+          "example": "A banana.",
+          "img": "w_banana.jpg"
         },
         {
           "word": "orange",
           "zh": "橙子",
-          "example": "An orange."
+          "example": "An orange.",
+          "img": "w_orange.jpg"
         },
         {
           "word": "pear",
           "zh": "梨",
-          "example": "A pear."
+          "example": "A pear.",
+          "img": "w_pear.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "apple",
           "zh": "苹果",
-          "example": "A red apple."
+          "example": "A red apple.",
+          "img": "w_apple.jpg"
         },
         {
           "word": "banana",
           "zh": "香蕉",
-          "example": "A banana."
+          "example": "A banana.",
+          "img": "w_banana.jpg"
         },
         {
           "word": "orange",
           "zh": "橙子",
-          "example": "An orange."
+          "example": "An orange.",
+          "img": "w_orange.jpg"
         },
         {
           "word": "pear",
           "zh": "梨",
-          "example": "A pear."
+          "example": "A pear.",
+          "img": "w_pear.jpg"
         },
         {
           "word": "fruit",
           "zh": "水果",
-          "example": "One apple, two oranges!"
+          "example": "One apple, two oranges!",
+          "img": "w_fruit.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "apple",
         "ask": "Look! What's this?",
         "en": "A red apple.",
-        "zh": "看！这是什么？苹果"
+        "zh": "看！这是什么？苹果",
+        "img": "w_apple.jpg"
       },
       {
         "word": "banana",
         "ask": "Look! What's this?",
         "en": "A banana.",
-        "zh": "看！这是什么？香蕉"
+        "zh": "看！这是什么？香蕉",
+        "img": "w_banana.jpg"
       },
       {
         "word": "orange",
         "ask": "Look! What's this?",
         "en": "An orange.",
-        "zh": "看！这是什么？橙子"
+        "zh": "看！这是什么？橙子",
+        "img": "w_orange.jpg"
       },
       {
         "word": "pear",
         "ask": "Look! What's this?",
         "en": "A pear.",
-        "zh": "看！这是什么？梨"
+        "zh": "看！这是什么？梨",
+        "img": "w_pear.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

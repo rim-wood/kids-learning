@@ -57,17 +57,20 @@
         {
           "word": "six",
           "zh": "六",
-          "example": "I have six blocks."
+          "example": "I have six blocks.",
+          "img": "w_six.jpg"
         },
         {
           "word": "seven",
           "zh": "七",
-          "example": "Seven cars."
+          "example": "Seven cars.",
+          "img": "w_seven.jpg"
         },
         {
           "word": "eight",
           "zh": "八",
-          "example": "Eight blocks."
+          "example": "Eight blocks.",
+          "img": "w_eight.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "six",
           "zh": "六",
-          "example": "I have six blocks."
+          "example": "I have six blocks.",
+          "img": "w_six.jpg"
         },
         {
           "word": "seven",
           "zh": "七",
-          "example": "Seven cars."
+          "example": "Seven cars.",
+          "img": "w_seven.jpg"
         },
         {
           "word": "eight",
           "zh": "八",
-          "example": "Eight blocks."
+          "example": "Eight blocks.",
+          "img": "w_eight.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "six",
           "zh": "六",
-          "example": "I have six blocks."
+          "example": "I have six blocks.",
+          "img": "w_six.jpg"
         },
         {
           "word": "seven",
           "zh": "七",
-          "example": "Seven cars."
+          "example": "Seven cars.",
+          "img": "w_seven.jpg"
         },
         {
           "word": "eight",
           "zh": "八",
-          "example": "Eight blocks."
+          "example": "Eight blocks.",
+          "img": "w_eight.jpg"
         },
         {
           "word": "nine",
           "zh": "九",
-          "example": "Nine balls."
+          "example": "Nine balls.",
+          "img": "w_nine.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "six",
           "zh": "六",
-          "example": "I have six blocks."
+          "example": "I have six blocks.",
+          "img": "w_six.jpg"
         },
         {
           "word": "seven",
           "zh": "七",
-          "example": "Seven cars."
+          "example": "Seven cars.",
+          "img": "w_seven.jpg"
         },
         {
           "word": "eight",
           "zh": "八",
-          "example": "Eight blocks."
+          "example": "Eight blocks.",
+          "img": "w_eight.jpg"
         },
         {
           "word": "nine",
           "zh": "九",
-          "example": "Nine balls."
+          "example": "Nine balls.",
+          "img": "w_nine.jpg"
         },
         {
           "word": "ten",
           "zh": "十",
-          "example": "Ten little ducks."
+          "example": "Ten little ducks.",
+          "img": "w_ten.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "six",
         "ask": "Look! What's this?",
         "en": "I have six blocks.",
-        "zh": "看！这是什么？六"
+        "zh": "看！这是什么？六",
+        "img": "w_six.jpg"
       },
       {
         "word": "seven",
         "ask": "Look! What's this?",
         "en": "Seven cars.",
-        "zh": "看！这是什么？七"
+        "zh": "看！这是什么？七",
+        "img": "w_seven.jpg"
       },
       {
         "word": "eight",
         "ask": "Look! What's this?",
         "en": "Eight blocks.",
-        "zh": "看！这是什么？八"
+        "zh": "看！这是什么？八",
+        "img": "w_eight.jpg"
       },
       {
         "word": "nine",
         "ask": "Look! What's this?",
         "en": "Nine balls.",
-        "zh": "看！这是什么？九"
+        "zh": "看！这是什么？九",
+        "img": "w_nine.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

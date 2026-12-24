@@ -57,17 +57,20 @@
         {
           "word": "bed",
           "zh": "床",
-          "example": "This is a bed."
+          "example": "This is a bed.",
+          "img": "w_bed.jpg"
         },
         {
           "word": "table",
           "zh": "桌子",
-          "example": "Touch the table!"
+          "example": "Touch the table!",
+          "img": "w_table.jpg"
         },
         {
           "word": "chair",
           "zh": "椅子",
-          "example": "Put it on the table."
+          "example": "Put it on the table.",
+          "img": "w_chair.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "bed",
           "zh": "床",
-          "example": "This is a bed."
+          "example": "This is a bed.",
+          "img": "w_bed.jpg"
         },
         {
           "word": "table",
           "zh": "桌子",
-          "example": "Touch the table!"
+          "example": "Touch the table!",
+          "img": "w_table.jpg"
         },
         {
           "word": "chair",
           "zh": "椅子",
-          "example": "Put it on the table."
+          "example": "Put it on the table.",
+          "img": "w_chair.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "bed",
           "zh": "床",
-          "example": "This is a bed."
+          "example": "This is a bed.",
+          "img": "w_bed.jpg"
         },
         {
           "word": "table",
           "zh": "桌子",
-          "example": "Touch the table!"
+          "example": "Touch the table!",
+          "img": "w_table.jpg"
         },
         {
           "word": "chair",
           "zh": "椅子",
-          "example": "Put it on the table."
+          "example": "Put it on the table.",
+          "img": "w_chair.jpg"
         },
         {
           "word": "door",
           "zh": "门",
-          "example": "Touch the door!"
+          "example": "Touch the door!",
+          "img": "w_door.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "bed",
           "zh": "床",
-          "example": "This is a bed."
+          "example": "This is a bed.",
+          "img": "w_bed.jpg"
         },
         {
           "word": "table",
           "zh": "桌子",
-          "example": "Touch the table!"
+          "example": "Touch the table!",
+          "img": "w_table.jpg"
         },
         {
           "word": "chair",
           "zh": "椅子",
-          "example": "Put it on the table."
+          "example": "Put it on the table.",
+          "img": "w_chair.jpg"
         },
         {
           "word": "door",
           "zh": "门",
-          "example": "Touch the door!"
+          "example": "Touch the door!",
+          "img": "w_door.jpg"
         },
         {
           "word": "window",
           "zh": "窗户",
-          "example": "Touch the window!"
+          "example": "Touch the window!",
+          "img": "w_window.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "bed",
         "ask": "Look! What's this?",
         "en": "This is a bed.",
-        "zh": "看！这是什么？床"
+        "zh": "看！这是什么？床",
+        "img": "w_bed.jpg"
       },
       {
         "word": "table",
         "ask": "Look! What's this?",
         "en": "Touch the table!",
-        "zh": "看！这是什么？桌子"
+        "zh": "看！这是什么？桌子",
+        "img": "w_table.jpg"
       },
       {
         "word": "chair",
         "ask": "Look! What's this?",
         "en": "Put it on the table.",
-        "zh": "看！这是什么？椅子"
+        "zh": "看！这是什么？椅子",
+        "img": "w_chair.jpg"
       },
       {
         "word": "door",
         "ask": "Look! What's this?",
         "en": "Touch the door!",
-        "zh": "看！这是什么？门"
+        "zh": "看！这是什么？门",
+        "img": "w_door.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

@@ -57,17 +57,20 @@
         {
           "word": "pears",
           "zh": "梨（复数）",
-          "example": "Do you like pears?"
+          "example": "Do you like pears?",
+          "img": "w_pear.jpg"
         },
         {
           "word": "picnic",
           "zh": "野餐",
-          "example": "Let's have a picnic!"
+          "example": "Let's have a picnic!",
+          "img": "w_picnic.jpg"
         },
         {
           "word": "food",
           "zh": "食物",
-          "example": "I like this food."
+          "example": "I like this food.",
+          "img": "w_food.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "pears",
           "zh": "梨（复数）",
-          "example": "Do you like pears?"
+          "example": "Do you like pears?",
+          "img": "w_pear.jpg"
         },
         {
           "word": "picnic",
           "zh": "野餐",
-          "example": "Let's have a picnic!"
+          "example": "Let's have a picnic!",
+          "img": "w_picnic.jpg"
         },
         {
           "word": "food",
           "zh": "食物",
-          "example": "I like this food."
+          "example": "I like this food.",
+          "img": "w_food.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "pears",
           "zh": "梨（复数）",
-          "example": "Do you like pears?"
+          "example": "Do you like pears?",
+          "img": "w_pear.jpg"
         },
         {
           "word": "picnic",
           "zh": "野餐",
-          "example": "Let's have a picnic!"
+          "example": "Let's have a picnic!",
+          "img": "w_picnic.jpg"
         },
         {
           "word": "food",
           "zh": "食物",
-          "example": "I like this food."
+          "example": "I like this food.",
+          "img": "w_food.jpg"
         },
         {
           "word": "yes",
           "zh": "是的",
-          "example": "Yes, I do!"
+          "example": "Yes, I do!",
+          "img": "w_yes.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "pears",
           "zh": "梨（复数）",
-          "example": "Do you like pears?"
+          "example": "Do you like pears?",
+          "img": "w_pear.jpg"
         },
         {
           "word": "picnic",
           "zh": "野餐",
-          "example": "Let's have a picnic!"
+          "example": "Let's have a picnic!",
+          "img": "w_picnic.jpg"
         },
         {
           "word": "food",
           "zh": "食物",
-          "example": "I like this food."
+          "example": "I like this food.",
+          "img": "w_food.jpg"
         },
         {
           "word": "yes",
           "zh": "是的",
-          "example": "Yes, I do!"
+          "example": "Yes, I do!",
+          "img": "w_yes.jpg"
         },
         {
           "word": "don't",
           "zh": "不（否定）",
-          "example": "No, I don't."
+          "example": "No, I don't.",
+          "img": "w_dont.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "pears",
         "ask": "Look! What's this?",
         "en": "Do you like pears?",
-        "zh": "看！这是什么？梨（复数）"
+        "zh": "看！这是什么？梨（复数）",
+        "img": "w_pear.jpg"
       },
       {
         "word": "picnic",
         "ask": "Look! What's this?",
         "en": "Let's have a picnic!",
-        "zh": "看！这是什么？野餐"
+        "zh": "看！这是什么？野餐",
+        "img": "w_picnic.jpg"
       },
       {
         "word": "food",
         "ask": "Look! What's this?",
         "en": "I like this food.",
-        "zh": "看！这是什么？食物"
+        "zh": "看！这是什么？食物",
+        "img": "w_food.jpg"
       },
       {
         "word": "yes",
         "ask": "Look! What's this?",
         "en": "Yes, I do!",
-        "zh": "看！这是什么？是的"
+        "zh": "看！这是什么？是的",
+        "img": "w_yes.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

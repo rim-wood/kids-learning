@@ -57,17 +57,20 @@
         {
           "word": "first",
           "zh": "首先",
-          "example": "First, the rabbit can run."
+          "example": "First, the rabbit can run.",
+          "img": "w_first.jpg"
         },
         {
           "word": "then",
           "zh": "然后",
-          "example": "Then, the bird can fly."
+          "example": "Then, the bird can fly.",
+          "img": "w_then.jpg"
         },
         {
           "word": "the end",
           "zh": "讲完啦",
-          "example": "The end!"
+          "example": "The end!",
+          "img": "w_the_end.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "first",
           "zh": "首先",
-          "example": "First, the rabbit can run."
+          "example": "First, the rabbit can run.",
+          "img": "w_first.jpg"
         },
         {
           "word": "then",
           "zh": "然后",
-          "example": "Then, the bird can fly."
+          "example": "Then, the bird can fly.",
+          "img": "w_then.jpg"
         },
         {
           "word": "the end",
           "zh": "讲完啦",
-          "example": "The end!"
+          "example": "The end!",
+          "img": "w_the_end.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "first",
           "zh": "首先",
-          "example": "First, the rabbit can run."
+          "example": "First, the rabbit can run.",
+          "img": "w_first.jpg"
         },
         {
           "word": "then",
           "zh": "然后",
-          "example": "Then, the bird can fly."
+          "example": "Then, the bird can fly.",
+          "img": "w_then.jpg"
         },
         {
           "word": "the end",
           "zh": "讲完啦",
-          "example": "The end!"
+          "example": "The end!",
+          "img": "w_the_end.jpg"
         },
         {
           "word": "picture",
           "zh": "图画",
-          "example": "Look at the picture."
+          "example": "Look at the picture.",
+          "img": "w_picture.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "first",
           "zh": "首先",
-          "example": "First, the rabbit can run."
+          "example": "First, the rabbit can run.",
+          "img": "w_first.jpg"
         },
         {
           "word": "then",
           "zh": "然后",
-          "example": "Then, the bird can fly."
+          "example": "Then, the bird can fly.",
+          "img": "w_then.jpg"
         },
         {
           "word": "the end",
           "zh": "讲完啦",
-          "example": "The end!"
+          "example": "The end!",
+          "img": "w_the_end.jpg"
         },
         {
           "word": "picture",
           "zh": "图画",
-          "example": "Look at the picture."
+          "example": "Look at the picture.",
+          "img": "w_picture.jpg"
         },
         {
           "word": "story",
           "zh": "故事",
-          "example": "My little story."
+          "example": "My little story.",
+          "img": "w_story.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "first",
         "ask": "Look! What's this?",
         "en": "First, the rabbit can run.",
-        "zh": "看！这是什么？首先"
+        "zh": "看！这是什么？首先",
+        "img": "w_first.jpg"
       },
       {
         "word": "then",
         "ask": "Look! What's this?",
         "en": "Then, the bird can fly.",
-        "zh": "看！这是什么？然后"
+        "zh": "看！这是什么？然后",
+        "img": "w_then.jpg"
       },
       {
         "word": "the end",
         "ask": "Look! What's this?",
         "en": "The end!",
-        "zh": "看！这是什么？讲完啦"
+        "zh": "看！这是什么？讲完啦",
+        "img": "w_the_end.jpg"
       },
       {
         "word": "picture",
         "ask": "Look! What's this?",
         "en": "Look at the picture.",
-        "zh": "看！这是什么？图画"
+        "zh": "看！这是什么？图画",
+        "img": "w_picture.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"

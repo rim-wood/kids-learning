@@ -57,17 +57,20 @@
         {
           "word": "where's",
           "zh": "在哪里",
-          "example": "Where's the ball?"
+          "example": "Where's the ball?",
+          "img": "w_wheres.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "It's under the table."
+          "example": "It's under the table.",
+          "img": "w_under.jpg"
         },
         {
           "word": "eating",
           "zh": "正在吃",
-          "example": "I'm eating."
+          "example": "I'm eating.",
+          "img": "w_eat.jpg"
         }
       ],
       "sentences": [
@@ -140,17 +143,20 @@
         {
           "word": "where's",
           "zh": "在哪里",
-          "example": "Where's the ball?"
+          "example": "Where's the ball?",
+          "img": "w_wheres.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "It's under the table."
+          "example": "It's under the table.",
+          "img": "w_under.jpg"
         },
         {
           "word": "eating",
           "zh": "正在吃",
-          "example": "I'm eating."
+          "example": "I'm eating.",
+          "img": "w_eat.jpg"
         }
       ],
       "sentences": [
@@ -220,22 +226,26 @@
         {
           "word": "where's",
           "zh": "在哪里",
-          "example": "Where's the ball?"
+          "example": "Where's the ball?",
+          "img": "w_wheres.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "It's under the table."
+          "example": "It's under the table.",
+          "img": "w_under.jpg"
         },
         {
           "word": "eating",
           "zh": "正在吃",
-          "example": "I'm eating."
+          "example": "I'm eating.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "see",
           "zh": "看见",
-          "example": "I see a big tree."
+          "example": "I see a big tree.",
+          "img": "w_see.jpg"
         }
       ],
       "sentences": [
@@ -308,27 +318,32 @@
         {
           "word": "where's",
           "zh": "在哪里",
-          "example": "Where's the ball?"
+          "example": "Where's the ball?",
+          "img": "w_wheres.jpg"
         },
         {
           "word": "under",
           "zh": "在……下面",
-          "example": "It's under the table."
+          "example": "It's under the table.",
+          "img": "w_under.jpg"
         },
         {
           "word": "eating",
           "zh": "正在吃",
-          "example": "I'm eating."
+          "example": "I'm eating.",
+          "img": "w_eat.jpg"
         },
         {
           "word": "see",
           "zh": "看见",
-          "example": "I see a big tree."
+          "example": "I see a big tree.",
+          "img": "w_see.jpg"
         },
         {
           "word": "sunny",
           "zh": "晴天",
-          "example": "It's sunny. Put on your hat!"
+          "example": "It's sunny. Put on your hat!",
+          "img": "w_sunny.jpg"
         }
       ],
       "sentences": [
@@ -416,25 +431,29 @@
         "word": "where's",
         "ask": "Look! What's this?",
         "en": "Where's the ball?",
-        "zh": "看！这是什么？在哪里"
+        "zh": "看！这是什么？在哪里",
+        "img": "w_wheres.jpg"
       },
       {
         "word": "under",
         "ask": "Look! What's this?",
         "en": "It's under the table.",
-        "zh": "看！这是什么？在……下面"
+        "zh": "看！这是什么？在……下面",
+        "img": "w_under.jpg"
       },
       {
         "word": "eating",
         "ask": "Look! What's this?",
         "en": "I'm eating.",
-        "zh": "看！这是什么？正在吃"
+        "zh": "看！这是什么？正在吃",
+        "img": "w_eat.jpg"
       },
       {
         "word": "see",
         "ask": "Look! What's this?",
         "en": "I see a big tree.",
-        "zh": "看！这是什么？看见"
+        "zh": "看！这是什么？看见",
+        "img": "w_see.jpg"
       }
     ],
     "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"
