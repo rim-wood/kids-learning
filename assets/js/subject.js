@@ -59,7 +59,7 @@
         ).join(' ').toLowerCase();
         return hay.indexOf(keyword) !== -1;
       });
-      document.getElementById('result-count').textContent = list.length + ' 节课';
+      document.getElementById('result-count').textContent = list.length + ' 个教学周';
       document.getElementById('lesson-grid').innerHTML = list.length
         ? list.map(function (l) { return U.lessonCard(sid, l); }).join('')
         : '<div class="empty" style="grid-column:1/-1">没有找到匹配的课程，换个关键词试试。</div>';

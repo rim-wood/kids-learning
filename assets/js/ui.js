@@ -38,22 +38,43 @@
 
   function lessonCard(subjectId, lesson) {
     var cat = L.getCategory(subjectId, lesson.category) || { name: lesson.category || '综合', color: '#888' };
-    var done = L.isDone(subjectId, lesson.id);
-    var count = (lesson.vocab || []).length;
-    var href = 'lesson.html?subject=' + encodeURIComponent(subjectId) + '&lesson=' + encodeURIComponent(lesson.id);
     var emoji = window.Fun ? window.Fun.monthEmoji(lesson.category) : '⭐';
+    var isWeek = !!lesson.isWeek;
+    var done;
+    var href;
+    var badge;
+    if (isWeek) {
+      var n = lesson.classCount || 4;
+      var finished = 0;
+      for (var i = 1; i <= n; i++) {
+        if (L.isDone(subjectId, lesson.id + '-l' + i)) finished++;
+      }
+      done = finished === n;
+      href = 'class.html?week=' + encodeURIComponent(lesson.id) + '&class=' + encodeURIComponent(lesson.id + '-l1');
+      badge = finished > 0
+        ? '<span class="tag tag-done">' + ICONS.check + ' ' + finished + '/' + n + ' 节</span>'
+        : '<span class="tag">' + n + ' 节课</span>';
+    } else {
+      done = L.isDone(subjectId, lesson.id);
+      href = 'lesson.html?subject=' + encodeURIComponent(subjectId) + '&lesson=' + encodeURIComponent(lesson.id);
+      badge = done ? '<span class="tag tag-done">' + ICONS.check + ' 已学完</span>'
+        : '<span class="tag">' + esc(lesson.level || '入门') + '</span>';
+    }
+    var count = (lesson.vocab || []).length;
+    var foot = isWeek
+      ? '<span>' + ICONS.book + ' ' + (lesson.classCount || 4) + ' 节课 · 每节 20 分钟</span>'
+      : '<span>' + ICONS.book + ' ' + count + ' 个词句</span>' +
+        (lesson.minutes ? '<span>' + ICONS.clock + ' ' + lesson.minutes + ' 分钟</span>' : '');
     return '<a class="lesson-card" href="' + href + '">' +
       '<span class="lesson-emoji" aria-hidden="true">' + emoji + '</span>' +
       '<div class="lesson-top">' +
       '<span class="tag" style="background:' + esc(cat.color) + '1f;color:' + esc(cat.color) + '"><span class="lesson-badge">' + emoji + '</span>' + esc(cat.name) + '</span>' +
-      (done ? '<span class="tag tag-done">' + ICONS.check + ' 已学完</span>' : '<span class="tag">' + esc(lesson.level || '入门') + '</span>') +
+      badge +
       '</div>' +
       '<h3 class="lesson-title">' + esc(lesson.title) + '</h3>' +
       (lesson.enTitle ? '<div class="lesson-en">' + esc(lesson.enTitle) + '</div>' : '') +
       '<p class="lesson-summary">' + esc(lesson.summary || '') + '</p>' +
-      '<div class="lesson-foot">' +
-      '<span>' + ICONS.book + ' ' + count + ' 个词句</span>' +
-      (lesson.minutes ? '<span>' + ICONS.clock + ' ' + lesson.minutes + ' 分钟</span>' : '') +
+      '<div class="lesson-foot">' + foot +
       (lesson.age ? '<span>' + esc(lesson.age) + '</span>' : '') +
       (lesson.year ? '<span>' + esc(lesson.year) + ' 年</span>' : '') +
       '</div></a>';

@@ -174,6 +174,35 @@
               merged.categories.push(c);
             }
           });
+          // 周课堂文件：每周作为一个课程单元，进入新课堂家长页
+          if (entry.data.classes && entry.data.classes.length) {
+            var wk = entry.data;
+            var classes = wk.classes || [];
+            var vocab = [], seen = {};
+            classes.forEach(function (c) {
+              (c.vocab || []).forEach(function (v) {
+                if (!seen[v.word]) { seen[v.word] = 1; vocab.push(v); }
+              });
+            });
+            var wid = (entry.year || wk.year) + '-' +
+              (entry.month < 10 ? '0' + entry.month : entry.month) + '-w' + (entry.week || wk.week);
+            merged.lessons.push({
+              id: wid,
+              isWeek: true,
+              title: wk.title,
+              enTitle: classes[0] && classes[0].enTitle,
+              category: wk.category && wk.category.id,
+              summary: wk.weekGoal || '',
+              year: entry.year != null ? entry.year : wk.year,
+              month: entry.month != null ? entry.month : wk.month,
+              week: entry.week != null ? entry.week : wk.week,
+              classCount: classes.length,
+              minutes: 20,
+              vocab: vocab,
+              sentences: classes[0] ? classes[0].sentences : []
+            });
+            return;
+          }
           (entry.data.lessons || []).forEach(function (l) {
             var copy = {};
             Object.keys(l).forEach(function (k) { copy[k] = l[k]; });

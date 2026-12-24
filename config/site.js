@@ -11,6 +11,21 @@ window.SITE_CONFIG = (function () {
     return list;
   }
 
+  function weekFiles(subject, year) {
+    var list = [];
+    for (var m = 1; m <= 12; m++) {
+      for (var w = 1; w <= 4; w++) {
+        list.push({
+          year: year,
+          month: m,
+          week: w,
+          path: 'subjects/' + subject + '/' + year + '/' + (m < 10 ? '0' + m : m) + '-w' + w + '.json'
+        });
+      }
+    }
+    return list;
+  }
+
   return {
     title: '小小学习营',
     subtitle: '儿子的专属教学资料库',
@@ -23,7 +38,7 @@ window.SITE_CONFIG = (function () {
         icon: 'Aa',
         desc: '12 个主题月、48 周：从词块短句到看图讲故事，含绘本儿歌与课后练习',
         accent: '#f2724c',
-        data: monthFiles('english', 2027)
+        data: weekFiles('english', 2027)
       },
       {
         id: 'math',
