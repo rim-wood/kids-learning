@@ -215,11 +215,25 @@
       }
     }
 
-    /* 游戏 2：撕纸拼图（图片半 + 单词半，拖到一起合并） */
+    /* 游戏 2：撕纸拼图（整张「图片+单词」卡撕成 3 片，从多个候选中挑出并拖动拼接，拼完合成整体） */
     function gameTear() {
-      var items = shuffle(vocab).slice(0, Math.min(4, vocab.length));
+      var items = shuffle(vocab).slice(0, Math.min(3, vocab.length));
       if (!items.length) { stage.innerHTML = doneHtml('Well Done!'); return; }
+      var ROWS = 3, PH = 90; // 3 片，每片高 90px，拼合后总高 270px
       var round = 0;
+
+      function cardInner(v) {
+        return '<div class="pz-card">' +
+          '<div class="pz-pic">' + picHtml(v, 'pz-pic-img') + '</div>' +
+          '<div class="pz-word">' + esc(v.word) + '</div>' +
+          '</div>';
+      }
+      function pieceHtml(v, row, tag) {
+        return '<div class="pz-piece tear-row-' + row + (tag ? ' ' + tag : '') + '"' +
+          ' data-row="' + row + '" data-word="' + esc(v.word) + '">' +
+          '<div class="pz-inner" style="top:' + (-row * PH) + 'px">' + cardInner(v) + '</div></div>';
+      }
+
       function show() {
         if (round >= items.length) {
           stage.innerHTML = doneHtml('All Pieces Joined!');
@@ -228,35 +242,68 @@
           return;
         }
         var v = items[round];
+        var others = vocab.filter(function (x) { return x.word !== v.word; });
+        var decoy = shuffle(others)[0] || v;
+        var candidates = [0, 1, 2].map(function (r) { return { v: v, row: r }; });
+        // 加入 1~2 片干扰纸片，让孩子真正「选择」
+        candidates.push({ v: decoy, row: Math.floor(Math.random() * 3) });
+        if (others.length > 1) {
+          var decoy2 = shuffle(others)[1];
+          candidates.push({ v: decoy2, row: Math.floor(Math.random() * 3) });
+        }
+        candidates = shuffle(candidates);
+
         stage.innerHTML =
-          '<div class="game-head"><h2>Put the torn pieces together</h2>' +
+          '<div class="game-head"><h2>Pick &amp; join the torn pieces</h2>' +
           '<button class="game-play-mini" id="tear-hint">' + SPEAKER + ' Hint</button></div>' +
-          '<div class="tear-stage" id="tear-stage">' +
-          '<div class="tear-half tear-left" id="tear-left">' + picHtml(v, 'tear-pic-img') + '</div>' +
-          '<div class="tear-half tear-right" id="tear-right"><span class="tear-word">' + esc(v.word) + '</span></div>' +
+          '<div class="pz-board" id="pz-board">' +
+          [0, 1, 2].map(function (r) {
+            return '<div class="pz-slot" data-row="' + r + '"><span class="pz-slot-no">' + (r + 1) + '</span></div>';
+          }).join('') +
+          '</div>' +
+          '<div class="pz-tray" id="pz-tray">' +
+          candidates.map(function (c) { return pieceHtml(c.v, c.row); }).join('') +
           '</div>' +
           '<div class="game-progress">' + (round + 1) + ' / ' + items.length + '</div>';
         document.getElementById('tear-hint').addEventListener('click', function () { say(v.word); });
-        var right = document.getElementById('tear-right');
-        var ts = document.getElementById('tear-stage');
-        draggable(right, function (dx, dy) {
-          // 向右半需要向左拖到贴近左半：期望 dx 约等于 -(right 初始偏移)
-          var leftRect = document.getElementById('tear-left').getBoundingClientRect();
-          var rightRect = right.getBoundingClientRect();
-          var gap = rightRect.left - leftRect.right;
-          if (Math.abs(gap) < 90 && Math.abs(dy) < 90) {
-            right.style.transform = 'translate(' + (-gap) + 'px,0)';
-            right.classList.add('joined');
-            document.getElementById('tear-left').classList.add('joined');
-            ts.classList.add('complete');
-            say(v.word);
-            cheer(16);
-            round++;
-            setTimeout(show, 1100);
-          } else {
-            right.style.transform = '';
-            if (F) F.play('wrong');
-          }
+
+        var board = document.getElementById('pz-board');
+        var slots = board.querySelectorAll('.pz-slot');
+        var placed = 0;
+
+        stage.querySelectorAll('.pz-tray .pz-piece').forEach(function (piece) {
+          draggable(piece, function (dx, dy) {
+            var pr = piece.getBoundingClientRect();
+            var cx = pr.left + pr.width / 2, cy = pr.top + pr.height / 2;
+            var hit = null;
+            slots.forEach(function (slot) {
+              if (slot.classList.contains('filled')) return;
+              var sr = slot.getBoundingClientRect();
+              if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = slot;
+            });
+            var ok = hit && hit.getAttribute('data-row') === piece.getAttribute('data-row') &&
+              piece.getAttribute('data-word') === v.word;
+            if (ok) {
+              piece.style.transform = '';
+              piece.classList.add('locked');
+              hit.innerHTML = '';
+              hit.classList.add('filled');
+              hit.appendChild(piece);
+              placed++;
+              say(v.word);
+              cheer(8);
+              if (placed === ROWS) {
+                board.classList.add('assembled');
+                say(v.word);
+                cheer(24);
+                round++;
+                setTimeout(show, 1400);
+              }
+            } else {
+              piece.style.transform = '';
+              if (hit && F) F.play('wrong');
+            }
+          });
         });
       }
       show();
