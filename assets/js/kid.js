@@ -5,9 +5,9 @@
   var U = window.UI;
   var esc = L.escapeHtml;
   var q = L.getQuery();
-  var weekId = q.week || '2027-01-w1';
   var classId = q.class || '';
-  var path = 'subjects/english/' + weekId.slice(0, 4) + '/' + weekId.slice(5) + '.json';
+  var weekId = L.normalizeWeek(q.week, classId);
+  var path = L.weekPath('english', weekId, classId);
   var SPEAKER = U.icons ? U.icons.speaker : '';
   var TYPE_EN = {
     '新知岛': 'New Words', '听力屋': 'Listening', '故事会': 'Story Time', '输出台': 'Speak Up'

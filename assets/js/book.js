@@ -4,9 +4,9 @@
   var F = window.Fun;
   var esc = L.escapeHtml;
   var q = L.getQuery();
-  var weekId = q.week || '2027-01-w1';
   var backClass = q.class || '2027-01-w1-l3';
-  var path = 'subjects/english/' + weekId.slice(0, 4) + '/' + weekId.slice(5) + '.json';
+  var weekId = L.normalizeWeek(q.week, backClass);
+  var path = L.weekPath('english', weekId, backClass);
 
   var SPEAKER = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>';
   if (F) F.init();

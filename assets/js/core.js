@@ -254,6 +254,18 @@
     },
     escapeHtml: escapeHtml,
     getQuery: getQuery,
+    normalizeWeek: function (weekId, classId) {
+      var w = String(weekId || '').replace(/-l\d+$/, '');
+      if (!/^\d{4}-\d{2}-w\d+$/.test(w)) {
+        var m = String(classId || '').match(/^(\d{4}-\d{2}-w\d+)/);
+        w = m ? m[1] : '2027-01-w1';
+      }
+      return w;
+    },
+    weekPath: function (subject, weekId, classId) {
+      var w = window.Learn.normalizeWeek(weekId, classId);
+      return 'subjects/' + subject + '/' + w.slice(0, 4) + '/' + w.slice(5) + '.json';
+    },
     getProgress: getProgress,
     isDone: isDone,
     toggleDone: toggleDone,

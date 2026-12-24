@@ -5,8 +5,8 @@
   var F = window.Fun;
   var esc = L.escapeHtml;
   var q = L.getQuery();
-  var weekId = q.week || '2027-01-w1';
   var classId = q.class || '';
+  var weekId = L.normalizeWeek(q.week, classId);
 
   var SPEAKER = U.icons ? U.icons.speaker : '';
 
@@ -14,7 +14,7 @@
   document.getElementById('footer').innerHTML = U.renderFooter();
   if (F) F.init();
 
-  var path = 'subjects/english/' + weekId.slice(0, 4) + '/' + weekId.slice(5) + '.json';
+  var path = L.weekPath('english', weekId, classId);
 
   fetch(path).then(function (res) {
     if (!res.ok) throw new Error('Class not found: ' + path);
