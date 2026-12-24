@@ -214,9 +214,11 @@
         if (!pages.length) return;
         var p = pages[page];
         var full = (p.ask ? p.ask + ' ' : '') + p.en;
+        var pic = p.img
+          ? '<img src="assets/images/' + esc(p.img) + '" alt="">'
+          : '<span class="inline-book-emoji">' + (F ? F.emojiFor(p.word) : '•') + '</span>';
         stage.innerHTML =
-          '<button class="inline-book-pic" data-speak="' + esc(full) + '" aria-label="朗读这一页">' +
-          '<img src="assets/images/' + esc(p.img) + '" alt=""></button>' +
+          '<button class="inline-book-pic" data-speak="' + esc(full) + '" aria-label="朗读这一页">' + pic + '</button>' +
           '<div class="inline-book-text">' +
           '<button class="inline-book-word" data-speak="' + esc(p.word) + '">' + esc(p.word) + '</button>' +
           (p.ask ? '<div class="inline-book-ask">' + esc(p.ask) + '</div>' : '') +

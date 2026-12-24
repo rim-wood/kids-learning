@@ -1,0 +1,442 @@
+{
+  "year": 2027,
+  "month": 9,
+  "week": 3,
+  "title": "9月 W3 · Let's go by bus",
+  "category": {
+    "id": "m9",
+    "name": "9月 · 交通与出行",
+    "color": "#4b8bf4"
+  },
+  "weekGoal": "提议句型：Let's go by bus! 玩偶买票上车，复现 5 月 How are you? 问候。",
+  "classes": [
+    {
+      "id": "2027-09-w3-l1",
+      "no": 1,
+      "type": "new",
+      "typeIcon": "🆕",
+      "typeName": "新知岛",
+      "title": "认识 let's / by / bus",
+      "enTitle": "Meet let's / by / bus",
+      "minutes": 20,
+      "goal": "听懂 let's / by / bus，先看、只指，不要求说",
+      "outputLevel": "zero",
+      "outputHint": "零输出：孩子只需看图、听音、指认，不要求开口",
+      "materials": "本周词卡（let's / by / bus）、热身儿歌",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "热身歌",
+          "say": "Hello! Let's sing!",
+          "do": "唱热身歌，拿本周实物或图卡跟孩子打招呼",
+          "tip": "目的只是切换语言频道，不要求跟唱"
+        },
+        {
+          "time": "8′",
+          "name": "新知呈现",
+          "say": "Let's go by bus!",
+          "do": "出示词卡/实物说整句 2 遍；再换其余词各一遍，配夸张动作",
+          "tip": "全英文 + TPR 动作，不翻译；孩子只看不要求说"
+        },
+        {
+          "time": "6′",
+          "name": "快闪操练",
+          "say": "Let's go by bus! / by car / by bus",
+          "do": "3 张卡快闪，家长说整句孩子指图，指对就击掌",
+          "tip": "节奏快、每张停 1 秒；指错不纠正，再说一遍正确版本"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: Let's go by bus!",
+          "do": "把今天一句话贴上墙，睡前再念一遍给孩子听",
+          "tip": "只念不问，不要求复述"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "let's",
+          "zh": "让我们",
+          "example": "Let's go by bus!"
+        },
+        {
+          "word": "by",
+          "zh": "乘坐（方式）",
+          "example": "by car / by bus"
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "Let's go by bus."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Let's go by bus!",
+          "zh": "我们坐公交车去吧！"
+        },
+        {
+          "en": "Let's go by car.",
+          "zh": "我们开车去吧。"
+        },
+        {
+          "en": "How are you? — I'm happy!",
+          "zh": "你好吗？——我很开心！"
+        }
+      ],
+      "activity": {
+        "name": "买票上车角色扮演，玩偶排队、买票、上车",
+        "how": "买票上车角色扮演，玩偶排队、买票、上车",
+        "tip": "只练听辨，不要求孩子说"
+      },
+      "parentTip": "让孩子替玩偶选交通工具并提议，家长「配合演出」立刻出发，输出就自然发生了。",
+      "scene": "scene_l1.jpg",
+      "song": "hello"
+    },
+    {
+      "id": "2027-09-w3-l2",
+      "no": 2,
+      "type": "listen",
+      "typeIcon": "👂",
+      "typeName": "听力屋",
+      "title": "听一听，指一指",
+      "enTitle": "Listen & Point",
+      "minutes": 20,
+      "goal": "听懂指令并指认 let's / by / bus，只看、只指，输出期待为零",
+      "outputLevel": "zero",
+      "outputHint": "零输出：今天只练「听懂」，不提问、不要求复述",
+      "materials": "本周词卡 3 张、实物若干",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "儿歌热身",
+          "say": "Listen and sing!",
+          "do": "唱本周儿歌，边唱边做动作",
+          "tip": "唤醒耳朵，切换语言频道"
+        },
+        {
+          "time": "8′",
+          "name": "听力指认",
+          "say": "Show me the let's.",
+          "do": "摆 3 张卡，家长说指令孩子指；指对击掌，指错笑着重说",
+          "tip": "今天输出期待为零，只观察听懂"
+        },
+        {
+          "time": "6′",
+          "name": "配对游戏",
+          "say": "Find the same one!",
+          "do": "选择出行卡 Let's Go By... — 玩偶要出门，孩子替它选交通工具并说 Let's go by bus.（练「会说」）",
+          "tip": "这是本周课后练习，练「听懂」"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: Let's go by bus!",
+          "do": "今天一句话贴上墙，睡前念一遍",
+          "tip": "不提问、不考核"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "let's",
+          "zh": "让我们",
+          "example": "Let's go by bus!"
+        },
+        {
+          "word": "by",
+          "zh": "乘坐（方式）",
+          "example": "by car / by bus"
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "Let's go by bus."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Let's go by bus!",
+          "zh": "我们坐公交车去吧！"
+        },
+        {
+          "en": "Let's go by car.",
+          "zh": "我们开车去吧。"
+        }
+      ],
+      "activity": {
+        "name": "听指令指认",
+        "how": "选择出行卡 Let's Go By... — 玩偶要出门，孩子替它选交通工具并说 Let's go by bus.（练「会说」）",
+        "tip": "只练听辨，不要求孩子说"
+      },
+      "parentTip": "听力日固定「只听不说」，给沉默期留空间。孩子愿意指、愿意找，就说明输入在起作用。",
+      "scene": "scene_l2.jpg",
+      "song": "old-macdonald"
+    },
+    {
+      "id": "2027-09-w3-l3",
+      "no": 3,
+      "type": "story",
+      "typeIcon": "📖",
+      "typeName": "故事会",
+      "title": "绘本共读",
+      "enTitle": "Story Time",
+      "minutes": 20,
+      "goal": "在绘本情境里听本周词与句型，愿意跟读即可",
+      "outputLevel": "low",
+      "outputHint": "低输出：可跟读、可指图，不要求独立说",
+      "materials": "玩偶 + 交通工具卡 + 自制车票、本周词卡",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "儿歌热身",
+          "say": "Story time! Are you ready?",
+          "do": "唱本周儿歌，坐好进入故事时间",
+          "tip": "唤醒耳朵，切换语言频道"
+        },
+        {
+          "time": "8′",
+          "name": "绘本共读",
+          "say": "Let's go by bus!",
+          "do": "在下方绘本里逐页翻读：点大图听整页、读到关键词停一拍让孩子指图猜",
+          "tip": "用动作、表情、指图让孩子猜意思 —— 可理解输入",
+          "book": true
+        },
+        {
+          "time": "6′",
+          "name": "词汇叠加",
+          "say": "Let's go by bus! / by car / by bus",
+          "do": "5 月 How are you? 上车问候、9 月交通工具",
+          "tip": "复现旧词，重点听懂「词 + 词」一起出现"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "The end! Today's words: let's / by / bus",
+          "do": "合上绘本，睡前再念一遍",
+          "tip": "只念不问，不要求复述"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "let's",
+          "zh": "让我们",
+          "example": "Let's go by bus!"
+        },
+        {
+          "word": "by",
+          "zh": "乘坐（方式）",
+          "example": "by car / by bus"
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "Let's go by bus."
+        },
+        {
+          "word": "ticket",
+          "zh": "车票",
+          "example": "A ticket, please."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Let's go by bus!",
+          "zh": "我们坐公交车去吧！"
+        },
+        {
+          "en": "Let's go by car.",
+          "zh": "我们开车去吧。"
+        },
+        {
+          "en": "How are you? — I'm happy!",
+          "zh": "你好吗？——我很开心！"
+        }
+      ],
+      "activity": {
+        "name": "绘本指读",
+        "how": "家长逐页朗读，说到关键词让孩子在画面上指出来",
+        "tip": "不逐句翻译，靠画面和动作理解"
+      },
+      "parentTip": "共读重在「一起享受」而非教会。孩子指图、跟读一个词都算成功，不要求背诵整句、不逐句翻译。",
+      "scene": "scene_l3.jpg",
+      "song": "old-macdonald"
+    },
+    {
+      "id": "2027-09-w3-l4",
+      "no": 4,
+      "type": "output",
+      "typeIcon": "🎤",
+      "typeName": "输出台",
+      "title": "说一说，玩一玩",
+      "enTitle": "Let's Talk",
+      "minutes": 20,
+      "goal": "愿意说本周词句，能听懂并做出 5 题小测验",
+      "outputLevel": "output",
+      "outputHint": "输出展示：说词、跟读、答对一题都算完成，不追求完美",
+      "materials": "本周全部词卡、玩偶或手偶",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "词汇快闪",
+          "say": "Let's go by bus! / by car / by bus",
+          "do": "词卡快闪，孩子愿意就说一个词",
+          "tip": "热身唤醒，不要求全对"
+        },
+        {
+          "time": "7′",
+          "name": "手偶对话",
+          "say": "Let's go by bus!",
+          "do": "用手偶问一句，孩子答一个词也接成整句回应",
+          "tip": "孩子说单词就自然接成整句，不要求重说"
+        },
+        {
+          "time": "8′",
+          "name": "小测验",
+          "say": "Let's play a quiz!",
+          "do": "完成 5 题「看中文选英文」，答错重做、不计分",
+          "tip": "不计分，答错再试即可，重在熟悉词形"
+        },
+        {
+          "time": "2′",
+          "name": "收尾",
+          "say": "Well done! See you next week!",
+          "do": "出门前说 Let's go by car.",
+          "tip": "表扬努力，不总结错处"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "let's",
+          "zh": "让我们",
+          "example": "Let's go by bus!"
+        },
+        {
+          "word": "by",
+          "zh": "乘坐（方式）",
+          "example": "by car / by bus"
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "Let's go by bus."
+        },
+        {
+          "word": "ticket",
+          "zh": "车票",
+          "example": "A ticket, please."
+        },
+        {
+          "word": "train",
+          "zh": "火车",
+          "example": "Let's go by train."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Let's go by bus!",
+          "zh": "我们坐公交车去吧！"
+        },
+        {
+          "en": "Let's go by car.",
+          "zh": "我们开车去吧。"
+        },
+        {
+          "en": "How are you? — I'm happy!",
+          "zh": "你好吗？——我很开心！"
+        }
+      ],
+      "activity": {
+        "name": "手偶问答",
+        "how": "手偶问一句，孩子答一个词，家长接成整句",
+        "tip": "保护开口意愿，不纠错"
+      },
+      "quiz": [
+        {
+          "q": "让我们",
+          "answer": "let's",
+          "options": [
+            "let's",
+            "eight",
+            "hello",
+            "eyes"
+          ]
+        },
+        {
+          "q": "乘坐（方式）",
+          "answer": "by",
+          "options": [
+            "by",
+            "mum",
+            "eyes",
+            "like"
+          ]
+        },
+        {
+          "q": "公交车",
+          "answer": "bus",
+          "options": [
+            "bus",
+            "where's",
+            "baby",
+            "colour station"
+          ]
+        },
+        {
+          "q": "车票",
+          "answer": "ticket",
+          "options": [
+            "ticket",
+            "ten",
+            "milk",
+            "weather"
+          ]
+        },
+        {
+          "q": "火车",
+          "answer": "train",
+          "options": [
+            "train",
+            "Simon Says",
+            "moo",
+            "how are you"
+          ]
+        }
+      ],
+      "parentTip": "输出周不追求「说得多标准」，只要愿意开口就是进步。三档记录「听懂 / 会说 / 需复习」。",
+      "scene": "scene_l4.jpg"
+    }
+  ],
+  "book": {
+    "title": "My Word Book",
+    "zh": "Let's go by bus · 自制单词绘本",
+    "cover": "scene_l3.jpg",
+    "intro": "点大图听整页，点单词听发音，一页一页慢慢读",
+    "pages": [
+      {
+        "word": "let's",
+        "ask": "Look! What's this?",
+        "en": "Let's go by bus!",
+        "zh": "看！这是什么？让我们"
+      },
+      {
+        "word": "by",
+        "ask": "Look! What's this?",
+        "en": "by car / by bus",
+        "zh": "看！这是什么？乘坐（方式）"
+      },
+      {
+        "word": "bus",
+        "ask": "Look! What's this?",
+        "en": "Let's go by bus.",
+        "zh": "看！这是什么？公交车"
+      },
+      {
+        "word": "ticket",
+        "ask": "Look! What's this?",
+        "en": "A ticket, please.",
+        "zh": "看！这是什么？车票"
+      }
+    ],
+    "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"
+  }
+}

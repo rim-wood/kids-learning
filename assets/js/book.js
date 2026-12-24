@@ -59,7 +59,7 @@
         '<div class="book-page">' +
         '  <div class="book-page-num">' + (i + 1) + ' / ' + pages.length + '</div>' +
         '  <button class="book-pic" data-speak="' + esc(full) + '" aria-label="朗读这一页">' +
-        '    <img src="assets/images/' + esc(p.img) + '" alt="">' +
+        picOrEmoji(p.img, p.word, '') +
         '  </button>' +
         '  <div class="book-sentence">' +
         '    <button class="book-speak" data-speak="' + esc(full) + '">' + SPEAKER + ' 读整页</button>' +
@@ -95,9 +95,14 @@
     show();
   }
 
+  function picOrEmoji(img, word, cls) {
+    if (img) return '<img class="' + cls + '" src="assets/images/' + esc(img) + '" alt="">';
+    return '<span class="' + cls + '">' + (F ? F.emojiFor(word) : '•') + '</span>';
+  }
+
   function coverMarkup(book) {
     return '<div class="book-cover">' +
-      '<div class="book-cover-img"><img src="assets/images/' + esc(book.cover) + '" alt=""></div>' +
+      '<div class="book-cover-img">' + picOrEmoji(book.cover, book.title, '') + '</div>' +
       '<h1>' + esc(book.title) + '</h1>' +
       '<div class="book-cover-zh">' + esc(book.zh) + '</div>' +
       '<p>' + esc(book.intro || '') + '</p>' +

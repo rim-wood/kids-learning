@@ -1,0 +1,442 @@
+{
+  "year": 2027,
+  "month": 5,
+  "week": 1,
+  "title": "5月 W1 · 家人称呼",
+  "category": {
+    "id": "m5",
+    "name": "5月 · 家人和情绪",
+    "color": "#6b7cf6"
+  },
+  "weekGoal": "从「说物」到「说人」：Mum, dad, baby! 拿家庭照片逐张介绍。",
+  "classes": [
+    {
+      "id": "2027-05-w1-l1",
+      "no": 1,
+      "type": "new",
+      "typeIcon": "🆕",
+      "typeName": "新知岛",
+      "title": "认识 mum / dad / sister",
+      "enTitle": "Meet mum / dad / sister",
+      "minutes": 20,
+      "goal": "听懂 mum / dad / sister，先看、只指，不要求说",
+      "outputLevel": "zero",
+      "outputHint": "零输出：孩子只需看图、听音、指认，不要求开口",
+      "materials": "本周词卡（mum / dad / sister）、热身儿歌",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "热身歌",
+          "say": "Hello! Let's sing!",
+          "do": "唱热身歌，拿本周实物或图卡跟孩子打招呼",
+          "tip": "目的只是切换语言频道，不要求跟唱"
+        },
+        {
+          "time": "8′",
+          "name": "新知呈现",
+          "say": "This is mum.",
+          "do": "出示词卡/实物说整句 2 遍；再换其余词各一遍，配夸张动作",
+          "tip": "全英文 + TPR 动作，不翻译；孩子只看不要求说"
+        },
+        {
+          "time": "6′",
+          "name": "快闪操练",
+          "say": "This is mum. / This is dad.",
+          "do": "3 张卡快闪，家长说整句孩子指图，指对就击掌",
+          "tip": "节奏快、每张停 1 秒；指错不纠正，再说一遍正确版本"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: This is mum. This is dad.",
+          "do": "把今天一句话贴上墙，睡前再念一遍给孩子听",
+          "tip": "只念不问，不要求复述"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mum",
+          "zh": "妈妈",
+          "example": "This is mum."
+        },
+        {
+          "word": "dad",
+          "zh": "爸爸",
+          "example": "This is dad."
+        },
+        {
+          "word": "sister",
+          "zh": "姐妹",
+          "example": "This is my sister."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is mum. This is dad.",
+          "zh": "这是妈妈。这是爸爸。"
+        },
+        {
+          "en": "Where's mum?",
+          "zh": "妈妈在哪里？"
+        },
+        {
+          "en": "Who's this? — Mum!",
+          "zh": "这是谁？——妈妈！"
+        }
+      ],
+      "activity": {
+        "name": "照片指认、给玩偶分配家人角色；周四指照片问 Who's this?",
+        "how": "照片指认、给玩偶分配家人角色；周四指照片问 Who's this?",
+        "tip": "只练听辨，不要求孩子说"
+      },
+      "parentTip": "照片是最有温度教具。孩子说 \"Mum!\" 就接 \"This is mum.\"，不要求完整复述。",
+      "scene": "scene_l1.jpg",
+      "song": "hello"
+    },
+    {
+      "id": "2027-05-w1-l2",
+      "no": 2,
+      "type": "listen",
+      "typeIcon": "👂",
+      "typeName": "听力屋",
+      "title": "听一听，指一指",
+      "enTitle": "Listen & Point",
+      "minutes": 20,
+      "goal": "听懂指令并指认 mum / dad / sister，只看、只指，输出期待为零",
+      "outputLevel": "zero",
+      "outputHint": "零输出：今天只练「听懂」，不提问、不要求复述",
+      "materials": "本周词卡 3 张、实物若干",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "儿歌热身",
+          "say": "Listen and sing!",
+          "do": "唱本周儿歌，边唱边做动作",
+          "tip": "唤醒耳朵，切换语言频道"
+        },
+        {
+          "time": "8′",
+          "name": "听力指认",
+          "say": "Show me the mum.",
+          "do": "摆 3 张卡，家长说指令孩子指；指对击掌，指错笑着重说",
+          "tip": "今天输出期待为零，只观察听懂"
+        },
+        {
+          "time": "6′",
+          "name": "配对游戏",
+          "say": "Find the same one!",
+          "do": "家庭树贴照片 Family Tree — 把家人照片贴到树上，边贴边说 This is mum.（练「听懂」）",
+          "tip": "这是本周课后练习，练「听懂」"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: This is mum. This is dad.",
+          "do": "今天一句话贴上墙，睡前念一遍",
+          "tip": "不提问、不考核"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mum",
+          "zh": "妈妈",
+          "example": "This is mum."
+        },
+        {
+          "word": "dad",
+          "zh": "爸爸",
+          "example": "This is dad."
+        },
+        {
+          "word": "sister",
+          "zh": "姐妹",
+          "example": "This is my sister."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is mum. This is dad.",
+          "zh": "这是妈妈。这是爸爸。"
+        },
+        {
+          "en": "Where's mum?",
+          "zh": "妈妈在哪里？"
+        }
+      ],
+      "activity": {
+        "name": "听指令指认",
+        "how": "家庭树贴照片 Family Tree — 把家人照片贴到树上，边贴边说 This is mum.（练「听懂」）",
+        "tip": "只练听辨，不要求孩子说"
+      },
+      "parentTip": "听力日固定「只听不说」，给沉默期留空间。孩子愿意指、愿意找，就说明输入在起作用。",
+      "scene": "scene_l2.jpg",
+      "song": "old-macdonald"
+    },
+    {
+      "id": "2027-05-w1-l3",
+      "no": 3,
+      "type": "story",
+      "typeIcon": "📖",
+      "typeName": "故事会",
+      "title": "绘本共读",
+      "enTitle": "Story Time",
+      "minutes": 20,
+      "goal": "在绘本情境里听本周词与句型，愿意跟读即可",
+      "outputLevel": "low",
+      "outputHint": "低输出：可跟读、可指图，不要求独立说",
+      "materials": "绘本《The Feelings Book》/《When Sophie Gets Angry》／儿歌 \"If You're Happy and You Know It\"／动画 Maisy 情绪家庭集／家庭照片、本周词卡",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "儿歌热身",
+          "say": "Story time! Are you ready?",
+          "do": "唱本周儿歌，坐好进入故事时间",
+          "tip": "唤醒耳朵，切换语言频道"
+        },
+        {
+          "time": "8′",
+          "name": "绘本共读",
+          "say": "This is mum. This is dad.",
+          "do": "在下方绘本里逐页翻读：点大图听整页、读到关键词停一拍让孩子指图猜",
+          "tip": "用动作、表情、指图让孩子猜意思 —— 可理解输入",
+          "book": true
+        },
+        {
+          "time": "6′",
+          "name": "词汇叠加",
+          "say": "This is mum. / This is dad.",
+          "do": "3 月身体词 baby's nose",
+          "tip": "复现旧词，重点听懂「词 + 词」一起出现"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "The end! Today's words: mum / dad / sister",
+          "do": "合上绘本，睡前再念一遍",
+          "tip": "只念不问，不要求复述"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mum",
+          "zh": "妈妈",
+          "example": "This is mum."
+        },
+        {
+          "word": "dad",
+          "zh": "爸爸",
+          "example": "This is dad."
+        },
+        {
+          "word": "sister",
+          "zh": "姐妹",
+          "example": "This is my sister."
+        },
+        {
+          "word": "brother",
+          "zh": "兄弟",
+          "example": "This is my brother."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is mum. This is dad.",
+          "zh": "这是妈妈。这是爸爸。"
+        },
+        {
+          "en": "Where's mum?",
+          "zh": "妈妈在哪里？"
+        },
+        {
+          "en": "Who's this? — Mum!",
+          "zh": "这是谁？——妈妈！"
+        }
+      ],
+      "activity": {
+        "name": "绘本指读",
+        "how": "家长逐页朗读，说到关键词让孩子在画面上指出来",
+        "tip": "不逐句翻译，靠画面和动作理解"
+      },
+      "parentTip": "共读重在「一起享受」而非教会。孩子指图、跟读一个词都算成功，不要求背诵整句、不逐句翻译。",
+      "scene": "scene_l3.jpg",
+      "song": "old-macdonald"
+    },
+    {
+      "id": "2027-05-w1-l4",
+      "no": 4,
+      "type": "output",
+      "typeIcon": "🎤",
+      "typeName": "输出台",
+      "title": "说一说，玩一玩",
+      "enTitle": "Let's Talk",
+      "minutes": 20,
+      "goal": "愿意说本周词句，能听懂并做出 5 题小测验",
+      "outputLevel": "output",
+      "outputHint": "输出展示：说词、跟读、答对一题都算完成，不追求完美",
+      "materials": "本周全部词卡、玩偶或手偶",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "词汇快闪",
+          "say": "This is mum. / This is dad.",
+          "do": "词卡快闪，孩子愿意就说一个词",
+          "tip": "热身唤醒，不要求全对"
+        },
+        {
+          "time": "7′",
+          "name": "手偶对话",
+          "say": "This is mum. This is dad.",
+          "do": "用手偶问一句，孩子答一个词也接成整句回应",
+          "tip": "孩子说单词就自然接成整句，不要求重说"
+        },
+        {
+          "time": "8′",
+          "name": "小测验",
+          "say": "Let's play a quiz!",
+          "do": "完成 5 题「看中文选英文」，答错重做、不计分",
+          "tip": "不计分，答错再试即可，重在熟悉词形"
+        },
+        {
+          "time": "2′",
+          "name": "收尾",
+          "say": "Well done! See you next week!",
+          "do": "看相册逐页说 This is dad.",
+          "tip": "表扬努力，不总结错处"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mum",
+          "zh": "妈妈",
+          "example": "This is mum."
+        },
+        {
+          "word": "dad",
+          "zh": "爸爸",
+          "example": "This is dad."
+        },
+        {
+          "word": "sister",
+          "zh": "姐妹",
+          "example": "This is my sister."
+        },
+        {
+          "word": "brother",
+          "zh": "兄弟",
+          "example": "This is my brother."
+        },
+        {
+          "word": "baby",
+          "zh": "宝宝",
+          "example": "Baby's nose!"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is mum. This is dad.",
+          "zh": "这是妈妈。这是爸爸。"
+        },
+        {
+          "en": "Where's mum?",
+          "zh": "妈妈在哪里？"
+        },
+        {
+          "en": "Who's this? — Mum!",
+          "zh": "这是谁？——妈妈！"
+        }
+      ],
+      "activity": {
+        "name": "手偶问答",
+        "how": "手偶问一句，孩子答一个词，家长接成整句",
+        "tip": "保护开口意愿，不纠错"
+      },
+      "quiz": [
+        {
+          "q": "妈妈",
+          "answer": "mum",
+          "options": [
+            "mum",
+            "turn around",
+            "one",
+            "touch"
+          ]
+        },
+        {
+          "q": "爸爸",
+          "answer": "dad",
+          "options": [
+            "dad",
+            "face",
+            "animal station",
+            "head"
+          ]
+        },
+        {
+          "q": "姐妹",
+          "answer": "sister",
+          "options": [
+            "sister",
+            "go",
+            "eight",
+            "first"
+          ]
+        },
+        {
+          "q": "兄弟",
+          "answer": "brother",
+          "options": [
+            "brother",
+            "ten",
+            "chair",
+            "don't like"
+          ]
+        },
+        {
+          "q": "宝宝",
+          "answer": "baby",
+          "options": [
+            "baby",
+            "then",
+            "story",
+            "walk"
+          ]
+        }
+      ],
+      "parentTip": "输出周不追求「说得多标准」，只要愿意开口就是进步。三档记录「听懂 / 会说 / 需复习」。",
+      "scene": "scene_l4.jpg"
+    }
+  ],
+  "book": {
+    "title": "My Word Book",
+    "zh": "家人称呼 · 自制单词绘本",
+    "cover": "scene_l3.jpg",
+    "intro": "点大图听整页，点单词听发音，一页一页慢慢读",
+    "pages": [
+      {
+        "word": "mum",
+        "ask": "Look! What's this?",
+        "en": "This is mum.",
+        "zh": "看！这是什么？妈妈"
+      },
+      {
+        "word": "dad",
+        "ask": "Look! What's this?",
+        "en": "This is dad.",
+        "zh": "看！这是什么？爸爸"
+      },
+      {
+        "word": "sister",
+        "ask": "Look! What's this?",
+        "en": "This is my sister.",
+        "zh": "看！这是什么？姐妹"
+      },
+      {
+        "word": "brother",
+        "ask": "Look! What's this?",
+        "en": "This is my brother.",
+        "zh": "看！这是什么？兄弟"
+      }
+    ],
+    "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"
+  }
+}

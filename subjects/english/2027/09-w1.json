@@ -1,0 +1,442 @@
+{
+  "year": 2027,
+  "month": 9,
+  "week": 1,
+  "title": "9月 W1 · 交通工具",
+  "category": {
+    "id": "m9",
+    "name": "9月 · 交通与出行",
+    "color": "#4b8bf4"
+  },
+  "weekGoal": "A bus. A train. A plane. 高兴趣主题，开启半年大复现，复现颜色。",
+  "classes": [
+    {
+      "id": "2027-09-w1-l1",
+      "no": 1,
+      "type": "new",
+      "typeIcon": "🆕",
+      "typeName": "新知岛",
+      "title": "认识 car / bus / bike",
+      "enTitle": "Meet car / bus / bike",
+      "minutes": 20,
+      "goal": "听懂 car / bus / bike，先看、只指，不要求说",
+      "outputLevel": "zero",
+      "outputHint": "零输出：孩子只需看图、听音、指认，不要求开口",
+      "materials": "本周词卡（car / bus / bike）、热身儿歌",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "热身歌",
+          "say": "Hello! Let's sing!",
+          "do": "唱热身歌，拿本周实物或图卡跟孩子打招呼",
+          "tip": "目的只是切换语言频道，不要求跟唱"
+        },
+        {
+          "time": "8′",
+          "name": "新知呈现",
+          "say": "A red car.",
+          "do": "出示词卡/实物说整句 2 遍；再换其余词各一遍，配夸张动作",
+          "tip": "全英文 + TPR 动作，不翻译；孩子只看不要求说"
+        },
+        {
+          "time": "6′",
+          "name": "快闪操练",
+          "say": "A red car. / A bus! A red bus!",
+          "do": "3 张卡快闪，家长说整句孩子指图，指对就击掌",
+          "tip": "节奏快、每张停 1 秒；指错不纠正，再说一遍正确版本"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: A bus! A train! A plane!",
+          "do": "把今天一句话贴上墙，睡前再念一遍给孩子听",
+          "tip": "只念不问，不要求复述"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "car",
+          "zh": "小汽车",
+          "example": "A red car."
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "A bus! A red bus!"
+        },
+        {
+          "word": "bike",
+          "zh": "自行车",
+          "example": "A bike."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A bus! A train! A plane!",
+          "zh": "一辆公交车！一列火车！一架飞机！"
+        },
+        {
+          "en": "Look! A red bus!",
+          "zh": "看！一辆红色公交车！"
+        },
+        {
+          "en": "What's missing?",
+          "zh": "少了哪一辆？"
+        }
+      ],
+      "activity": {
+        "name": "玩具车排队、听引擎声辨车；周四藏一辆车问 What's missing?",
+        "how": "玩具车排队、听引擎声辨车；周四藏一辆车问 What's missing?",
+        "tip": "只练听辨，不要求孩子说"
+      },
+      "parentTip": "孩子对车、飞机兴趣高，正好用来把数字、颜色、动物、方位全部捞回来。",
+      "scene": "scene_l1.jpg",
+      "song": "hello"
+    },
+    {
+      "id": "2027-09-w1-l2",
+      "no": 2,
+      "type": "listen",
+      "typeIcon": "👂",
+      "typeName": "听力屋",
+      "title": "听一听，指一指",
+      "enTitle": "Listen & Point",
+      "minutes": 20,
+      "goal": "听懂指令并指认 car / bus / bike，只看、只指，输出期待为零",
+      "outputLevel": "zero",
+      "outputHint": "零输出：今天只练「听懂」，不提问、不要求复述",
+      "materials": "本周词卡 3 张、实物若干",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "儿歌热身",
+          "say": "Listen and sing!",
+          "do": "唱本周儿歌，边唱边做动作",
+          "tip": "唤醒耳朵，切换语言频道"
+        },
+        {
+          "time": "8′",
+          "name": "听力指认",
+          "say": "Show me the car.",
+          "do": "摆 3 张卡，家长说指令孩子指；指对击掌，指错笑着重说",
+          "tip": "今天输出期待为零，只观察听懂"
+        },
+        {
+          "time": "6′",
+          "name": "配对游戏",
+          "say": "Find the same one!",
+          "do": "交通工具涂色 Colour the Transport — 听指令 Colour the bus red.，练词 + 颜色（练「听懂」）",
+          "tip": "这是本周课后练习，练「听懂」"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "Today's sentence: A bus! A train! A plane!",
+          "do": "今天一句话贴上墙，睡前念一遍",
+          "tip": "不提问、不考核"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "car",
+          "zh": "小汽车",
+          "example": "A red car."
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "A bus! A red bus!"
+        },
+        {
+          "word": "bike",
+          "zh": "自行车",
+          "example": "A bike."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A bus! A train! A plane!",
+          "zh": "一辆公交车！一列火车！一架飞机！"
+        },
+        {
+          "en": "Look! A red bus!",
+          "zh": "看！一辆红色公交车！"
+        }
+      ],
+      "activity": {
+        "name": "听指令指认",
+        "how": "交通工具涂色 Colour the Transport — 听指令 Colour the bus red.，练词 + 颜色（练「听懂」）",
+        "tip": "只练听辨，不要求孩子说"
+      },
+      "parentTip": "听力日固定「只听不说」，给沉默期留空间。孩子愿意指、愿意找，就说明输入在起作用。",
+      "scene": "scene_l2.jpg",
+      "song": "old-macdonald"
+    },
+    {
+      "id": "2027-09-w1-l3",
+      "no": 3,
+      "type": "story",
+      "typeIcon": "📖",
+      "typeName": "故事会",
+      "title": "绘本共读",
+      "enTitle": "Story Time",
+      "minutes": 20,
+      "goal": "在绘本情境里听本周词与句型，愿意跟读即可",
+      "outputLevel": "low",
+      "outputHint": "低输出：可跟读、可指图，不要求独立说",
+      "materials": "绘本《Freight Train》（Donald Crews）或《The Wheels on the Bus》绘本版／儿歌 \"The Wheels on the Bus\"／动画 Peppa Pig《The New Car》／交通工具卡 5 张 + 路线图、本周词卡",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "儿歌热身",
+          "say": "Story time! Are you ready?",
+          "do": "唱本周儿歌，坐好进入故事时间",
+          "tip": "唤醒耳朵，切换语言频道"
+        },
+        {
+          "time": "8′",
+          "name": "绘本共读",
+          "say": "A bus! A train! A plane!",
+          "do": "在下方绘本里逐页翻读：点大图听整页、读到关键词停一拍让孩子指图猜",
+          "tip": "用动作、表情、指图让孩子猜意思 —— 可理解输入",
+          "book": true
+        },
+        {
+          "time": "6′",
+          "name": "词汇叠加",
+          "say": "A red car. / A bus! A red bus!",
+          "do": "1 月颜色、1–8 月旧词",
+          "tip": "复现旧词，重点听懂「词 + 词」一起出现"
+        },
+        {
+          "time": "3′",
+          "name": "收尾",
+          "say": "The end! Today's words: car / bus / bike",
+          "do": "合上绘本，睡前再念一遍",
+          "tip": "只念不问，不要求复述"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "car",
+          "zh": "小汽车",
+          "example": "A red car."
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "A bus! A red bus!"
+        },
+        {
+          "word": "bike",
+          "zh": "自行车",
+          "example": "A bike."
+        },
+        {
+          "word": "train",
+          "zh": "火车",
+          "example": "A train."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A bus! A train! A plane!",
+          "zh": "一辆公交车！一列火车！一架飞机！"
+        },
+        {
+          "en": "Look! A red bus!",
+          "zh": "看！一辆红色公交车！"
+        },
+        {
+          "en": "What's missing?",
+          "zh": "少了哪一辆？"
+        }
+      ],
+      "activity": {
+        "name": "绘本指读",
+        "how": "家长逐页朗读，说到关键词让孩子在画面上指出来",
+        "tip": "不逐句翻译，靠画面和动作理解"
+      },
+      "parentTip": "共读重在「一起享受」而非教会。孩子指图、跟读一个词都算成功，不要求背诵整句、不逐句翻译。",
+      "scene": "scene_l3.jpg",
+      "song": "old-macdonald"
+    },
+    {
+      "id": "2027-09-w1-l4",
+      "no": 4,
+      "type": "output",
+      "typeIcon": "🎤",
+      "typeName": "输出台",
+      "title": "说一说，玩一玩",
+      "enTitle": "Let's Talk",
+      "minutes": 20,
+      "goal": "愿意说本周词句，能听懂并做出 5 题小测验",
+      "outputLevel": "output",
+      "outputHint": "输出展示：说词、跟读、答对一题都算完成，不追求完美",
+      "materials": "本周全部词卡、玩偶或手偶",
+      "steps": [
+        {
+          "time": "3′",
+          "name": "词汇快闪",
+          "say": "A red car. / A bus! A red bus!",
+          "do": "词卡快闪，孩子愿意就说一个词",
+          "tip": "热身唤醒，不要求全对"
+        },
+        {
+          "time": "7′",
+          "name": "手偶对话",
+          "say": "A bus! A train! A plane!",
+          "do": "用手偶问一句，孩子答一个词也接成整句回应",
+          "tip": "孩子说单词就自然接成整句，不要求重说"
+        },
+        {
+          "time": "8′",
+          "name": "小测验",
+          "say": "Let's play a quiz!",
+          "do": "完成 5 题「看中文选英文」，答错重做、不计分",
+          "tip": "不计分，答错再试即可，重在熟悉词形"
+        },
+        {
+          "time": "2′",
+          "name": "收尾",
+          "say": "Well done! See you next week!",
+          "do": "路上看到真的车就指一下 Look! A bus!",
+          "tip": "表扬努力，不总结错处"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "car",
+          "zh": "小汽车",
+          "example": "A red car."
+        },
+        {
+          "word": "bus",
+          "zh": "公交车",
+          "example": "A bus! A red bus!"
+        },
+        {
+          "word": "bike",
+          "zh": "自行车",
+          "example": "A bike."
+        },
+        {
+          "word": "train",
+          "zh": "火车",
+          "example": "A train."
+        },
+        {
+          "word": "plane",
+          "zh": "飞机",
+          "example": "A plane."
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A bus! A train! A plane!",
+          "zh": "一辆公交车！一列火车！一架飞机！"
+        },
+        {
+          "en": "Look! A red bus!",
+          "zh": "看！一辆红色公交车！"
+        },
+        {
+          "en": "What's missing?",
+          "zh": "少了哪一辆？"
+        }
+      ],
+      "activity": {
+        "name": "手偶问答",
+        "how": "手偶问一句，孩子答一个词，家长接成整句",
+        "tip": "保护开口意愿，不纠错"
+      },
+      "quiz": [
+        {
+          "q": "小汽车",
+          "answer": "car",
+          "options": [
+            "car",
+            "I see",
+            "fly",
+            "table"
+          ]
+        },
+        {
+          "q": "公交车",
+          "answer": "bus",
+          "options": [
+            "bus",
+            "fast",
+            "sun",
+            "my day"
+          ]
+        },
+        {
+          "q": "自行车",
+          "answer": "bike",
+          "options": [
+            "bike",
+            "get dressed",
+            "face",
+            "hot"
+          ]
+        },
+        {
+          "q": "火车",
+          "answer": "train",
+          "options": [
+            "train",
+            "three",
+            "drinking",
+            "see"
+          ]
+        },
+        {
+          "q": "飞机",
+          "answer": "plane",
+          "options": [
+            "plane",
+            "night",
+            "flower",
+            "brown"
+          ]
+        }
+      ],
+      "parentTip": "输出周不追求「说得多标准」，只要愿意开口就是进步。三档记录「听懂 / 会说 / 需复习」。",
+      "scene": "scene_l4.jpg"
+    }
+  ],
+  "book": {
+    "title": "My Word Book",
+    "zh": "交通工具 · 自制单词绘本",
+    "cover": "scene_l3.jpg",
+    "intro": "点大图听整页，点单词听发音，一页一页慢慢读",
+    "pages": [
+      {
+        "word": "car",
+        "ask": "Look! What's this?",
+        "en": "A red car.",
+        "zh": "看！这是什么？小汽车"
+      },
+      {
+        "word": "bus",
+        "ask": "Look! What's this?",
+        "en": "A bus! A red bus!",
+        "zh": "看！这是什么？公交车"
+      },
+      {
+        "word": "bike",
+        "ask": "Look! What's this?",
+        "en": "A bike.",
+        "zh": "看！这是什么？自行车"
+      },
+      {
+        "word": "train",
+        "ask": "Look! What's this?",
+        "en": "A train.",
+        "zh": "看！这是什么？火车"
+      }
+    ],
+    "note": "本绘本为原创自制：句式与插画均为本站编写制作，未复制任何正版绘本内容。建议家长另备正版纸质绘本共读。"
+  }
+}
