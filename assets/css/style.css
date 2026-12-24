@@ -365,8 +365,16 @@ svg { display: block; flex: none; }
 .kid-game-opt.wrong { border-color: #e89184; animation: fun-wiggle .4s; }
 .kid-game-done { font-size: 20px; font-weight: 900; color: #26967c; padding: 16px; }
 .kid-again { margin: 16px auto 0; padding: 12px 24px; border-radius: 14px; border: none; background: var(--primary); color: #fff; font-size: 15px; font-weight: 800; }
-.kid-finish { text-align: center; padding-top: 12px; }
+.kid-finish { text-align: center; padding-top: 14px; }
 .kid-next { display: inline-flex; align-items: center; gap: 8px; padding: 15px 32px; border-radius: 18px; background: var(--primary); color: #fff; font-size: 17px; font-weight: 900; }
+.game-progress-line { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 12px; }
+.game-next-inline { padding: 12px 24px; border-radius: 14px; border: none; background: var(--primary); color: #fff; font-size: 15px; font-weight: 800; margin-left: 10px; }
+.game-finale { text-align: center; padding: 30px 12px; }
+.game-finale-star { font-size: 68px; color: var(--honey); line-height: 1; animation: fun-float 3s ease-in-out infinite; }
+.game-finale h2 { margin: 10px 0 6px; font-size: 28px; font-weight: 900; }
+.game-finale p { color: var(--muted); font-size: 15px; }
+.game-finale-actions { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 20px; flex-wrap: wrap; }
+.game-finale-actions .kid-back { display: inline-flex; align-items: center; }
 
 /* ================= 儿童游戏闯关 ================= */
 .game-bar { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }

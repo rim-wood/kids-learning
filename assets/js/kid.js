@@ -92,10 +92,6 @@
 
     var vocab = lesson.vocab || [];
     var typeEn = TYPE_EN[lesson.typeName] || lesson.typeName;
-    var next = classes[idx + 1];
-    var nextBtn = next
-      ? '<a class="kid-next" href="kid.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(next.id) + '">Next: ' + esc(TYPE_EN[next.typeName] || next.typeName) + '</a>'
-      : '<a class="kid-next" href="subject.html?subject=english">All Done</a>';
 
     var games = [
       { key: 'drag', label: 'Match', icon: ICON.drag },
@@ -120,25 +116,64 @@
       '<div class="game-bar" id="game-bar">' + nav + '</div>' +
       '<section class="game-stage" id="game-stage"></section>' +
 
-      '<div class="kid-finish">' + nextBtn + '</div>';
+      '<div class="kid-finish" id="game-footer"></div>';
 
     var box = document.getElementById('kid-content');
     box.innerHTML = html;
-    bindGames(box, vocab, lesson, week);
+    bindGames(box, vocab, lesson, week, games);
   }
 
-  function bindGames(box, vocab, lesson, week) {
+  function bindGames(box, vocab, lesson, week, games) {
     var stage = document.getElementById('game-stage');
     var bar = document.getElementById('game-bar');
+    var footer = document.getElementById('game-footer');
+    var current = 0;
+    var map = {};
+
+    function renderFooter() {
+      var last = current === games.length - 1;
+      footer.innerHTML =
+        '<div class="game-progress-line">Game ' + (current + 1) + ' / ' + games.length + ' · ' + esc(games[current].label) + '</div>' +
+        '<button class="kid-next" id="game-next">' +
+        (last ? 'Finish All Games' : 'Next Game: ' + esc(games[current + 1].label)) + '</button>';
+      document.getElementById('game-next').addEventListener('click', function () {
+        if (last) { showFinale(); return; }
+        selectGame(current + 1);
+      });
+    }
+    function selectGame(i) {
+      current = i;
+      bar.querySelectorAll('.game-tab').forEach(function (t, ti) {
+        t.classList.toggle('active', ti === i);
+      });
+      renderFooter();
+      map[games[i].key]();
+    }
+    function showFinale() {
+      bar.querySelectorAll('.game-tab').forEach(function (t) { t.classList.remove('active'); });
+      footer.innerHTML = '';
+      stage.innerHTML = '<div class="game-finale"><div class="game-finale-star">★</div>' +
+        '<h2>All Done! Well Played!</h2>' +
+        '<p>You finished all ' + games.length + ' games.</p>' +
+        '<div class="game-finale-actions">' +
+        '<button class="game-replay" id="finale-again">Play Again</button>' +
+        '<a class="kid-back" href="class.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(lesson.id) + '">Parent Guide</a>' +
+        '</div></div>';
+      document.getElementById('finale-again').addEventListener('click', function () { selectGame(0); });
+      if (F) { F.play('cheer'); F.confetti(60); }
+    }
 
     function doneHtml(title) {
       return '<div class="game-done"><div class="game-done-star">★</div><h2>' + title + '</h2>' +
-        '<button class="game-replay">Play Again</button></div>';
+        '<button class="game-replay">Play Again</button>' +
+        '<button class="game-next-inline">Next Game</button></div>';
     }
-    function bindReplay(fn) {
-      var b = stage.querySelector('.game-replay');
-      if (b) b.addEventListener('click', fn);
-    }
+    stage.addEventListener('click', function (e) {
+      if (e.target.closest('.game-replay')) { map[games[current].key](); return; }
+      if (e.target.closest('.game-next-inline')) {
+        if (current === games.length - 1) showFinale(); else selectGame(current + 1);
+      }
+    });
 
     /* 游戏 1：拖动单词卡到动物图卡配对 */
     function gameDrag() {
@@ -161,7 +196,6 @@
         if (matched < items.length) return;
         stage.innerHTML = doneHtml('All Matched!');
         cheer(40);
-        bindReplay(gameDrag);
       }
       var selected = null;
       stage.querySelectorAll('.word-tile').forEach(function (tile) {
@@ -272,7 +306,6 @@
               setTimeout(function () {
                 stage.innerHTML = doneHtml('All Pieces Joined!');
                 cheer(40);
-                bindReplay(gameTear);
               }, 1200);
             }
           } else {
@@ -318,7 +351,6 @@
               if (matched === items.length) setTimeout(function () {
                 stage.innerHTML = doneHtml('Great Memory!');
                 cheer(40);
-                bindReplay(gameMemory);
               }, 600);
             } else {
               setTimeout(function () {
@@ -338,7 +370,6 @@
         if (round >= pool.length) {
           stage.innerHTML = doneHtml('Well Done!');
           cheer(40);
-          bindReplay(gameListen);
           return;
         }
         var target = pool[round];
@@ -381,7 +412,6 @@
         if (round >= pool.length) {
           stage.innerHTML = doneHtml('Great Spelling!');
           cheer(40);
-          bindReplay(gameWord);
           return;
         }
         var v = pool[round];
@@ -451,7 +481,6 @@
         if (round >= pool.length) {
           stage.innerHTML = doneHtml('Great Sentences!');
           cheer(40);
-          bindReplay(gameBuild);
           return;
         }
         var s = pool[round];
@@ -505,14 +534,13 @@
       renderRound();
     }
 
-    var map = { drag: gameDrag, tear: gameTear, memory: gameMemory, listen: gameListen, word: gameWord, build: gameBuild };
+    map = { drag: gameDrag, tear: gameTear, memory: gameMemory, listen: gameListen, word: gameWord, build: gameBuild };
     bar.addEventListener('click', function (e) {
       var tab = e.target.closest('[data-game]');
       if (!tab) return;
-      bar.querySelectorAll('.game-tab').forEach(function (t) { t.classList.remove('active'); });
-      tab.classList.add('active');
-      map[tab.getAttribute('data-game')]();
+      var i = games.map(function (g) { return g.key; }).indexOf(tab.getAttribute('data-game'));
+      if (i >= 0) selectGame(i);
     });
-    gameDrag();
+    selectGame(0);
   }
 })();
