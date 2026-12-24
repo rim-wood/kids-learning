@@ -168,76 +168,95 @@
       }
     });
 
-    /* 游戏 1：拖动单词卡到动物图卡配对 */
+    /* 游戏 1：拖动单词卡到动物图卡配对（3 轮闯关，每轮重新打乱/换组合） */
     function gameDrag() {
-      var items = shuffle(vocab).slice(0, Math.min(4, vocab.length));
-      if (items.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
-      var words = shuffle(items);
-      var matched = 0;
-      stage.innerHTML =
-        '<div class="game-head"><h2>Drag the word to the picture</h2><span class="game-hint">Tap a word to hear it</span></div>' +
-        '<div class="drop-grid" id="drop-grid">' + items.map(function (v) {
-          return '<div class="drop-slot" data-slot="' + esc(v.word) + '">' +
-            '<div class="drop-pic">' + picHtml(v, 'drop-pic-img') + '</div>' +
-            '<div class="drop-target"><span>Drop here</span></div></div>';
-        }).join('') + '</div>' +
-        '<div class="word-tray" id="word-tray">' + words.map(function (v) {
-          return '<button class="word-tile" data-word="' + esc(v.word) + '">' + esc(v.word) + '</button>';
-        }).join('') + '</div>';
+      if (vocab.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
+      var ROUNDS = 3, round = 0;
+      function renderRound() {
+        if (round >= ROUNDS) {
+          stage.innerHTML = doneHtml('All Matched!');
+          cheer(40);
+          return;
+        }
+        var size = Math.min(4, vocab.length);
+        // 每轮换一组起始词并重新打乱，让配对顺序与组合不同
+        var rotated = vocab.slice(round % vocab.length).concat(vocab.slice(0, round % vocab.length));
+        var items = shuffle(rotated).slice(0, size);
+        var words = shuffle(items);
+        var matched = 0;
+        stage.innerHTML =
+          '<div class="game-head"><h2>Drag the word to the picture</h2>' +
+          '<span class="game-round">Round ' + (round + 1) + ' / ' + ROUNDS + '</span></div>' +
+          '<div class="drop-grid" id="drop-grid">' + items.map(function (v) {
+            return '<div class="drop-slot" data-slot="' + esc(v.word) + '">' +
+              '<div class="drop-pic">' + picHtml(v, 'drop-pic-img') + '</div>' +
+              '<div class="drop-target"><span>Drop here</span></div></div>';
+          }).join('') + '</div>' +
+          '<div class="word-tray" id="word-tray">' + words.map(function (v) {
+            return '<button class="word-tile" data-word="' + esc(v.word) + '">' + esc(v.word) + '</button>';
+          }).join('') + '</div>';
+        var selected = null;
 
-      function finishIfDone() {
-        if (matched < items.length) return;
-        stage.innerHTML = doneHtml('All Matched!');
-        cheer(40);
-      }
-      var selected = null;
-      stage.querySelectorAll('.word-tile').forEach(function (tile) {
-        var word = tile.getAttribute('data-word');
-        // 点击选中降级交互（不便拖动时：点词再点图）
-        tile.addEventListener('click', function () {
-          if (tile.classList.contains('placed')) return;
-          say(word);
-          stage.querySelectorAll('.word-tile').forEach(function (t) { t.classList.remove('selected'); });
-          tile.classList.add('selected');
-          selected = tile;
-        });
-        draggable(tile, function (dx, dy) {
-          var r = tile.getBoundingClientRect();
-          var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
-          var hit = null;
-          stage.querySelectorAll('.drop-slot').forEach(function (slot) {
-            if (slot.classList.contains('filled')) return;
-            var sr = slot.getBoundingClientRect();
-            if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = slot;
-          });
-          if (hit && hit.getAttribute('data-slot') === word) {
-            place(tile, hit, word);
+        function finishIfDone() {
+          if (matched < items.length) return;
+          round++;
+          if (round >= ROUNDS) {
+            stage.innerHTML = doneHtml('All Matched!');
+            cheer(40);
           } else {
-            tile.style.transform = '';
-            if (hit && F) F.play('wrong');
+            cheer(20);
+            setTimeout(renderRound, 700);
           }
+        }
+        stage.querySelectorAll('.word-tile').forEach(function (tile) {
+          var word = tile.getAttribute('data-word');
+          // 点击选中降级交互（不便拖动时：点词再点图）
+          tile.addEventListener('click', function () {
+            if (tile.classList.contains('placed')) return;
+            say(word);
+            stage.querySelectorAll('.word-tile').forEach(function (t) { t.classList.remove('selected'); });
+            tile.classList.add('selected');
+            selected = tile;
+          });
+          draggable(tile, function (dx, dy) {
+            var r = tile.getBoundingClientRect();
+            var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+            var hit = null;
+            stage.querySelectorAll('.drop-slot').forEach(function (slot) {
+              if (slot.classList.contains('filled')) return;
+              var sr = slot.getBoundingClientRect();
+              if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = slot;
+            });
+            if (hit && hit.getAttribute('data-slot') === word) {
+              place(tile, hit, word);
+            } else {
+              tile.style.transform = '';
+              if (hit && F) F.play('wrong');
+            }
+          });
         });
-      });
-      stage.querySelectorAll('.drop-slot').forEach(function (slot) {
-        slot.addEventListener('click', function () {
-          if (!selected || slot.classList.contains('filled')) return;
-          var word = selected.getAttribute('data-word');
-          if (slot.getAttribute('data-slot') === word) place(selected, slot, word);
-          else { if (F) F.play('wrong'); slot.classList.remove('wrong'); void slot.offsetWidth; slot.classList.add('wrong'); }
+        stage.querySelectorAll('.drop-slot').forEach(function (slot) {
+          slot.addEventListener('click', function () {
+            if (!selected || slot.classList.contains('filled')) return;
+            var word = selected.getAttribute('data-word');
+            if (slot.getAttribute('data-slot') === word) place(selected, slot, word);
+            else { if (F) F.play('wrong'); slot.classList.remove('wrong'); void slot.offsetWidth; slot.classList.add('wrong'); }
+          });
         });
-      });
-      function place(tile, slot, word) {
-        tile.classList.remove('selected');
-        tile.style.transform = '';
-        tile.classList.add('placed');
-        slot.classList.add('filled');
-        slot.querySelector('.drop-target').innerHTML = '<span class="drop-word">' + esc(word) + '</span>';
-        matched++;
-        say(word);
-        cheer(10);
-        if (selected === tile) selected = null;
-        setTimeout(finishIfDone, 500);
+        function place(tile, slot, word) {
+          tile.classList.remove('selected');
+          tile.style.transform = '';
+          tile.classList.add('placed');
+          slot.classList.add('filled');
+          slot.querySelector('.drop-target').innerHTML = '<span class="drop-word">' + esc(word) + '</span>';
+          matched++;
+          say(word);
+          cheer(10);
+          if (selected === tile) selected = null;
+          setTimeout(finishIfDone, 400);
+        }
       }
+      renderRound();
     }
 
     /* 游戏 2：撕纸拼图（所有动物图横排摆出，从底下候选单词纸片中选正确的向上拖到对应动物下方，拼合成完整的纸） */

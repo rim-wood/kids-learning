@@ -391,7 +391,8 @@ svg { display: block; flex: none; }
 }
 .game-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
 .game-head h2 { margin: 0; font-size: 20px; font-weight: 900; }
-.game-hint { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.game-hint, .game-round { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.game-round { color: var(--primary-dark); background: var(--primary-soft); padding: 4px 12px; border-radius: 99px; font-weight: 800; }
 .game-play-mini {
   display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 99px;
   border: 1px solid var(--line); background: var(--primary-soft); color: var(--primary-dark);
