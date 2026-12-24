@@ -8,6 +8,7 @@
   var backClass = q.class || '2027-01-w1-l3';
   var path = 'subjects/english/' + weekId.slice(0, 4) + '/' + weekId.slice(5) + '.json';
 
+  var SPEAKER = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>';
   if (F) F.init();
   var back = document.getElementById('book-back');
   back.href = 'class.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(backClass);
@@ -25,7 +26,7 @@
 
   function render(book, week) {
     document.title = book.title + ' · 小小学习营';
-    document.getElementById('book-top-title').textContent = '📖 ' + book.title;
+    document.getElementById('book-top-title').textContent = book.title;
     var pages = book.pages;
     var box = document.getElementById('book-content');
     var i = 0;
@@ -33,7 +34,7 @@
     function show() {
       if (i < 0) {
         box.innerHTML = coverMarkup(book) +
-          '<div class="book-nav"><button class="book-btn" id="book-start">开始读 →</button></div>';
+          '<div class="book-nav"><button class="book-btn" id="book-start">Start Reading</button></div>';
         document.getElementById('book-start').addEventListener('click', function () {
           if (F) F.play('flip');
           i = 0; show();
@@ -41,10 +42,10 @@
         return;
       }
       if (i >= pages.length) {
-        box.innerHTML = '<div class="book-end"><div class="book-end-emoji">🎉</div>' +
-          '<h2>读完啦！真棒！</h2><p>再读一遍，或者去读免费正版绘本</p>' +
-          '<div class="book-nav"><button class="book-btn" id="book-again">再读一遍</button>' +
-          '<a class="book-btn ghost" href="' + back.href + '">返回课堂</a></div>' +
+        box.innerHTML = '<div class="book-end">' +
+          '<h2>Well Done!</h2><p>再读一遍，或者去读免费正版绘本</p>' +
+          '<div class="book-nav"><button class="book-btn" id="book-again">Read Again</button>' +
+          '<a class="book-btn ghost" href="' + back.href + '">Back to Class</a></div>' +
           (window.Resources ? window.Resources.renderBooks() : '') + '</div>';
         if (F) { F.play('cheer'); F.confetti(36); }
         document.getElementById('book-again').addEventListener('click', function () {
@@ -57,20 +58,20 @@
       box.innerHTML =
         '<div class="book-page">' +
         '  <div class="book-page-num">' + (i + 1) + ' / ' + pages.length + '</div>' +
-        '  <button class="book-pic" data-speak="' + esc(full) + '" aria-label="朗读这一页">' +
+        '  <button class="book-pic" data-speak="' + esc(full) + '" aria-label="Read page">' +
         '    <img src="assets/images/' + esc(p.img) + '" alt="">' +
         '  </button>' +
         '  <div class="book-sentence">' +
-        '    <button class="book-speak" data-speak="' + esc(full) + '">🔊 读整页</button>' +
-        '    <button class="book-word" data-speak="' + esc(p.word) + '">' + esc(p.word) + ' 🔊</button>' +
+        '    <button class="book-speak" data-speak="' + esc(full) + '">' + SPEAKER + ' Read Page</button>' +
+        '    <button class="book-word" data-speak="' + esc(p.word) + '">' + esc(p.word) + '</button>' +
         (p.ask ? '    <div class="book-ask">' + esc(p.ask) + '</div>' : '') +
         '    <div class="book-en">' + esc(p.en) + '</div>' +
         '    <div class="book-zh">' + esc(p.zh) + '</div>' +
         '  </div>' +
         '</div>' +
         '<div class="book-nav">' +
-        '  <button class="book-btn ghost" id="book-prev">← 上一页</button>' +
-        '  <button class="book-btn" id="book-next">' + (i === pages.length - 1 ? '读完啦 🎉' : '下一页 →') + '</button>' +
+        '  <button class="book-btn ghost" id="book-prev">Previous</button>' +
+        '  <button class="book-btn" id="book-next">' + (i === pages.length - 1 ? 'Finish' : 'Next') + '</button>' +
         '</div>';
       document.getElementById('book-prev').addEventListener('click', function () {
         if (F) F.play('flip');

@@ -6,7 +6,7 @@
     'hello': {
       title: 'Hello!',
       zh: '你好歌 · Super Simple Songs',
-      icon: '👋',
+      icon: '',
       keyword: 'Super Simple Songs Hello 儿歌',
       lyrics: [
         'Hello, hello, hello, how are you?',
@@ -18,7 +18,7 @@
     'old-macdonald': {
       title: 'Old MacDonald Had a Farm',
       zh: '老麦克唐纳有个农场 · Super Simple Songs',
-      icon: '🚜',
+      icon: '',
       keyword: 'Super Simple Songs Old MacDonald Had a Farm',
       lyrics: [
         'Old MacDonald had a farm. E-I-E-I-O.',
@@ -38,12 +38,12 @@
     var song = SONGS[id];
     if (!song) return '';
     return '<div class="class-song" data-song="' + esc(id) + '">' +
-      '<div class="class-song-head"><div><strong>' + song.icon + ' ' + esc(song.title) + '</strong>' +
+      '<div class="class-song-head"><div><strong>' + esc(song.title) + '</strong>' +
       '<span>' + esc(song.zh) + '</span></div></div>' +
       '<div class="class-song-lyrics">' + song.lyrics.map(function (l) {
         return '<div>' + esc(l) + '</div>';
       }).join('') + '</div>' +
-      '<div class="class-song-tip">💡 听原版：在 B站 / QQ音乐 / 网易云音乐 搜索「' + esc(song.keyword) + '」' +
+      '<div class="class-song-tip">听原版：在 B站 / QQ音乐 / 网易云音乐 搜索「' + esc(song.keyword) + '」' +
       '（歌词来源：Super Simple Songs 官方）</div>' +
       '</div>';
   }

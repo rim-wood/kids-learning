@@ -38,7 +38,7 @@
     var btnDone = document.getElementById('btn-done');
     function refreshDone() {
       var done = L.isDone(sid, lesson.id);
-      btnDone.textContent = done ? '✅ 已学完（点击取消）' : '🌟 标记学完';
+      btnDone.textContent = done ? 'Done (click to undo)' : 'Mark as Done';
       btnDone.className = done ? 'btn btn-ghost' : 'btn btn-primary';
     }
     refreshDone();
@@ -52,12 +52,12 @@
     var html = '';
 
     if (lesson.tip) {
-      html += '<div class="tip-box"><strong>给家长的话</strong>' + esc(lesson.tip) + '</div><div style="height:22px"></div>';
+      html += '<div class="tip-box"><strong>A Note for Parents</strong>' + esc(lesson.tip) + '</div><div style="height:22px"></div>';
     }
 
     var vocab = lesson.vocab || [];
     html += '<section class="panel"><div class="panel-head"><div>' +
-      '<h2>单词卡片</h2><span class="hint">点击卡片翻转中英文，点击喇叭听发音</span></div>' +
+      '<h2>Word Cards</h2><span class="hint">点击卡片翻转中英文，点击喇叭听发音</span></div>' +
       '<button class="btn btn-ghost btn-sm" id="btn-reset-cards">重置卡片</button></div>' +
       '<div class="vocab-grid" id="vocab-grid">' + vocab.map(function (v, i) {
         var pic = F ? F.emojiFor(v.word) : '✨';
@@ -74,7 +74,7 @@
     var sentences = lesson.sentences || [];
     if (sentences.length) {
       html += '<section class="panel"><div class="panel-head"><div>' +
-        '<h2>句型跟读</h2><span class="hint">先听一遍，再带孩子一起大声读</span></div></div>' +
+        '<h2>Key Sentences</h2><span class="hint">先听一遍，再带孩子一起大声读</span></div></div>' +
         '<div class="sentence-list">' + sentences.map(function (s, i) {
           var pic = F ? F.emojiFor(s.en) : '💬';
           if (pic === '🔤') pic = ['💬', '🗣️', '🎈', '⭐'][i % 4];
@@ -87,7 +87,7 @@
     }
 
     if (lesson.notes && lesson.notes.length) {
-      html += '<section class="panel"><div class="panel-head"><h2>拓展与书单</h2></div>' +
+      html += '<section class="panel"><div class="panel-head"><h2>Notes &amp; Book List</h2></div>' +
         '<ul class="note-list">' + lesson.notes.map(function (n) {
           return '<li>' + (n.indexOf('：') > 0
             ? '<strong>' + esc(n.split('：')[0]) + '：</strong>' + esc(n.split('：').slice(1).join('：'))
@@ -97,7 +97,7 @@
 
     if (vocab.length >= 4) {
       html += '<section class="panel"><div class="panel-head"><div>' +
-        '<h2>小测验</h2><span class="hint">看中文，选出对应的英文单词（共 5 题）</span></div></div>' +
+        '<h2>Quick Quiz</h2><span class="hint">看中文，选出对应的英文单词（共 5 题）</span></div></div>' +
         '<div id="quiz"></div></section>';
     }
 

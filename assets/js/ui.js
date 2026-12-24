@@ -22,8 +22,9 @@
     var nav = links.map(function (n) {
       return '<a href="' + n.href + '"' + (active === n.key ? ' class="active"' : '') + '>' + n.label + '</a>';
     }).join('');
+    var star = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-5 3.5 1.8 6L12 16l-4.8 3.5L9 13.5 4 10l6.1-1.2z"/></svg>';
     return '<header class="site-header"><div class="container header-inner">' +
-      '<a class="brand" href="index.html"><span class="brand-mark">🐻</span>' +
+      '<a class="brand" href="index.html"><span class="brand-mark">' + star + '</span>' +
       '<span>' + esc(cfg.title) + '</span></a>' +
       '<nav class="nav">' + nav + (window.Fun ? window.Fun.soundToggle() : '') + '</nav></div></header>';
   }

@@ -161,9 +161,11 @@
       '</svg>';
   }
 
+  var SPK_ON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+  var SPK_OFF = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>';
+
   function soundToggle() {
-    var label = muted ? '🔇 音效已关' : '🔊 音效开';
-    return '<button type="button" class="fun-sound-btn" id="fun-sound-btn" title="开关提示音效">' + label + '</button>';
+    return '<button type="button" class="fun-sound-btn" id="fun-sound-btn" title="Sound">' + (muted ? SPK_OFF : SPK_ON) + '</button>';
   }
 
   function init() {
@@ -172,7 +174,7 @@
       btn.addEventListener('click', function () {
         muted = !muted;
         try { localStorage.setItem('kids-learning-muted', muted ? '1' : '0'); } catch (e) {}
-        btn.textContent = muted ? '🔇 音效已关' : '🔊 音效开';
+        btn.innerHTML = muted ? SPK_OFF : SPK_ON;
         if (!muted) play('tap');
       });
     }
