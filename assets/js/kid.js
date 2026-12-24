@@ -215,24 +215,11 @@
       }
     }
 
-    /* 游戏 2：撕纸拼图（整张「图片+单词」卡撕成 3 片，从多个候选中挑出并拖动拼接，拼完合成整体） */
+    /* 游戏 2：拼图（上层完整动物图，下层单词槽；从多个单词纸片中挑出正确的向上拖入，拼合为一张整体卡） */
     function gameTear() {
       var items = shuffle(vocab).slice(0, Math.min(3, vocab.length));
       if (!items.length) { stage.innerHTML = doneHtml('Well Done!'); return; }
-      var ROWS = 3, PH = 90; // 3 片，每片高 90px，拼合后总高 270px
       var round = 0;
-
-      function cardInner(v) {
-        return '<div class="pz-card">' +
-          '<div class="pz-pic">' + picHtml(v, 'pz-pic-img') + '</div>' +
-          '<div class="pz-word">' + esc(v.word) + '</div>' +
-          '</div>';
-      }
-      function pieceHtml(v, row, tag) {
-        return '<div class="pz-piece tear-row-' + row + (tag ? ' ' + tag : '') + '"' +
-          ' data-row="' + row + '" data-word="' + esc(v.word) + '">' +
-          '<div class="pz-inner" style="top:' + (-row * PH) + 'px">' + cardInner(v) + '</div></div>';
-      }
 
       function show() {
         if (round >= items.length) {
@@ -242,63 +229,47 @@
           return;
         }
         var v = items[round];
-        var others = vocab.filter(function (x) { return x.word !== v.word; });
-        var decoy = shuffle(others)[0] || v;
-        var candidates = [0, 1, 2].map(function (r) { return { v: v, row: r }; });
-        // 加入 1~2 片干扰纸片，让孩子真正「选择」
-        candidates.push({ v: decoy, row: Math.floor(Math.random() * 3) });
-        if (others.length > 1) {
-          var decoy2 = shuffle(others)[1];
-          candidates.push({ v: decoy2, row: Math.floor(Math.random() * 3) });
-        }
-        candidates = shuffle(candidates);
+        var others = shuffle(vocab.filter(function (x) { return x.word !== v.word; }));
+        var candidates = shuffle([v].concat(others.slice(0, 2)));
 
         stage.innerHTML =
-          '<div class="game-head"><h2>Pick &amp; join the torn pieces</h2>' +
+          '<div class="game-head"><h2>Match the word to the picture</h2>' +
           '<button class="game-play-mini" id="tear-hint">' + SPEAKER + ' Hint</button></div>' +
           '<div class="pz-board" id="pz-board">' +
-          [0, 1, 2].map(function (r) {
-            return '<div class="pz-slot" data-row="' + r + '"><span class="pz-slot-no">' + (r + 1) + '</span></div>';
-          }).join('') +
+          '<div class="pz-pic-piece">' + picHtml(v, 'pz-pic-img') + '</div>' +
+          '<div class="pz-word-slot" id="pz-slot"><span class="pz-slot-hint">Drop the word here</span></div>' +
           '</div>' +
           '<div class="pz-tray" id="pz-tray">' +
-          candidates.map(function (c) { return pieceHtml(c.v, c.row); }).join('') +
+          candidates.map(function (c) {
+            return '<button class="pz-word-piece" data-word="' + esc(c.word) + '">' + esc(c.word) + '</button>';
+          }).join('') +
           '</div>' +
           '<div class="game-progress">' + (round + 1) + ' / ' + items.length + '</div>';
         document.getElementById('tear-hint').addEventListener('click', function () { say(v.word); });
 
         var board = document.getElementById('pz-board');
-        var slots = board.querySelectorAll('.pz-slot');
-        var placed = 0;
+        var slot = document.getElementById('pz-slot');
 
-        stage.querySelectorAll('.pz-tray .pz-piece').forEach(function (piece) {
+        stage.querySelectorAll('.pz-tray .pz-word-piece').forEach(function (piece) {
+          var word = piece.getAttribute('data-word');
+          // 碰一下纸片就能听发音，帮助不认字的孩子选出正确单词
+          piece.addEventListener('pointerdown', function () { say(word); });
           draggable(piece, function (dx, dy) {
             var pr = piece.getBoundingClientRect();
             var cx = pr.left + pr.width / 2, cy = pr.top + pr.height / 2;
-            var hit = null;
-            slots.forEach(function (slot) {
-              if (slot.classList.contains('filled')) return;
-              var sr = slot.getBoundingClientRect();
-              if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = slot;
-            });
-            var ok = hit && hit.getAttribute('data-row') === piece.getAttribute('data-row') &&
-              piece.getAttribute('data-word') === v.word;
-            if (ok) {
+            var sr = slot.getBoundingClientRect();
+            var hit = cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom;
+            if (hit && word === v.word) {
               piece.style.transform = '';
               piece.classList.add('locked');
-              hit.innerHTML = '';
-              hit.classList.add('filled');
-              hit.appendChild(piece);
-              placed++;
+              slot.innerHTML = '';
+              slot.classList.add('filled');
+              slot.appendChild(piece);
+              board.classList.add('assembled');
               say(v.word);
-              cheer(8);
-              if (placed === ROWS) {
-                board.classList.add('assembled');
-                say(v.word);
-                cheer(24);
-                round++;
-                setTimeout(show, 1400);
-              }
+              cheer(24);
+              round++;
+              setTimeout(show, 1400);
             } else {
               piece.style.transform = '';
               if (hit && F) F.play('wrong');
