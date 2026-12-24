@@ -131,15 +131,7 @@
     var map = {};
 
     function renderFooter() {
-      var last = current === games.length - 1;
-      footer.innerHTML =
-        '<div class="game-progress-line">Game ' + (current + 1) + ' / ' + games.length + ' · ' + esc(games[current].label) + '</div>' +
-        '<button class="kid-next" id="game-next">' +
-        (last ? 'Finish All Games' : 'Next Game: ' + esc(games[current + 1].label)) + '</button>';
-      document.getElementById('game-next').addEventListener('click', function () {
-        if (last) { showFinale(); return; }
-        selectGame(current + 1);
-      });
+      footer.innerHTML = '<div class="game-progress-line">Game ' + (current + 1) + ' / ' + games.length + ' · ' + esc(games[current].label) + '</div>';
     }
     function selectGame(i) {
       current = i;
@@ -164,9 +156,10 @@
     }
 
     function doneHtml(title) {
+      var nextLabel = current === games.length - 1 ? 'Finish' : 'Next Game';
       return '<div class="game-done"><div class="game-done-star">★</div><h2>' + title + '</h2>' +
         '<button class="game-replay">Play Again</button>' +
-        '<button class="game-next-inline">Next Game</button></div>';
+        '<button class="game-next-inline">' + nextLabel + '</button></div>';
     }
     stage.addEventListener('click', function (e) {
       if (e.target.closest('.game-replay')) { map[games[current].key](); return; }
