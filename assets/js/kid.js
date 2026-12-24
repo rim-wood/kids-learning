@@ -233,11 +233,11 @@
         var candidates = shuffle([v].concat(others.slice(0, 2)));
 
         stage.innerHTML =
-          '<div class="game-head"><h2>Match the word to the picture</h2>' +
+          '<div class="game-head"><h2>Put the torn paper back together</h2>' +
           '<button class="game-play-mini" id="tear-hint">' + SPEAKER + ' Hint</button></div>' +
           '<div class="pz-board" id="pz-board">' +
-          '<div class="pz-pic-piece">' + picHtml(v, 'pz-pic-img') + '</div>' +
-          '<div class="pz-word-slot" id="pz-slot"><span class="pz-slot-hint">Drop the word here</span></div>' +
+          '<div class="pz-top"><div class="pz-pic">' + picHtml(v, 'pz-pic-img') + '</div></div>' +
+          '<div class="pz-slot" id="pz-slot"><span class="pz-slot-hint">Drop the word here</span></div>' +
           '</div>' +
           '<div class="pz-tray" id="pz-tray">' +
           candidates.map(function (c) {
@@ -261,10 +261,12 @@
             var hit = cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom;
             if (hit && word === v.word) {
               piece.style.transform = '';
-              piece.classList.add('locked');
-              slot.innerHTML = '';
-              slot.classList.add('filled');
-              slot.appendChild(piece);
+              // 用共享撕裂线的下半纸片替换槽位，与上半沿同一锯齿严丝合缝，形成完整的一张纸
+              slot.style.display = 'none';
+              var bottom = document.createElement('div');
+              bottom.className = 'pz-bottom';
+              bottom.innerHTML = '<div class="pz-word">' + esc(word) + '</div>';
+              board.appendChild(bottom);
               board.classList.add('assembled');
               say(v.word);
               cheer(24);

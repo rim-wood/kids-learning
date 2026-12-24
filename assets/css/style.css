@@ -420,34 +420,48 @@ svg { display: block; flex: none; }
 .word-tile.selected { border-color: var(--primary); background: var(--primary-soft); }
 .word-tile.placed { opacity: 0; pointer-events: none; }
 
-/* 拼图：上层完整动物图 + 下层单词槽，拼合后无缝成整体卡片 */
-.pz-board { width: 220px; margin: 6px auto 18px; border-radius: 18px; overflow: hidden; }
-.pz-pic-piece {
-  width: 220px; height: 190px; display: flex; align-items: center; justify-content: center;
-  background: #fff6ec; border: 2px solid #f0dcc2; border-bottom: 0; border-radius: 18px 18px 0 0;
+/* 撕纸拼图：上下两片共享同一条锯齿撕裂线，拼合后成为完整的一张纸 */
+.pz-board { position: relative; width: 220px; height: 260px; margin: 6px auto 18px; }
+.pz-top, .pz-bottom { position: absolute; inset: 0; }
+.pz-top {
+  background: #fff6ec;
+  clip-path: polygon(0 0,100% 0,100% 69%,96% 66%,90% 72%,84% 66%,78% 72%,72% 66%,66% 72%,60% 66%,54% 72%,48% 66%,42% 72%,36% 66%,30% 72%,24% 66%,18% 72%,12% 66%,6% 72%,0 69%);
 }
-.pz-pic-img { width: 84%; height: 84%; object-fit: contain; font-size: 76px; }
-.pz-word-slot {
-  width: 220px; height: 74px; display: flex; align-items: center; justify-content: center;
-  border: 2px dashed #dcd2c2; border-radius: 0 0 18px 18px; background: #fcfaf6;
+.pz-bottom {
+  background: #f3fbf8;
+  clip-path: polygon(0 69%,6% 72%,12% 66%,18% 72%,24% 66%,30% 72%,36% 66%,42% 72%,48% 66%,54% 72%,60% 66%,66% 72%,72% 66%,78% 72%,84% 66%,90% 72%,96% 66%,100% 69%,100% 100%,0 100%);
+}
+.pz-pic {
+  position: absolute; top: 0; left: 0; right: 0; height: 66%;
+  display: flex; align-items: center; justify-content: center;
+}
+.pz-pic-img { width: 82%; height: 82%; object-fit: contain; font-size: 76px; }
+.pz-word {
+  position: absolute; top: 72%; bottom: 0; left: 0; right: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, serif; font-size: 28px; font-weight: 800; color: #1e8a6e;
+}
+.pz-slot {
+  position: absolute; left: 0; right: 0; top: 72%; bottom: 0;
+  display: flex; align-items: center; justify-content: center;
+  border: 2px dashed #dcd2c2; border-top: 0; border-radius: 0 0 16px 16px; background: #fcfaf6;
 }
 .pz-slot-hint { font-size: 13px; font-weight: 700; color: #cfc4b2; }
-.pz-word-slot.filled { border: 0; border-radius: 0; padding: 0; background: #eef8f4; }
-.pz-board.assembled { box-shadow: 0 0 0 3px var(--teal), 0 12px 28px rgba(46,184,160,.22); animation: fun-pulse .5s ease; }
+.pz-board.assembled { border-radius: 16px; box-shadow: 0 0 0 3px var(--teal), 0 12px 28px rgba(46,184,160,.2); animation: fun-pulse .5s ease; }
 
 .pz-tray {
   display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px;
   padding: 16px; border-radius: 18px; background: var(--surface-soft);
 }
 .pz-word-piece {
-  min-width: 120px; padding: 14px 22px; border-radius: 14px;
-  border: 2px solid #cde7de; background: #fff; color: #1e8a6e;
+  min-width: 120px; padding: 16px 22px 12px; border: 0; background: #f3fbf8; color: #1e8a6e;
   font-family: Georgia, serif; font-size: 24px; font-weight: 800;
-  cursor: grab; touch-action: none; user-select: none; transition: box-shadow .15s, border-color .15s;
+  cursor: grab; touch-action: none; user-select: none; transition: box-shadow .15s, filter .15s;
+  clip-path: polygon(0 10%,8% 0,16% 10%,24% 0,32% 10%,40% 0,48% 10%,56% 0,64% 10%,72% 0,80% 10%,88% 0,96% 10%,100% 4%,100% 100%,0 100%);
+  filter: drop-shadow(0 3px 4px rgba(44,42,39,.1));
 }
-.pz-word-piece:hover { border-color: var(--teal); }
-.pz-word-piece.dragging { cursor: grabbing; z-index: 30; box-shadow: 0 12px 26px rgba(44,42,39,.24); }
-.pz-word-piece.locked { cursor: default; border: 0; border-radius: 0; background: transparent; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.pz-word-piece:hover { filter: drop-shadow(0 5px 7px rgba(44,42,39,.16)); }
+.pz-word-piece.dragging { cursor: grabbing; z-index: 30; filter: drop-shadow(0 12px 18px rgba(44,42,39,.28)); }
 
 /* 翻卡记忆 */
 .memory-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 460px; margin: 0 auto; }
