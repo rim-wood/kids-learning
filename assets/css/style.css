@@ -442,23 +442,18 @@ svg { display: block; flex: none; }
   display: flex; align-items: center; justify-content: center;
   font-family: Georgia, serif; font-size: 22px; font-weight: 800; color: #1e8a6e;
 }
-.pz-slot {
-  position: absolute; left: 0; right: 0; top: 72%; bottom: 0;
-  display: flex; align-items: center; justify-content: center;
-  border: 2px dashed #dcd2c2; border-top: 0; border-radius: 0 0 16px 16px; background: #fcfaf6;
-}
-.pz-slot-hint { font-size: 13px; font-weight: 700; color: #cfc4b2; }
 .pz-board.assembled { border-radius: 16px; box-shadow: 0 0 0 3px var(--teal), 0 12px 28px rgba(46,184,160,.2); animation: fun-pulse .5s ease; }
 
 .pz-tray {
-  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px;
-  padding: 16px; border-radius: 18px; background: var(--surface-soft);
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px;
+  padding: 8px 0;
 }
 .pz-word-piece {
-  min-width: 120px; padding: 16px 22px 12px; border: 0; background: #f3fbf8; color: #1e8a6e;
+  width: 150px; height: 59px; padding: 0; border: 0; background: #f3fbf8; color: #1e8a6e;
   font-family: Georgia, serif; font-size: 24px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center; padding-top: 8px;
   cursor: grab; touch-action: none; user-select: none; transition: box-shadow .15s, filter .15s;
-  clip-path: polygon(0 10%,8% 0,16% 10%,24% 0,32% 10%,40% 0,48% 10%,56% 0,64% 10%,72% 0,80% 10%,88% 0,96% 10%,100% 4%,100% 100%,0 100%);
+  clip-path: polygon(0 14%,6% 0,12% 14%,18% 0,24% 14%,30% 0,36% 14%,42% 0,48% 14%,54% 0,60% 14%,66% 0,72% 14%,78% 0,84% 14%,90% 0,96% 14%,100% 6%,100% 100%,0 100%);
   filter: drop-shadow(0 3px 4px rgba(44,42,39,.1));
 }
 .pz-word-piece:hover { filter: drop-shadow(0 5px 7px rgba(44,42,39,.16)); }

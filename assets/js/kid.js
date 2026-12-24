@@ -228,7 +228,6 @@
         items.map(function (v) {
           return '<div class="pz-board" data-word="' + esc(v.word) + '">' +
             '<div class="pz-top"><div class="pz-pic">' + picHtml(v, 'pz-pic-img') + '</div></div>' +
-            '<div class="pz-slot" data-word="' + esc(v.word) + '"><span class="pz-slot-hint">Drop word</span></div>' +
             '</div>';
         }).join('') +
         '</div>' +
@@ -254,15 +253,13 @@
           var cx = pr.left + pr.width / 2, cy = pr.top + pr.height / 2;
           var hit = null;
           stage.querySelectorAll('.pz-board:not(.assembled)').forEach(function (board) {
-            var slot = board.querySelector('.pz-slot');
-            var sr = slot.getBoundingClientRect();
-            if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = board;
+            var br = board.getBoundingClientRect();
+            // 动物图块下半区（撕裂线以下）作为透明放置区
+            if (cx >= br.left && cx <= br.right && cy >= br.top + br.height * 0.55 && cy <= br.bottom + 30) hit = board;
           });
           if (hit && hit.getAttribute('data-word') === word) {
             piece.style.transform = '';
             piece.classList.add('used');
-            var slot = hit.querySelector('.pz-slot');
-            slot.style.display = 'none';
             // 共享同一条锯齿撕裂线的下半纸片，与上半严丝合缝拼成完整的一张纸
             var bottom = document.createElement('div');
             bottom.className = 'pz-bottom';
