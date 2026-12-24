@@ -393,6 +393,18 @@ svg { display: block; flex: none; }
 .game-head h2 { margin: 0; font-size: 20px; font-weight: 900; }
 .game-hint, .game-round { font-size: 12.5px; color: var(--muted); font-weight: 600; }
 .game-round { color: var(--primary-dark); background: var(--primary-soft); padding: 4px 12px; border-radius: 99px; font-weight: 800; }
+.game-hint-line { text-align: center; color: var(--muted); font-size: 13px; margin: -6px 0 18px; }
+.m-opts { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.m-opt {
+  min-width: 110px; padding: 12px 18px; border-radius: 16px; border: 2px solid var(--line);
+  background: var(--surface-soft); cursor: pointer; display: flex; align-items: center; justify-content: center;
+  transition: transform .15s, border-color .15s;
+}
+.m-opt:hover { transform: translateY(-3px); border-color: var(--primary); }
+.m-opt.m-opt-word { font-family: Georgia, serif; font-size: 22px; font-weight: 800; color: var(--ink); background: #fff6ec; border-color: #f0dcc2; min-width: 120px; padding: 18px 22px; }
+.m-opt.correct { border-color: var(--teal); background: #e8f7f0; }
+.m-opt.wrong { border-color: #ef9a92; animation: fun-wiggle .4s; }
+.m-opt-pic { width: 110px; height: 110px; object-fit: contain; font-size: 56px; display: block; }
 .game-play-mini {
   display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 99px;
   border: 1px solid var(--line); background: var(--primary-soft); color: var(--primary-dark);

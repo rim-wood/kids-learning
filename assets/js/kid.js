@@ -168,49 +168,46 @@
       }
     });
 
-    /* 游戏 1：拖动单词卡到动物图卡配对（3 轮闯关，每轮重新打乱/换组合） */
+    /* 游戏 1：Match 3 轮闯关，每轮玩法不同（拖词配对 → 听音选词 → 听音选图） */
     function gameDrag() {
       if (vocab.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
       var ROUNDS = 3, round = 0;
-      function renderRound() {
+      function nextRound() {
+        cheer(20);
+        round++;
         if (round >= ROUNDS) {
           stage.innerHTML = doneHtml('All Matched!');
           cheer(40);
-          return;
+        } else {
+          setTimeout(renderRound, 700);
         }
-        var size = Math.min(4, vocab.length);
-        // 每轮换一组起始词并重新打乱，让配对顺序与组合不同
+      }
+      function roundItems() {
         var rotated = vocab.slice(round % vocab.length).concat(vocab.slice(0, round % vocab.length));
-        var items = shuffle(rotated).slice(0, size);
-        var words = shuffle(items);
-        var matched = 0;
-        stage.innerHTML =
-          '<div class="game-head"><h2>Drag the word to the picture</h2>' +
+        return shuffle(rotated).slice(0, Math.min(4, vocab.length));
+      }
+      function head(title, tip) {
+        return '<div class="game-head"><h2>' + title + '</h2>' +
           '<span class="game-round">Round ' + (round + 1) + ' / ' + ROUNDS + '</span></div>' +
-          '<div class="drop-grid" id="drop-grid">' + items.map(function (v) {
+          (tip ? '<div class="game-hint-line">' + tip + '</div>' : '');
+      }
+
+      /* 第 1 轮：拖单词卡到动物图卡配对 */
+      function roundDrag() {
+        var items = roundItems(), words = shuffle(items), matched = 0;
+        stage.innerHTML = head('Drag the word to the picture', 'Tap a word to hear it') +
+          '<div class="drop-grid">' + items.map(function (v) {
             return '<div class="drop-slot" data-slot="' + esc(v.word) + '">' +
               '<div class="drop-pic">' + picHtml(v, 'drop-pic-img') + '</div>' +
               '<div class="drop-target"><span>Drop here</span></div></div>';
           }).join('') + '</div>' +
-          '<div class="word-tray" id="word-tray">' + words.map(function (v) {
+          '<div class="word-tray">' + words.map(function (v) {
             return '<button class="word-tile" data-word="' + esc(v.word) + '">' + esc(v.word) + '</button>';
           }).join('') + '</div>';
         var selected = null;
-
-        function finishIfDone() {
-          if (matched < items.length) return;
-          round++;
-          if (round >= ROUNDS) {
-            stage.innerHTML = doneHtml('All Matched!');
-            cheer(40);
-          } else {
-            cheer(20);
-            setTimeout(renderRound, 700);
-          }
-        }
+        function finishIfDone() { if (matched === items.length) nextRound(); }
         stage.querySelectorAll('.word-tile').forEach(function (tile) {
           var word = tile.getAttribute('data-word');
-          // 点击选中降级交互（不便拖动时：点词再点图）
           tile.addEventListener('click', function () {
             if (tile.classList.contains('placed')) return;
             say(word);
@@ -218,7 +215,7 @@
             tile.classList.add('selected');
             selected = tile;
           });
-          draggable(tile, function (dx, dy) {
+          draggable(tile, function () {
             var r = tile.getBoundingClientRect();
             var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
             var hit = null;
@@ -227,12 +224,8 @@
               var sr = slot.getBoundingClientRect();
               if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = slot;
             });
-            if (hit && hit.getAttribute('data-slot') === word) {
-              place(tile, hit, word);
-            } else {
-              tile.style.transform = '';
-              if (hit && F) F.play('wrong');
-            }
+            if (hit && hit.getAttribute('data-slot') === word) place(tile, hit, word);
+            else { tile.style.transform = ''; if (hit && F) F.play('wrong'); }
           });
         });
         stage.querySelectorAll('.drop-slot').forEach(function (slot) {
@@ -255,6 +248,51 @@
           if (selected === tile) selected = null;
           setTimeout(finishIfDone, 400);
         }
+      }
+
+      /* 第 2、3 轮共用：听发音，从若干选项中选出正确的（byWord=选单词卡，否则选动物图） */
+      function roundListen(byWord) {
+        var items = roundItems(), pool = shuffle(items), step = 0, total = items.length;
+        var title = byWord ? 'Listen and pick the word' : 'Listen and find the picture';
+        var tip = byWord ? 'Listen first, then tap the word' : 'Listen first, then tap the picture';
+        function renderStep() {
+          if (step >= total) { nextRound(); return; }
+          var target = pool[step];
+          var opts = shuffle(items).slice(0, Math.min(3, items.length));
+          if (opts.indexOf(target) < 0) opts[0] = target;
+          opts = shuffle(opts);
+          stage.innerHTML = head(title, tip) +
+            '<div class="kid-game-ask"><button class="kid-game-play" id="m-listen">' + SPEAKER + ' Listen</button></div>' +
+            '<div class="m-opts">' + opts.map(function (o) {
+              return '<button class="m-opt' + (byWord ? ' m-opt-word' : '') + '" data-pick="' + esc(o.word) + '">' +
+                (byWord ? esc(o.word) : picHtml(o, 'm-opt-pic')) + '</button>';
+            }).join('') + '</div>' +
+            '<div class="game-progress">' + (step + 1) + ' / ' + total + '</div>';
+          document.getElementById('m-listen').addEventListener('click', function () { say(target.word, 0.78); });
+          say(target.word, 0.78);
+          stage.querySelectorAll('.m-opt').forEach(function (b) {
+            b.addEventListener('click', function () {
+              if (b.getAttribute('data-pick') === target.word) {
+                b.classList.add('correct');
+                say(target.word);
+                cheer(12);
+                step++;
+                setTimeout(renderStep, 800);
+              } else {
+                b.classList.add('wrong');
+                if (F) F.play('wrong');
+                setTimeout(function () { b.classList.remove('wrong'); }, 500);
+              }
+            });
+          });
+        }
+        renderStep();
+      }
+
+      function renderRound() {
+        if (round === 0) roundDrag();
+        else if (round === 1) roundListen(true);
+        else roundListen(false);
       }
       renderRound();
     }
