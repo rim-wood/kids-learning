@@ -18,8 +18,8 @@
     tear: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7l-1 3 1 3-1 3 1 3-1 3H4z"/><path d="M20 4h-7l1 3-1 3 1 3-1 3 1 3h7z"/></svg>',
     memory: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="12" height="12" rx="2"/><path d="M9 20h9a2 2 0 0 0 2-2V9"/></svg>',
     listen: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>',
-    pop: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 3-2"/></svg>',
-    odd: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="6" height="6" rx="1"/><rect x="9" y="7" width="6" height="6" rx="1"/><circle cx="18" cy="10" r="3"/></svg>'
+    feed: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h16a8 8 0 0 1-16 0z"/><path d="M12 5v4M8 7l1.5 1.5M16 7l-1.5 1.5"/></svg>',
+    build: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="7" height="7" rx="1.5"/><rect x="11" y="6" width="11" height="7" rx="1.5"/><rect x="2" y="15" width="16" height="4" rx="1"/></svg>'
   };
 
   if (F) F.init();
@@ -102,8 +102,8 @@
       { key: 'tear', label: 'Puzzle', icon: ICON.tear },
       { key: 'memory', label: 'Memory', icon: ICON.memory },
       { key: 'listen', label: 'Listen', icon: ICON.listen },
-      { key: 'pop', label: 'Pop', icon: ICON.pop },
-      { key: 'odd', label: 'Odd One', icon: ICON.odd }
+      { key: 'feed', label: 'Feed', icon: ICON.feed },
+      { key: 'build', label: 'Build', icon: ICON.build }
     ];
     var nav = games.map(function (g, i) {
       return '<button class="game-tab' + (i === 0 ? ' active' : '') + '" data-game="' + g.key + '">' +
@@ -372,43 +372,128 @@
       renderRound();
     }
 
-    /* 游戏 5：戳泡泡（听发音，点破对应的动物泡泡） */
-    function gamePop() {
-      var items = shuffle(vocab).slice(0, Math.min(5, vocab.length));
+    /* 游戏 5：喂动物（把单词卡拖进对应动物嘴里，动物张嘴吃掉并咀嚼，配情境语） */
+    function gameFeed() {
+      var items = shuffle(vocab).slice(0, Math.min(4, vocab.length));
       if (items.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
-      var pool = shuffle(items), round = 0;
+      var words = shuffle(items);
+      stage.innerHTML =
+        '<div class="game-head"><h2>Feed the hungry animals</h2>' +
+        '<button class="game-play-mini" id="feed-hint">' + SPEAKER + ' Listen</button></div>' +
+        '<div class="feed-row" id="feed-row">' +
+        items.map(function (v) {
+          return '<div class="feed-animal" data-word="' + esc(v.word) + '">' +
+            '<div class="feed-mouth"><span class="feed-open"></span></div>' +
+            picHtml(v, 'feed-pic') +
+            '<div class="feed-bowl" data-bowl="' + esc(v.word) + '"></div>' +
+            '</div>';
+        }).join('') + '</div>' +
+        '<div class="feed-tray">' + words.map(function (c) {
+          return '<button class="feed-card" data-word="' + esc(c.word) + '">' + esc(c.word) + '</button>';
+        }).join('') + '</div>' +
+        '<div class="game-progress" id="feed-progress">0 / ' + items.length + '</div>';
+      document.getElementById('feed-hint').addEventListener('click', function () {
+        var todo = stage.querySelectorAll('.feed-animal:not(.fed)');
+        if (todo.length) say(todo[0].getAttribute('data-word'));
+      });
+      var fed = 0, progress = document.getElementById('feed-progress');
+      stage.querySelectorAll('.feed-tray .feed-card').forEach(function (card) {
+        var word = card.getAttribute('data-word');
+        card.addEventListener('pointerdown', function () { say(word); });
+        draggable(card, function (dx, dy) {
+          var cr = card.getBoundingClientRect();
+          var cx = cr.left + cr.width / 2, cy = cr.top + cr.height / 2;
+          var hit = null;
+          stage.querySelectorAll('.feed-animal:not(.fed)').forEach(function (a) {
+            var ar = a.getBoundingClientRect();
+            if (cx >= ar.left && cx <= ar.right && cy >= ar.top && cy <= ar.bottom + 20) hit = a;
+          });
+          if (hit && hit.getAttribute('data-word') === word) {
+            card.style.transform = '';
+            card.classList.add('used');
+            hit.classList.add('fed', 'chewing');
+            hit.querySelector('.feed-bowl').textContent = word;
+            fed++;
+            progress.textContent = fed + ' / ' + items.length;
+            say('Yum! ' + word + '!');
+            cheer(16);
+            setTimeout(function () { hit.classList.remove('chewing'); }, 600);
+            if (fed === items.length) setTimeout(function () {
+              stage.innerHTML = doneHtml('All Fed!');
+              cheer(40);
+              bindReplay(gameFeed);
+            }, 1100);
+          } else {
+            card.style.transform = '';
+            if (hit && F) F.play('wrong');
+          }
+        });
+      });
+    }
+
+    /* 游戏 6：拼句子（听整句，把打乱的词块依次拖进句子槽，拼出本课真实句型） */
+    function gameBuild() {
+      var sents = (lesson.sentences || []).filter(function (s) {
+        return s.en && s.en.indexOf('—') < 0 && s.en.split(/\s+/).length >= 2 && s.en.split(/\s+/).length <= 5;
+      });
+      if (!sents.length) {
+        sents = shuffle(vocab).slice(0, 3).map(function (v) {
+          return { en: "It's a " + v.word + '.', zh: v.zh };
+        });
+      }
+      if (!sents.length) { stage.innerHTML = doneHtml('Well Done!'); return; }
+      var pool = shuffle(sents).slice(0, 3), round = 0;
       function renderRound() {
         if (round >= pool.length) {
-          stage.innerHTML = doneHtml('All Popped!');
+          stage.innerHTML = doneHtml('Great Sentences!');
           cheer(40);
-          bindReplay(gamePop);
+          bindReplay(gameBuild);
           return;
         }
-        var target = pool[round];
-        var popped = 0;
+        var s = pool[round];
+        var tokens = s.en.replace(/[.!?]$/, '').split(/\s+/);
+        var scrambled = shuffle(tokens);
+        var filled = 0;
         stage.innerHTML =
-          '<div class="game-head"><h2>Pop the bubble you hear</h2>' +
-          '<button class="game-play-mini" id="pop-say">' + SPEAKER + ' Listen</button></div>' +
-          '<div class="pop-field">' + items.map(function (v, i) {
-            return '<button class="pop-bubble" data-word="' + esc(v.word) + '" style="--i:' + i + '">' +
-              picHtml(v, 'pop-pic') + '</button>';
+          '<div class="game-head"><h2>Build the sentence</h2>' +
+          '<button class="game-play-mini" id="build-say">' + SPEAKER + ' Listen</button></div>' +
+          '<div class="build-context">' + esc(s.zh) + '</div>' +
+          '<div class="build-line" id="build-line">' + tokens.map(function () {
+            return '<span class="build-slot"></span>';
+          }).join('') + '</div>' +
+          '<div class="build-tray">' + scrambled.map(function (t, i) {
+            return '<button class="build-token" data-token="' + esc(t) + '" data-i="' + i + '">' + esc(t) + '</button>';
           }).join('') + '</div>' +
           '<div class="game-progress">' + (round + 1) + ' / ' + pool.length + '</div>';
-        document.getElementById('pop-say').addEventListener('click', function () { say(target.word, 0.78); });
-        say(target.word, 0.78);
-        stage.querySelectorAll('.pop-bubble').forEach(function (b) {
-          b.addEventListener('click', function () {
-            if (b.classList.contains('popped')) return;
-            if (b.getAttribute('data-word') === target.word) {
-              b.classList.add('popped');
-              popped++;
-              say(target.word);
-              cheer(14);
-              round++;
-              setTimeout(renderRound, 850);
+        document.getElementById('build-say').addEventListener('click', function () { say(s.en, 0.76); });
+        var slots = stage.querySelectorAll('.build-slot');
+        stage.querySelectorAll('.build-token').forEach(function (tok) {
+          draggable(tok, function (dx, dy) {
+            var tr = tok.getBoundingClientRect();
+            var cx = tr.left + tr.width / 2, cy = tr.top + tr.height / 2;
+            var target = tokens[filled];
+            var hit = null;
+            slots.forEach(function (sl, i) {
+              if (sl.classList.contains('filled')) return;
+              var sr = sl.getBoundingClientRect();
+              if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = sl;
+            });
+            if (hit && tok.getAttribute('data-token') === target) {
+              tok.style.transform = '';
+              tok.classList.add('used');
+              hit.textContent = target;
+              hit.classList.add('filled');
+              filled++;
+              say(target);
+              cheer(6);
+              if (filled === tokens.length) {
+                setTimeout(function () { say(s.en, 0.76); cheer(20); }, 350);
+                round++;
+                setTimeout(renderRound, 1500);
+              }
             } else {
-              if (F) F.play('wrong');
-              b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong');
+              tok.style.transform = '';
+              if (hit && F) F.play('wrong');
             }
           });
         });
@@ -416,50 +501,7 @@
       renderRound();
     }
 
-    /* 游戏 6：找不同（3 个里 2 个相同、1 个不同，点出不一样的） */
-    function gameOdd() {
-      var items = shuffle(vocab);
-      if (items.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
-      var round = 0, total = 3;
-      function renderRound() {
-        if (round >= total) {
-          stage.innerHTML = doneHtml('Sharp Eyes!');
-          cheer(40);
-          bindReplay(gameOdd);
-          return;
-        }
-        var pair = items[round % items.length];
-        var others = items.filter(function (x) { return x.word !== pair.word; });
-        var odd = others[Math.floor(Math.random() * others.length)];
-        var cards = shuffle([pair, pair, odd]);
-        stage.innerHTML =
-          '<div class="game-head"><h2>Find the odd one out</h2>' +
-          '<button class="game-play-mini" id="odd-hint">' + SPEAKER + ' Hint</button></div>' +
-          '<div class="odd-row">' + cards.map(function (c) {
-            return '<button class="odd-card" data-word="' + esc(c.word) + '">' + picHtml(c, 'odd-pic') + '</button>';
-          }).join('') + '</div>' +
-          '<div class="game-progress">' + (round + 1) + ' / ' + total + '</div>';
-        document.getElementById('odd-hint').addEventListener('click', function () { say(pair.word); });
-        stage.querySelectorAll('.odd-card').forEach(function (b) {
-          b.addEventListener('click', function () {
-            if (b.classList.contains('correct')) return;
-            if (b.getAttribute('data-word') === odd.word) {
-              b.classList.add('correct');
-              say(odd.word);
-              cheer(14);
-              round++;
-              setTimeout(renderRound, 900);
-            } else {
-              b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong');
-              if (F) F.play('wrong');
-            }
-          });
-        });
-      }
-      renderRound();
-    }
-
-    var map = { drag: gameDrag, tear: gameTear, memory: gameMemory, listen: gameListen, pop: gamePop, odd: gameOdd };
+    var map = { drag: gameDrag, tear: gameTear, memory: gameMemory, listen: gameListen, feed: gameFeed, build: gameBuild };
     bar.addEventListener('click', function (e) {
       var tab = e.target.closest('[data-game]');
       if (!tab) return;

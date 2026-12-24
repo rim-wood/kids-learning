@@ -475,33 +475,57 @@ svg { display: block; flex: none; }
 .mem-word { font-family: Georgia, serif; font-size: 20px; font-weight: 800; }
 .opt-pic { width: 100%; aspect-ratio: 1; object-fit: contain; display: block; font-size: 56px; }
 
-/* 戳泡泡 */
-.pop-field { position: relative; min-height: 230px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 22px; padding: 16px; }
-.pop-bubble {
-  width: 112px; height: 112px; border-radius: 50%; border: 2px solid #f6dfd0;
-  background: radial-gradient(circle at 32% 28%, #fff 0 18%, #fff6ec 60%, #ffe7d2 100%);
-  display: grid; place-items: center; cursor: pointer; padding: 0;
-  box-shadow: 0 8px 18px rgba(232,115,74,.14), inset 0 -6px 12px rgba(232,115,74,.08);
-  animation: fun-float 3s ease-in-out infinite; animation-delay: calc(var(--i) * .3s);
-  transition: transform .18s, opacity .2s;
+/* 喂动物 */
+.feed-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 20px; }
+.feed-animal {
+  position: relative; width: 150px; padding: 12px 10px 10px; border-radius: 20px;
+  border: 2px solid var(--line); background: #fffdf9; text-align: center;
+  transition: transform .2s;
 }
-.pop-bubble:hover { transform: scale(1.07); }
-.pop-bubble.wrong { animation: fun-wiggle .4s; }
-.pop-bubble.popped { animation: pop-burst .3s ease forwards; pointer-events: none; }
-.pop-pic { width: 74%; height: 74%; object-fit: contain; font-size: 48px; }
-@keyframes pop-burst { 0% { transform: scale(1); opacity: 1; } 60% { transform: scale(1.35); opacity: .7; } 100% { transform: scale(.2); opacity: 0; } }
+.feed-animal.chewing { animation: feed-chew .55s ease; }
+.feed-animal.fed { border-color: var(--teal); background: #f2fbf7; }
+.feed-pic { width: 108px; height: 108px; object-fit: contain; font-size: 64px; display: block; margin: 0 auto; }
+.feed-mouth { display: flex; justify-content: center; height: 14px; margin-bottom: 2px; }
+.feed-open { width: 30px; height: 10px; border-radius: 0 0 18px 18px; background: var(--primary); opacity: .85; }
+.feed-animal.fed .feed-open { opacity: 0; }
+.feed-bowl {
+  min-height: 32px; margin-top: 6px; border-radius: 10px; border: 2px dashed #dcd2c2;
+  display: grid; place-items: center; font-family: Georgia, serif; font-size: 16px; font-weight: 800; color: #1e8a6e;
+}
+.feed-animal.fed .feed-bowl { border-style: solid; border-color: var(--teal); background: #e6f5ef; }
+.feed-tray { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 8px 0; }
+.feed-card {
+  min-width: 110px; padding: 12px 18px; border-radius: 13px; border: 2px solid #f0dcc2;
+  background: #fff6ec; color: var(--ink); font-family: Georgia, serif; font-size: 20px; font-weight: 800;
+  cursor: grab; touch-action: none; user-select: none;
+}
+.feed-card:hover { border-color: var(--primary); }
+.feed-card.dragging { z-index: 30; box-shadow: 0 12px 24px rgba(44,42,39,.22); }
+.feed-card.used { opacity: 0; pointer-events: none; }
+@keyframes feed-chew { 0%,100% { transform: scale(1); } 30% { transform: scale(1.12) rotate(-4deg); } 60% { transform: scale(1.08) rotate(4deg); } }
 
-/* 找不同 */
-.odd-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; padding: 20px 0; }
-.odd-card {
-  width: 150px; height: 150px; border-radius: 20px; border: 2px solid var(--line);
-  background: #fffdf9; display: grid; place-items: center; cursor: pointer; padding: 8px;
-  transition: transform .15s, border-color .15s;
+/* 拼句子 */
+.build-context { text-align: center; color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+.build-line {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; min-height: 56px;
+  padding: 10px; border-radius: 16px; background: #fffaf2; border: 2px dashed #e6d8c4; margin-bottom: 18px;
 }
-.odd-card:hover { transform: translateY(-4px); border-color: var(--primary); }
-.odd-card.correct { border-color: var(--teal); background: #eaf7f2; box-shadow: 0 0 0 3px rgba(46,184,160,.25); }
-.odd-card.wrong { border-color: #ef9a92; animation: fun-wiggle .4s; }
-.odd-pic { width: 90%; height: 90%; object-fit: contain; font-size: 64px; }
+.build-slot {
+  min-width: 56px; height: 44px; padding: 0 12px; border-radius: 11px;
+  border: 2px solid #f0dcc2; background: #fff;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-family: Georgia, serif; font-size: 19px; font-weight: 700; color: var(--ink);
+}
+.build-slot.filled { border-style: solid; border-color: var(--teal); background: #e8f7f0; color: #1e8a6e; }
+.build-tray { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.build-token {
+  padding: 10px 18px; border-radius: 12px; border: 2px solid #f0dcc2; background: #fff6ec;
+  font-family: Georgia, serif; font-size: 19px; font-weight: 700; color: var(--ink);
+  cursor: grab; touch-action: none; user-select: none;
+}
+.build-token:hover { border-color: var(--primary); }
+.build-token.dragging { z-index: 30; box-shadow: 0 12px 24px rgba(44,42,39,.22); }
+.build-token.used { opacity: 0; pointer-events: none; }
 
 /* ================= 自制绘本共读 ================= */
 .book-top-title { font-size: 15px; font-weight: 800; }
