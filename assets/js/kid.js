@@ -13,6 +13,13 @@
     '新知岛': 'New Words', '听力屋': 'Listening', '故事会': 'Story Time', '输出台': 'Speak Up'
   };
 
+  var ICON = {
+    drag: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/></svg>',
+    tear: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7l-1 3 1 3-1 3 1 3-1 3H4z"/><path d="M20 4h-7l1 3-1 3 1 3-1 3 1 3h7z"/></svg>',
+    memory: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="12" height="12" rx="2"/><path d="M9 20h9a2 2 0 0 0 2-2V9"/></svg>',
+    listen: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>'
+  };
+
   if (F) F.init();
 
   fetch(path).then(function (res) {
@@ -35,6 +42,46 @@
   function shuffle(arr) {
     return arr.slice().sort(function () { return Math.random() - 0.5; });
   }
+  function picHtml(v, cls) {
+    return v.img
+      ? '<img class="' + cls + '" src="assets/images/' + esc(v.img) + '" alt="' + esc(v.word) + '" draggable="false">'
+      : '<span class="' + cls + '">' + (F ? F.emojiFor(v.word) : '•') + '</span>';
+  }
+  function say(word, rate) {
+    if (F) F.play('tap');
+    L.speak(word, rate || 0.8);
+  }
+  function cheer(n) {
+    if (F) { F.play('correct'); F.confetti(n || 14); }
+  }
+
+  /* 通用指针拖拽：兼容鼠标与触屏，松手回调 (dx, dy, e) */
+  function draggable(el, onDrop) {
+    var active = null, sx = 0, sy = 0, dx = 0, dy = 0;
+    el.addEventListener('pointerdown', function (e) {
+      active = e.pointerId; sx = e.clientX; sy = e.clientY; dx = 0; dy = 0;
+      try { el.setPointerCapture(e.pointerId); } catch (err) {}
+      el.classList.add('dragging');
+      e.preventDefault();
+    });
+    el.addEventListener('pointermove', function (e) {
+      if (active !== e.pointerId) return;
+      dx = e.clientX - sx; dy = e.clientY - sy;
+      el.style.transform = 'translate(' + dx + 'px,' + dy + 'px)';
+    });
+    function end(e) {
+      if (active !== e.pointerId) return;
+      active = null;
+      el.classList.remove('dragging');
+      onDrop(dx, dy, e);
+    }
+    el.addEventListener('pointerup', end);
+    el.addEventListener('pointercancel', function (e) {
+      if (active !== e.pointerId) return;
+      active = null; el.classList.remove('dragging');
+      el.style.transform = '';
+    });
+  }
 
   function render(week, classes, idx, lesson) {
     document.title = lesson.title + ' · 小小学习营';
@@ -48,130 +95,270 @@
     }).join('');
 
     var vocab = lesson.vocab || [];
-    var cards = vocab.map(function (v) {
-      var pic = v.img
-        ? '<img class="kid-card-img" src="assets/images/' + esc(v.img) + '" alt="' + esc(v.word) + '">'
-        : '<span class="kid-card-emoji">' + (F ? F.emojiFor(v.word) : '•') + '</span>';
-      return '<div class="kid-card" data-word="' + esc(v.word) + '" data-speak="' + esc(v.word) + '">' +
-        '<button class="kid-card-btn" aria-label="Play ' + esc(v.word) + '">' + pic + '</button>' +
-        '<div class="kid-card-word">' + esc(v.word) + '</div>' +
-        '<div class="kid-card-zh">' + esc(v.zh) + '</div>' +
-        '<div class="kid-card-spk">' + SPEAKER + '</div>' +
-        '</div>';
-    }).join('');
-
-    var sentences = (lesson.sentences || []).map(function (s) {
-      return '<button class="kid-say" data-speak="' + esc(s.en) + '">' +
-        '<span class="kid-say-ico">' + SPEAKER + '</span>' +
-        '<span><span class="kid-say-en">' + esc(s.en) + '</span>' +
-        '<span class="kid-say-zh">' + esc(s.zh) + '</span></span></button>';
-    }).join('');
-
-    var song = lesson.song && window.Songs ? window.Songs.render(lesson.song) : '';
-    var storyClass = classes.filter(function (c) { return c.type === 'story'; })[0] || classes[0];
-    var bookBtn = week.book
-      ? '<section class="kid-block"><h2>Read a Book</h2>' +
-        '<a class="kid-next" href="book.html?week=' + encodeURIComponent(weekId) +
-        '&class=' + encodeURIComponent(storyClass.id) + '">' + esc(week.book.title) + '</a></section>'
-      : '';
+    var typeEn = TYPE_EN[lesson.typeName] || lesson.typeName;
     var next = classes[idx + 1];
     var nextBtn = next
       ? '<a class="kid-next" href="kid.html?week=' + encodeURIComponent(weekId) + '&class=' + encodeURIComponent(next.id) + '">Next: ' + esc(TYPE_EN[next.typeName] || next.typeName) + '</a>'
       : '<a class="kid-next" href="subject.html?subject=english">All Done</a>';
 
-    var typeEn = TYPE_EN[lesson.typeName] || lesson.typeName;
+    var games = [
+      { key: 'drag', label: 'Match', icon: ICON.drag },
+      { key: 'tear', label: 'Puzzle', icon: ICON.tear },
+      { key: 'memory', label: 'Memory', icon: ICON.memory },
+      { key: 'listen', label: 'Listen', icon: ICON.listen }
+    ];
+    var nav = games.map(function (g, i) {
+      return '<button class="game-tab' + (i === 0 ? ' active' : '') + '" data-game="' + g.key + '">' +
+        g.icon + '<span>' + g.label + '</span></button>';
+    }).join('');
+
     var html =
       '<div class="kid-hero">' +
       '<div class="kid-mascot">' + (F ? F.mascot('happy') : '') + '</div>' +
       '<div><div class="kid-kicker">' + esc(typeEn) + ' · Lesson ' + lesson.no + '</div>' +
       '<h1>' + esc(lesson.enTitle) + '</h1>' +
-      '<div class="kid-en">' + esc(lesson.title) + '</div></div>' +
-      '<button class="kid-hero-btn" id="kid-start">Let\'s Start</button></div>' +
+      '<div class="kid-en">' + esc(lesson.title) + '</div></div></div>' +
 
-      '<section class="kid-block"><h2>Tap & Listen</h2>' +
-      '<div class="kid-cards">' + cards + '</div></section>' +
-
-      (sentences ? '<section class="kid-block"><h2>Say It Out Loud</h2>' +
-        '<div class="kid-says">' + sentences + '</div></section>' : '') +
-
-      '<section class="kid-block"><h2>Listen & Find</h2>' +
-      '<div class="kid-game" id="kid-game"></div></section>' +
-
-      (song ? '<section class="kid-block"><h2>Song of the Week</h2>' + song + '</section>' : '') +
-      bookBtn +
+      '<div class="game-bar" id="game-bar">' + nav + '</div>' +
+      '<section class="game-stage" id="game-stage"></section>' +
 
       '<div class="kid-finish">' + nextBtn + '</div>';
 
     var box = document.getElementById('kid-content');
     box.innerHTML = html;
-    bind(box, vocab, lesson, week);
+    bindGames(box, vocab, lesson, week);
   }
 
-  function bind(box, vocab, lesson, week) {
-    box.addEventListener('click', function (e) {
-      var el = e.target.closest('[data-speak]');
-      if (!el) return;
-      if (F) F.play('tap');
-      var word = el.getAttribute('data-speak');
-      L.speak(word, 0.8, function () { el.classList.add('speaking'); },
-        function () { el.classList.remove('speaking'); });
-    });
-    var start = document.getElementById('kid-start');
-    if (start && vocab.length) {
-      start.addEventListener('click', function () {
-        if (F) F.play('tap');
-        L.speak(vocab[0].word, 0.8);
-      });
+  function bindGames(box, vocab, lesson, week) {
+    var stage = document.getElementById('game-stage');
+    var bar = document.getElementById('game-bar');
+
+    function doneHtml(title) {
+      return '<div class="game-done"><div class="game-done-star">★</div><h2>' + title + '</h2>' +
+        '<button class="game-replay">Play Again</button></div>';
+    }
+    function bindReplay(fn) {
+      var b = stage.querySelector('.game-replay');
+      if (b) b.addEventListener('click', fn);
     }
 
-    var game = document.getElementById('kid-game');
-    if (!game || vocab.length < 2) return;
-    var round = 0, total = Math.min(5, vocab.length), pool = shuffle(vocab).slice(0, total);
-
-    function renderRound() {
-      if (round >= pool.length) {
-        game.innerHTML = '<div class="kid-game-done">Well done!' +
-          '<button class="kid-again">Play Again</button></div>';
-        if (F) { F.play('cheer'); F.confetti(40); }
-        game.querySelector('.kid-again').addEventListener('click', function () {
-          round = 0; pool = shuffle(vocab).slice(0, total); renderRound();
-        });
-        return;
-      }
-      var target = pool[round];
-      var opts = shuffle(vocab.slice(0, 6)).slice(0, 3);
-      if (opts.indexOf(target) < 0) opts[0] = target;
-      opts = shuffle(opts);
-      game.innerHTML = '<div class="kid-game-ask"><button class="kid-game-play" id="kid-game-play">' +
-        SPEAKER + ' Listen</button></div>' +
-        '<div class="kid-game-opts">' + opts.map(function (o) {
-          var pic = o.img
-            ? '<img src="assets/images/' + esc(o.img) + '" alt="">'
-            : '<span>' + (F ? F.emojiFor(o.word) : '•') + '</span>';
-          return '<button class="kid-game-opt" data-pick="' + esc(o.word) + '">' + pic +
-            '<small>' + esc(o.word) + '</small></button>';
+    /* 游戏 1：拖动单词卡到动物图卡配对 */
+    function gameDrag() {
+      var items = shuffle(vocab).slice(0, Math.min(4, vocab.length));
+      if (items.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
+      var words = shuffle(items);
+      var matched = 0;
+      stage.innerHTML =
+        '<div class="game-head"><h2>Drag the word to the picture</h2><span class="game-hint">Tap a word to hear it</span></div>' +
+        '<div class="drop-grid" id="drop-grid">' + items.map(function (v) {
+          return '<div class="drop-slot" data-slot="' + esc(v.word) + '">' +
+            '<div class="drop-pic">' + picHtml(v, 'drop-pic-img') + '</div>' +
+            '<div class="drop-target"><span>Drop here</span></div></div>';
+        }).join('') + '</div>' +
+        '<div class="word-tray" id="word-tray">' + words.map(function (v) {
+          return '<button class="word-tile" data-word="' + esc(v.word) + '">' + esc(v.word) + '</button>';
         }).join('') + '</div>';
-      var playBtn = document.getElementById('kid-game-play');
-      playBtn.addEventListener('click', function () {
-        if (F) F.play('tap');
-        L.speak(target.word, 0.78);
-      });
-      game.querySelectorAll('.kid-game-opt').forEach(function (b) {
-        b.addEventListener('click', function () {
-          if (b.getAttribute('data-pick') === target.word) {
-            b.classList.add('correct');
-            if (F) { F.play('correct'); F.confetti(12); }
-            L.speak(target.word, 0.8);
-            round++;
-            setTimeout(renderRound, 900);
+
+      function finishIfDone() {
+        if (matched < items.length) return;
+        stage.innerHTML = doneHtml('All Matched!');
+        cheer(40);
+        bindReplay(gameDrag);
+      }
+      var selected = null;
+      stage.querySelectorAll('.word-tile').forEach(function (tile) {
+        var word = tile.getAttribute('data-word');
+        // 点击选中降级交互（不便拖动时：点词再点图）
+        tile.addEventListener('click', function () {
+          if (tile.classList.contains('placed')) return;
+          say(word);
+          stage.querySelectorAll('.word-tile').forEach(function (t) { t.classList.remove('selected'); });
+          tile.classList.add('selected');
+          selected = tile;
+        });
+        draggable(tile, function (dx, dy) {
+          var r = tile.getBoundingClientRect();
+          var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+          var hit = null;
+          stage.querySelectorAll('.drop-slot').forEach(function (slot) {
+            if (slot.classList.contains('filled')) return;
+            var sr = slot.getBoundingClientRect();
+            if (cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) hit = slot;
+          });
+          if (hit && hit.getAttribute('data-slot') === word) {
+            place(tile, hit, word);
           } else {
-            b.classList.add('wrong');
+            tile.style.transform = '';
+            if (hit && F) F.play('wrong');
+          }
+        });
+      });
+      stage.querySelectorAll('.drop-slot').forEach(function (slot) {
+        slot.addEventListener('click', function () {
+          if (!selected || slot.classList.contains('filled')) return;
+          var word = selected.getAttribute('data-word');
+          if (slot.getAttribute('data-slot') === word) place(selected, slot, word);
+          else { if (F) F.play('wrong'); slot.classList.remove('wrong'); void slot.offsetWidth; slot.classList.add('wrong'); }
+        });
+      });
+      function place(tile, slot, word) {
+        tile.classList.remove('selected');
+        tile.style.transform = '';
+        tile.classList.add('placed');
+        slot.classList.add('filled');
+        slot.querySelector('.drop-target').innerHTML = '<span class="drop-word">' + esc(word) + '</span>';
+        matched++;
+        say(word);
+        cheer(10);
+        if (selected === tile) selected = null;
+        setTimeout(finishIfDone, 500);
+      }
+    }
+
+    /* 游戏 2：撕纸拼图（图片半 + 单词半，拖到一起合并） */
+    function gameTear() {
+      var items = shuffle(vocab).slice(0, Math.min(4, vocab.length));
+      if (!items.length) { stage.innerHTML = doneHtml('Well Done!'); return; }
+      var round = 0;
+      function show() {
+        if (round >= items.length) {
+          stage.innerHTML = doneHtml('All Pieces Joined!');
+          cheer(40);
+          bindReplay(gameTear);
+          return;
+        }
+        var v = items[round];
+        stage.innerHTML =
+          '<div class="game-head"><h2>Put the torn pieces together</h2>' +
+          '<button class="game-play-mini" id="tear-hint">' + SPEAKER + ' Hint</button></div>' +
+          '<div class="tear-stage" id="tear-stage">' +
+          '<div class="tear-half tear-left" id="tear-left">' + picHtml(v, 'tear-pic-img') + '</div>' +
+          '<div class="tear-half tear-right" id="tear-right"><span class="tear-word">' + esc(v.word) + '</span></div>' +
+          '</div>' +
+          '<div class="game-progress">' + (round + 1) + ' / ' + items.length + '</div>';
+        document.getElementById('tear-hint').addEventListener('click', function () { say(v.word); });
+        var right = document.getElementById('tear-right');
+        var ts = document.getElementById('tear-stage');
+        draggable(right, function (dx, dy) {
+          // 向右半需要向左拖到贴近左半：期望 dx 约等于 -(right 初始偏移)
+          var leftRect = document.getElementById('tear-left').getBoundingClientRect();
+          var rightRect = right.getBoundingClientRect();
+          var gap = rightRect.left - leftRect.right;
+          if (Math.abs(gap) < 90 && Math.abs(dy) < 90) {
+            right.style.transform = 'translate(' + (-gap) + 'px,0)';
+            right.classList.add('joined');
+            document.getElementById('tear-left').classList.add('joined');
+            ts.classList.add('complete');
+            say(v.word);
+            cheer(16);
+            round++;
+            setTimeout(show, 1100);
+          } else {
+            right.style.transform = '';
             if (F) F.play('wrong');
-            setTimeout(function () { b.classList.remove('wrong'); }, 500);
+          }
+        });
+      }
+      show();
+    }
+
+    /* 游戏 3：翻卡记忆（图片卡 ↔ 单词卡配对） */
+    function gameMemory() {
+      var items = shuffle(vocab).slice(0, Math.min(3, vocab.length));
+      if (items.length < 2) { stage.innerHTML = doneHtml('Well Done!'); return; }
+      var deck = [];
+      items.forEach(function (v) {
+        deck.push({ key: v.word, type: 'pic', v: v });
+        deck.push({ key: v.word, type: 'word', v: v });
+      });
+      deck = shuffle(deck);
+      var flipped = [], matched = 0, lock = false;
+      stage.innerHTML = '<div class="game-head"><h2>Find the matching pairs</h2>' +
+        '<span class="game-hint">Picture + Word</span></div>' +
+        '<div class="memory-grid">' + deck.map(function (c, i) {
+          var face = c.type === 'pic' ? picHtml(c.v, 'mem-pic-img') : '<span class="mem-word">' + esc(c.v.word) + '</span>';
+          return '<button class="mem-card" data-i="' + i + '" data-key="' + esc(c.key) + '">' +
+            '<span class="mem-back"></span><span class="mem-face">' + face + '</span></button>';
+        }).join('') + '</div>';
+      stage.querySelectorAll('.mem-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          if (lock || card.classList.contains('open') || card.classList.contains('done')) return;
+          card.classList.add('open');
+          flipped.push(card);
+          var key = card.getAttribute('data-key');
+          say(key);
+          if (flipped.length === 2) {
+            lock = true;
+            if (flipped[0].getAttribute('data-key') === key && flipped[0] !== card) {
+              flipped.forEach(function (c) { c.classList.add('done'); });
+              matched++;
+              cheer(10);
+              flipped = []; lock = false;
+              if (matched === items.length) setTimeout(function () {
+                stage.innerHTML = doneHtml('Great Memory!');
+                cheer(40);
+                bindReplay(gameMemory);
+              }, 600);
+            } else {
+              setTimeout(function () {
+                flipped.forEach(function (c) { c.classList.remove('open'); });
+                flipped = []; lock = false;
+              }, 850);
+            }
           }
         });
       });
     }
-    renderRound();
+
+    /* 游戏 4：听音找图 */
+    function gameListen() {
+      var total = Math.min(5, vocab.length), pool = shuffle(vocab).slice(0, total), round = 0;
+      function renderRound() {
+        if (round >= pool.length) {
+          stage.innerHTML = doneHtml('Well Done!');
+          cheer(40);
+          bindReplay(gameListen);
+          return;
+        }
+        var target = pool[round];
+        var opts = shuffle(vocab.slice(0, 6)).slice(0, 3);
+        if (opts.indexOf(target) < 0) opts[0] = target;
+        opts = shuffle(opts);
+        stage.innerHTML =
+          '<div class="game-head"><h2>Listen and find the picture</h2></div>' +
+          '<div class="kid-game-ask"><button class="kid-game-play" id="kid-game-play">' + SPEAKER + ' Listen</button></div>' +
+          '<div class="kid-game-opts">' + opts.map(function (o) {
+            return '<button class="kid-game-opt" data-pick="' + esc(o.word) + '">' + picHtml(o, 'opt-pic') +
+              '<small>' + esc(o.word) + '</small></button>';
+          }).join('') + '</div>';
+        document.getElementById('kid-game-play').addEventListener('click', function () { say(target.word, 0.78); });
+        stage.querySelectorAll('.kid-game-opt').forEach(function (b) {
+          b.addEventListener('click', function () {
+            if (b.getAttribute('data-pick') === target.word) {
+              b.classList.add('correct');
+              say(target.word);
+              cheer(12);
+              round++;
+              setTimeout(renderRound, 900);
+            } else {
+              b.classList.add('wrong');
+              if (F) F.play('wrong');
+              setTimeout(function () { b.classList.remove('wrong'); }, 500);
+            }
+          });
+        });
+      }
+      renderRound();
+    }
+
+    var map = { drag: gameDrag, tear: gameTear, memory: gameMemory, listen: gameListen };
+    bar.addEventListener('click', function (e) {
+      var tab = e.target.closest('[data-game]');
+      if (!tab) return;
+      bar.querySelectorAll('.game-tab').forEach(function (t) { t.classList.remove('active'); });
+      tab.classList.add('active');
+      map[tab.getAttribute('data-game')]();
+    });
+    gameDrag();
   }
 })();
