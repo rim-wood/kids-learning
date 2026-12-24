@@ -45,6 +45,8 @@
     return arr.slice().sort(function () { return Math.random() - 0.5; });
   }
   function picHtml(v, cls) {
+    var color = F ? F.colorOf(v.word, v.zh) : null;
+    if (color) return '<span class="' + cls + ' kid-swatch" style="background:' + color + '"></span>';
     return v.img
       ? '<img class="' + cls + '" src="assets/images/' + esc(v.img) + '" alt="' + esc(v.word) + '" draggable="false">'
       : '<span class="' + cls + '">' + (F ? F.emojiFor(v.word) : '•') + '</span>';

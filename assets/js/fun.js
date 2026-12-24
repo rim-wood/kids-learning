@@ -180,7 +180,22 @@
     }
   }
 
+  var COLORS = {
+    'brown': '#8B5A2B', 'white': '#FFFFFF', 'red': '#E5484D', 'green': '#3FA96A',
+    'pink': '#F28CB1', 'blue': '#3B82F6', 'yellow': '#F5C242', 'black': '#2E2A26',
+    'purple': '#8B5CF6', 'grey': '#9CA3AF', 'gray': '#9CA3AF', 'orange': '#F08A24'
+  };
+
+  function colorOf(word, zh) {
+    var key = String(word || '').trim().toLowerCase();
+    if (!COLORS[key]) return null;
+    // 只有当中文释义为「X色」时才是颜色词，避免把 orange（橙子）等水果误判为颜色
+    if (zh && !/色$/.test(String(zh).trim())) return null;
+    return COLORS[key];
+  }
+
   window.Fun = {
+    colorOf: colorOf,
     emojiFor: emojiFor,
     monthEmoji: monthEmoji,
     play: play,

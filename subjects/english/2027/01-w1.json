@@ -226,14 +226,12 @@
         {
           "word": "brown",
           "zh": "棕色",
-          "example": "It's a brown dog.",
-          "img": "bear.jpg"
+          "example": "It's a brown dog."
         },
         {
           "word": "white",
           "zh": "白色",
-          "example": "It's a white cat.",
-          "img": "cat_white.jpg"
+          "example": "It's a white cat."
         },
         {
           "word": "bear",
@@ -330,14 +328,12 @@
         {
           "word": "brown",
           "zh": "棕色",
-          "example": "It's a brown dog.",
-          "img": "bear.jpg"
+          "example": "It's a brown dog."
         },
         {
           "word": "white",
           "zh": "白色",
-          "example": "It's a white cat.",
-          "img": "cat_white.jpg"
+          "example": "It's a white cat."
         }
       ],
       "sentences": [

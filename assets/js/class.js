@@ -61,9 +61,12 @@
   }
 
   function vocabMarkup(v) {
-    var pic = v.img
-      ? '<img class="class-vocab-img" src="assets/images/' + esc(v.img) + '" alt="' + esc(v.word) + '">'
-      : '<span class="class-vocab-emoji">' + (F ? F.emojiFor(v.word) : '•') + '</span>';
+    var color = F ? F.colorOf(v.word, v.zh) : null;
+    var pic = color
+      ? '<span class="class-vocab-swatch" style="background:' + color + '"></span>'
+      : v.img
+        ? '<img class="class-vocab-img" src="assets/images/' + esc(v.img) + '" alt="' + esc(v.word) + '">'
+        : '<span class="class-vocab-emoji">' + (F ? F.emojiFor(v.word) : '•') + '</span>';
     return '<div class="class-vocab-card">' +
       '<button class="class-vocab-speak" data-speak="' + esc(v.word) + '" aria-label="朗读 " + esc(v.word)>' + pic + '</button>' +
       '<div class="class-vocab-word">' + esc(v.word) + '</div>' +
