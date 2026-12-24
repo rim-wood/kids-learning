@@ -475,34 +475,28 @@ svg { display: block; flex: none; }
 .mem-word { font-family: Georgia, serif; font-size: 20px; font-weight: 800; }
 .opt-pic { width: 100%; aspect-ratio: 1; object-fit: contain; display: block; font-size: 56px; }
 
-/* 喂动物 */
-.feed-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 20px; }
-.feed-animal {
-  position: relative; width: 150px; padding: 12px 10px 10px; border-radius: 20px;
-  border: 2px solid var(--line); background: #fffdf9; text-align: center;
-  transition: transform .2s;
+/* 拼单词 */
+.word-pic-wrap { text-align: center; margin-bottom: 14px; }
+.word-pic { width: 150px; height: 150px; object-fit: contain; font-size: 76px; }
+.word-line {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; min-height: 56px;
+  padding: 10px; border-radius: 16px; background: #fffaf2; border: 2px dashed #e6d8c4; margin-bottom: 18px;
 }
-.feed-animal.chewing { animation: feed-chew .55s ease; }
-.feed-animal.fed { border-color: var(--teal); background: #f2fbf7; }
-.feed-pic { width: 108px; height: 108px; object-fit: contain; font-size: 64px; display: block; margin: 0 auto; }
-.feed-mouth { display: flex; justify-content: center; height: 14px; margin-bottom: 2px; }
-.feed-open { width: 30px; height: 10px; border-radius: 0 0 18px 18px; background: var(--primary); opacity: .85; }
-.feed-animal.fed .feed-open { opacity: 0; }
-.feed-bowl {
-  min-height: 32px; margin-top: 6px; border-radius: 10px; border: 2px dashed #dcd2c2;
-  display: grid; place-items: center; font-family: Georgia, serif; font-size: 16px; font-weight: 800; color: #1e8a6e;
+.spell-slot {
+  width: 46px; height: 50px; border-radius: 11px; border: 2px solid #f0dcc2; background: #fff;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-family: Georgia, serif; font-size: 26px; font-weight: 800; color: var(--ink);
 }
-.feed-animal.fed .feed-bowl { border-style: solid; border-color: var(--teal); background: #e6f5ef; }
-.feed-tray { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 8px 0; }
-.feed-card {
-  min-width: 110px; padding: 12px 18px; border-radius: 13px; border: 2px solid #f0dcc2;
-  background: #fff6ec; color: var(--ink); font-family: Georgia, serif; font-size: 20px; font-weight: 800;
+.spell-slot.filled { border-style: solid; border-color: var(--teal); background: #e8f7f0; color: #1e8a6e; }
+.word-letters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.spell-tile {
+  width: 48px; height: 52px; border-radius: 12px; border: 2px solid #f0dcc2; background: #fff6ec;
+  font-family: Georgia, serif; font-size: 26px; font-weight: 800; color: var(--ink);
   cursor: grab; touch-action: none; user-select: none;
 }
-.feed-card:hover { border-color: var(--primary); }
-.feed-card.dragging { z-index: 30; box-shadow: 0 12px 24px rgba(44,42,39,.22); }
-.feed-card.used { opacity: 0; pointer-events: none; }
-@keyframes feed-chew { 0%,100% { transform: scale(1); } 30% { transform: scale(1.12) rotate(-4deg); } 60% { transform: scale(1.08) rotate(4deg); } }
+.spell-tile:hover { border-color: var(--primary); }
+.spell-tile.dragging { z-index: 30; box-shadow: 0 12px 24px rgba(44,42,39,.22); }
+.spell-tile.used { opacity: 0; pointer-events: none; }
 
 /* 拼句子 */
 .build-context { text-align: center; color: var(--muted); font-size: 14px; margin-bottom: 16px; }
